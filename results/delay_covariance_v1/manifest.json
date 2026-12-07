@@ -1,0 +1,122 @@
+{
+  "task": {
+    "name": "nominal_transport_v1",
+    "control_period": 0.1,
+    "timeout_seconds": 16.0,
+    "start_object_height_above_table": 0.14,
+    "clearance_above_obstacles": 0.1,
+    "placement_tolerance_xy_m": 0.04,
+    "placement_tolerance_z_m": 0.008,
+    "settled_linear_speed_m_s": 0.03,
+    "settled_angular_speed_rad_s": 0.15,
+    "collision_penetration_tolerance_m": 0.0005,
+    "object_mass_scale": 1.0
+  },
+  "sensor": {
+    "seed": 7,
+    "cameras": [
+      "wrist_rgbd",
+      "overview"
+    ],
+    "position_std_m": 0.003,
+    "rotation_std_rad": 0.025,
+    "distance_reference_m": 0.6,
+    "distance_weight": 0.4,
+    "speed_weight": 0.3,
+    "edge_weight": 0.7,
+    "degradation_interval_s": [
+      4.0,
+      7.0
+    ],
+    "degradation_std_multiplier": 4.0,
+    "dropout_interval_s": [
+      5.0,
+      5.6
+    ],
+    "acceleration_std_m_s2": 0.4,
+    "angular_acceleration_std_rad_s2": 0.8,
+    "adaptation_rate": 0.04,
+    "adaptation_scale_bounds": [
+      0.25,
+      100.0
+    ],
+    "prediction_horizons_s": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "process_force_interval_s": [
+      3.0,
+      8.0
+    ],
+    "process_force_std_n": 2.0,
+    "process_force_seed": 91
+  },
+  "nmpc": {
+    "horizon_steps": 6,
+    "prediction_step_s": 0.1,
+    "joint_velocity_limit_rad_s": 1.5,
+    "position_weight": 600.0,
+    "orientation_weight": 8.0,
+    "joint_reference_weight": 0.2,
+    "velocity_reference_weight": 0.01,
+    "obstacle_margin_m": 0.01,
+    "max_iterations": 40,
+    "ftol": 1e-05,
+    "feasibility_tolerance": 1e-05
+  },
+  "risk": {
+    "horizon_risk_budget": 0.05,
+    "tracking_feedback_gain_s_inv": 2.0,
+    "position_process_std_m_per_sqrt_s": 0.003,
+    "initial_servo_std_m": 0.002
+  },
+  "pause": {
+    "reacquisition_frames": 3
+  },
+  "cases": [
+    [
+      "delay_only",
+      7
+    ],
+    [
+      "delay_only",
+      10
+    ],
+    [
+      "delay_noise_dropout",
+      7
+    ],
+    [
+      "delay_noise_dropout",
+      10
+    ]
+  ],
+  "methods": [
+    "fresh_prediction",
+    "delayed_prediction"
+  ],
+  "expected_camera_delay_by_method_s": {
+    "fresh_prediction": 0.0,
+    "delayed_prediction": 0.3
+  },
+  "camera_delay_s": 0.3,
+  "replay_lag_s": 1.0,
+  "controller": "belief-paused",
+  "source_hashes": {
+    "compare_delay_covariance.py": "419bf6d616fe1a6a6e4aee55015c40f7ccb16979e87a8ffe905c873f21c9871c",
+    "delayed_covariance.py": "449593251603a888b12ee267839fbb0661fbc65ad015d15152dce0b59dd821b8",
+    "joint_mpc.py": "6d5ecf3705b9fd681af7c216fc0c34b82fe661330e18d4207e537d39921b5252",
+    "DELAY_COVARIANCE_SPEC.md": "820bbfbccf24d1acc620e38c89966f7c1ada85075dca50da0070bff723fbe31b",
+    "delayed_estimator.py": "4ec6cd7d9257246665ce5524bd821fa24fde81902b3bdcb72a41bbed04afd2b6",
+    "simulation_sensors.py": "3ef7711c83386dbc895abff81ff23824fe5aa526032a498473f63d749532d338",
+    "uncertainty.py": "e11ae2be467641c29bd192ae9dfef8e4181524904dae3df480ad62cf4f978989",
+    "belief_mpc.py": "faa61df29653746c84af6b64329ca30caad91353f57509fe134f8a847b545026",
+    "nmpc.py": "bccaed76a6b1e3c6687f1ed62f8482509aba16c237aa63029657989831ed64db",
+    "dropout_pause.py": "9654fe295381ad14211de6b19309a75585732654020be1acb9ceaeaba85bd344",
+    "experiment.py": "b08d10f0d3cc17b982ff4da498762bee076e8cfd652e696d8e633bb376072318",
+    "build_scene.py": "870562ac84eaf94f92204a09f9fdb5c5e546da275ccc26adfe299465093a0532",
+    "compare_camera_failures.py": "d349abea372dba29c383b9f94e3e2628ea586b01ddd788465a81f5a404b6210e",
+    "CAMERA_DELAY_SPEC.md": "f32baa5419998508c4f869d776bac6f31f3189ff50fc174950c8f599a689e0b5"
+  }
+}

@@ -1,0 +1,66 @@
+"""Paired synthetic camera latency pilot. Freeze protocol before execution."""
+import hashlib
+import json
+from pathlib import Path
+import shutil
+
+from build_scene import ROOT
+from compare_camera_failures import scenario_settings
+from experiment import run
+
+
+def main():
+    output=ROOT/"outputs/camera_delay_v1"
+    output.mkdir(exist_ok=True)
+    load=lambda name:json.loads((ROOT/name).read_text())
+    task=load("joint_task_config.json")
+    sensor=load("uncertainty_config.json")
+    nmpc=load("nmpc_config.json");risk=load("belief_mpc_config.json")
+    pause=load("dropout_pause_config.json")
+    cases=[(scenario,seed) for scenario in ["delay_only","delay_noise_dropout"] for seed in [7,10]]
+    methods=["arrival","replay"]
+    names=["compare_camera_delay.py","delayed_estimator.py","simulation_sensors.py","uncertainty.py",
+           "belief_mpc.py","nmpc.py","dropout_pause.py","experiment.py","build_scene.py",
+           "compare_camera_failures.py","CAMERA_DELAY_SPEC.md"]
+    manifest={"task":task,"sensor":sensor,"nmpc":nmpc,"risk":risk,"pause":pause,"cases":cases,
+              "methods":methods,"camera_delay_s":.3,"replay_lag_s":1.,"controller":"belief-paused",
+              "source_hashes":{n:hashlib.sha256((ROOT/n).read_bytes()).hexdigest() for n in names}}
+    manifest=json.loads(json.dumps(manifest))
+    path=output/"manifest.json"
+    if path.exists() and json.loads(path.read_text())!=manifest:
+        raise RuntimeError("Source or protocol changed: use a new study version")
+    path.write_text(json.dumps(manifest,indent=2)+"\n")
+    archive=output/"source_snapshot";archive.mkdir(exist_ok=True)
+    for name in names:shutil.copy2(ROOT/name,archive/name)
+    records=[]
+    for scenario,seed in cases:
+        for method in methods:
+            directory=output/scenario/f"seed_{seed}"/method
+            noise=scenario_settings(sensor,"nominal_sensing" if scenario=="delay_only" else "noise_and_dropout",91+seed-7)
+            noise.update(camera_delay_s=.3,replay_lag_s=1.,measurement_time_handling=method)
+            print(f"START {scenario} seed={seed} {method}",flush=True)
+            path=directory/"result.json"
+            if path.exists():
+                for name,expected in [("task_config.json",task),("uncertainty_config.json",noise),
+                                      ("nmpc_config.json",nmpc),("belief_mpc_config.json",risk),("pause_config.json",pause)]:
+                    if load_existing(directory/name)!=expected:raise RuntimeError("Episode config mismatch")
+                result=load_existing(path)
+            else:
+                result=run(task,directory,controller="belief-paused",nmpc_settings=nmpc,
+                           uncertainty_settings=noise,sensor_seed=seed,risk_settings=risk,pause_settings=pause)
+            record={"scenario":scenario,"seed":seed,"time_handling":method,
+                    "success":result["success"],"task_success":result["task_success"],"collision":result["collision"],
+                    "solver_failures":result["optimizer"]["failures"],"placement_error_mm":1000*result["placement_error_xy_m"],
+                    "estimation_rmse_mm":1000*result["position_estimation_rmse_m"],"duration_s":result["duration_s"],
+                    "hold_updates":result["observation_hold_updates"],"mean_solve_ms":result["optimizer"]["solve_mean_ms"],
+                    "deadline_misses":result["optimizer"]["deadline_misses"],
+                    "timestamp_estimator":result.get("timestamp_estimator")}
+            records.append(record)
+            (output/"results.json").write_text(json.dumps(records,indent=2)+"\n")
+            print(json.dumps(record),flush=True)
+
+
+def load_existing(path):return json.loads(path.read_text())
+
+
+if __name__=="__main__":main()

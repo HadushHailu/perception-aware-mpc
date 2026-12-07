@@ -1,0 +1,8 @@
+{
+  "tracking_covariance_weight": 5000.0,
+  "estimation_covariance_weight": 5000.0,
+  "process_speed_weight": 0.5,
+  "fov_transition_width": 0.1,
+  "near_transition_m": 0.01,
+  "spectral_smoothing_m2": 0.00000001
+}

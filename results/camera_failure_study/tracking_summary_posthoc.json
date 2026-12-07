@@ -1,0 +1,145 @@
+[
+  {
+    "scenario": "dropout_only",
+    "controller": "belief-adaptive",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 68.76584630196594,
+    "held_tracking_max_mm_mean": 301.3409811441389,
+    "stress_tracking_rmse_mm_mean": 111.23389215206545,
+    "stress_tracking_max_mm_mean": 301.3409811441389,
+    "outage_window_tracking_rmse_mm_mean": 127.59199762266479,
+    "outage_window_tracking_max_mm_mean": 251.60119574093983
+  },
+  {
+    "scenario": "dropout_only",
+    "controller": "belief-fixed",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 64.27074810026002,
+    "held_tracking_max_mm_mean": 300.20495856363857,
+    "stress_tracking_rmse_mm_mean": 109.52065779785899,
+    "stress_tracking_max_mm_mean": 300.20495856363857,
+    "outage_window_tracking_rmse_mm_mean": 130.3386682948745,
+    "outage_window_tracking_max_mm_mean": 252.97784591072318
+  },
+  {
+    "scenario": "dropout_only",
+    "controller": "visual-nmpc",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 90.42161777106446,
+    "held_tracking_max_mm_mean": 409.21976798184215,
+    "stress_tracking_rmse_mm_mean": 154.81436029694555,
+    "stress_tracking_max_mm_mean": 409.21976798184215,
+    "outage_window_tracking_rmse_mm_mean": 158.2505339137462,
+    "outage_window_tracking_max_mm_mean": 337.4870064886406
+  },
+  {
+    "scenario": "encoder_reference",
+    "controller": "nmpc",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 11.529020640084818,
+    "held_tracking_max_mm_mean": 16.367871443844926,
+    "stress_tracking_rmse_mm_mean": 13.040290090888567,
+    "stress_tracking_max_mm_mean": 16.29607672587719,
+    "outage_window_tracking_rmse_mm_mean": 12.680204458960477,
+    "outage_window_tracking_max_mm_mean": 13.698568311730606
+  },
+  {
+    "scenario": "noise_and_dropout",
+    "controller": "belief-adaptive",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 120.90148696545089,
+    "held_tracking_max_mm_mean": 442.1121872498217,
+    "stress_tracking_rmse_mm_mean": 197.39016467464035,
+    "stress_tracking_max_mm_mean": 442.1121872498217,
+    "outage_window_tracking_rmse_mm_mean": 236.0734047375407,
+    "outage_window_tracking_max_mm_mean": 430.4025917979779
+  },
+  {
+    "scenario": "noise_and_dropout",
+    "controller": "belief-fixed",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 218.84180192206756,
+    "held_tracking_max_mm_mean": 780.14933895278,
+    "stress_tracking_rmse_mm_mean": 375.1918611092244,
+    "stress_tracking_max_mm_mean": 780.14933895278,
+    "outage_window_tracking_rmse_mm_mean": 386.8575681827875,
+    "outage_window_tracking_max_mm_mean": 709.4377796795087
+  },
+  {
+    "scenario": "noise_and_dropout",
+    "controller": "visual-nmpc",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 229.72985205230052,
+    "held_tracking_max_mm_mean": 786.0373291391323,
+    "stress_tracking_rmse_mm_mean": 392.317138163952,
+    "stress_tracking_max_mm_mean": 786.0373291391323,
+    "outage_window_tracking_rmse_mm_mean": 393.24306267992097,
+    "outage_window_tracking_max_mm_mean": 719.2518814677766
+  },
+  {
+    "scenario": "noise_only",
+    "controller": "belief-adaptive",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 20.323750089031662,
+    "held_tracking_max_mm_mean": 48.79866436773162,
+    "stress_tracking_rmse_mm_mean": 28.84730921361347,
+    "stress_tracking_max_mm_mean": 48.79866436773162,
+    "outage_window_tracking_rmse_mm_mean": 29.637120605576996,
+    "outage_window_tracking_max_mm_mean": 41.65299390227108
+  },
+  {
+    "scenario": "noise_only",
+    "controller": "belief-fixed",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 17.993368116942573,
+    "held_tracking_max_mm_mean": 46.746690650941325,
+    "stress_tracking_rmse_mm_mean": 26.37595887518282,
+    "stress_tracking_max_mm_mean": 46.746690650941325,
+    "outage_window_tracking_rmse_mm_mean": 26.560974877314152,
+    "outage_window_tracking_max_mm_mean": 35.263883257127155
+  },
+  {
+    "scenario": "noise_only",
+    "controller": "visual-nmpc",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 17.990716026999678,
+    "held_tracking_max_mm_mean": 46.74387323283168,
+    "stress_tracking_rmse_mm_mean": 26.374828502470365,
+    "stress_tracking_max_mm_mean": 46.74387323283168,
+    "outage_window_tracking_rmse_mm_mean": 26.558044309896445,
+    "outage_window_tracking_max_mm_mean": 35.24684321979092
+  },
+  {
+    "scenario": "nominal_sensing",
+    "controller": "belief-adaptive",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 12.1788808553233,
+    "held_tracking_max_mm_mean": 20.008001301559105,
+    "stress_tracking_rmse_mm_mean": 13.951613945625198,
+    "stress_tracking_max_mm_mean": 19.72034343237081,
+    "outage_window_tracking_rmse_mm_mean": 13.623369010107544,
+    "outage_window_tracking_max_mm_mean": 16.61616115193205
+  },
+  {
+    "scenario": "nominal_sensing",
+    "controller": "belief-fixed",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 12.083787954169289,
+    "held_tracking_max_mm_mean": 20.065606625404367,
+    "stress_tracking_rmse_mm_mean": 13.755077363732331,
+    "stress_tracking_max_mm_mean": 19.43523596907684,
+    "outage_window_tracking_rmse_mm_mean": 13.373932638527515,
+    "outage_window_tracking_max_mm_mean": 16.286445609067243
+  },
+  {
+    "scenario": "nominal_sensing",
+    "controller": "visual-nmpc",
+    "runs": 3,
+    "held_tracking_rmse_mm_mean": 12.07984413655935,
+    "held_tracking_max_mm_mean": 20.063874169770042,
+    "stress_tracking_rmse_mm_mean": 13.754658926579028,
+    "stress_tracking_max_mm_mean": 19.433626906238544,
+    "outage_window_tracking_rmse_mm_mean": 13.371221598646926,
+    "outage_window_tracking_max_mm_mean": 16.276860079505983
+  }
+]

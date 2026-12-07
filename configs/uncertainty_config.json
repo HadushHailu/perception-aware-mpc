@@ -1,0 +1,21 @@
+{
+  "seed": 7,
+  "cameras": ["wrist_rgbd", "overview"],
+  "position_std_m": 0.003,
+  "rotation_std_rad": 0.025,
+  "distance_reference_m": 0.6,
+  "distance_weight": 0.4,
+  "speed_weight": 0.3,
+  "edge_weight": 0.7,
+  "degradation_interval_s": [4.0, 7.0],
+  "degradation_std_multiplier": 4.0,
+  "dropout_interval_s": [5.0, 5.6],
+  "acceleration_std_m_s2": 0.4,
+  "angular_acceleration_std_rad_s2": 0.8,
+  "adaptation_rate": 0.04,
+  "adaptation_scale_bounds": [0.25, 100.0],
+  "prediction_horizons_s": [0.1, 0.3, 0.6],
+  "process_force_interval_s": [3.0, 8.0],
+  "process_force_std_n": 2.0,
+  "process_force_seed": 91
+}

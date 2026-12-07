@@ -1,0 +1,5 @@
+{
+  "repository": "https://github.com/google-deepmind/mujoco_menagerie",
+  "commit": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "subdirectory": "franka_emika_panda"
+}

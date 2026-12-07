@@ -1,0 +1,13 @@
+{
+  "name": "nominal_transport_v1",
+  "control_period": 0.02,
+  "timeout_seconds": 16.0,
+  "start_object_height_above_table": 0.14,
+  "clearance_above_obstacles": 0.10,
+  "placement_tolerance_xy_m": 0.04,
+  "placement_tolerance_z_m": 0.008,
+  "settled_linear_speed_m_s": 0.03,
+  "settled_angular_speed_rad_s": 0.15,
+  "collision_penetration_tolerance_m": 0.0005,
+  "object_mass_scale": 1.0
+}

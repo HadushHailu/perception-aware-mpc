@@ -1,0 +1,32 @@
+# Local environments and Python caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Generated simulation data; curated results/ is included
+/outputs/*
+!/outputs/.gitkeep
+/models/*
+!/models/.gitkeep
+MUJOCO_LOG.TXT
+*.log
+
+# Local editor settings and credentials
+.vscode/
+.idea/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key

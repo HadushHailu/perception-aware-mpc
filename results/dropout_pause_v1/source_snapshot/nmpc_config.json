@@ -1,0 +1,13 @@
+{
+  "horizon_steps": 6,
+  "prediction_step_s": 0.10,
+  "joint_velocity_limit_rad_s": 1.5,
+  "position_weight": 600.0,
+  "orientation_weight": 8.0,
+  "joint_reference_weight": 0.2,
+  "velocity_reference_weight": 0.01,
+  "obstacle_margin_m": 0.01,
+  "max_iterations": 40,
+  "ftol": 0.00001,
+  "feasibility_tolerance": 0.00001
+}

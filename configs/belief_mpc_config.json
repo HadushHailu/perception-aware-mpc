@@ -1,0 +1,6 @@
+{
+  "horizon_risk_budget": 0.05,
+  "tracking_feedback_gain_s_inv": 2.0,
+  "position_process_std_m_per_sqrt_s": 0.003,
+  "initial_servo_std_m": 0.002
+}
