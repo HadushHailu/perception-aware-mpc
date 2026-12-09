@@ -1,0 +1,47 @@
+{
+  "cases": 120,
+  "group_sizes": {
+    "S0 / G-F": 30,
+    "S0 / G-A": 30,
+    "S2 / G-F": 30,
+    "S2 / G-A": 30
+  },
+  "retained_failed_episodes": 10,
+  "representative": "S2_p01_G-A",
+  "phase_intervals": [
+    {
+      "phase": "lift",
+      "start_s": 0.0,
+      "end_s": 2.0000000000000013
+    },
+    {
+      "phase": "transfer",
+      "start_s": 2.0000000000000013,
+      "end_s": 6.999999999999451
+    },
+    {
+      "phase": "lower",
+      "start_s": 6.999999999999451,
+      "end_s": 10.000000000000009
+    },
+    {
+      "phase": "release",
+      "start_s": 10.000000000000009,
+      "end_s": 10.500000000000176
+    },
+    {
+      "phase": "retreat",
+      "start_s": 10.500000000000176,
+      "end_s": 12.500000000000844
+    },
+    {
+      "phase": "settle",
+      "start_s": 12.500000000000844,
+      "end_s": 15.000000000001679
+    }
+  ],
+  "max_tool_reconstruction_error_m": 2.220446049250313e-16,
+  "new_episodes": 0,
+  "new_optimizations": 0,
+  "plot_scope": "Executed simulator truth; no causal or equivalence inference from overlap."
+}

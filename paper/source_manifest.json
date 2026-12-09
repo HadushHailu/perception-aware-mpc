@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-09",
+  "main_evidence": "covariance_multitask_evaluation_v1",
+  "analysis": "covariance_multitask_evaluation_analysis_v1",
+  "historical_figure": "Retained on disk and in source package; no longer used in main manuscript.",
+  "source_sha256": {
+    "main.tex": "c542a8987249b2bfa494a7ce699d51bfab982de3cf76e6075169b1e7c047c11f",
+    "main.pdf": "19d8e4718521936ca3fdbd1ea43c501eaa2f1b1be445e88a99fcc0e4f2a5e366",
+    "IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
+    "IEEEtran.bst": "314f0ece704568faf827011bac498650691b2b5ee06320720830e782416d5a5f",
+    "references.bib": "4015853ff5d515442e9d4039201869959526b4758689fa52b2e1e6f406d485e3",
+    "build.sh": "6c47eee82ca3f34f6878c6c6013510fb3087ecacdc967bc5affb24518d354e04",
+    "README.md": "462adf0dfdc0884e2108d3ed0d261016dc3a33e73be57ab77a5e8dc027e5e372",
+    "update_bibliography.py": "3e0569fc03292368bb629908e3405f089aeff7eefac64c8bfa9089c749cb29e9",
+    "figures/robot_transport_trajectory.pdf": "0ce631bb7126163c25bfc2ae4d09fa62010c4391d76dc5d71ad0a02537b727d6",
+    "figures/multitask_combined_outcomes.pdf": "ca686e34e82a6e96e80ba675e32c8ac56b03aa42afa768c1ce5e73965fddba33",
+    "figures/all_tasks_480_trajectories.pdf": "ab9fd7dc67198a10c1342ab6e551ae903d1608e9774d033e3d121109b9546df0",
+    "trajectory_atlas.pdf": "4cccec710b9b52e5543ae48a3f3c625f2fb4b507f5686bbc66326639a9f7a5c0",
+    "collect_multitask_motion.py": "671a28ee760cf776f4e8723c9b154db9eee443ea621189ae18f907a883ace7aa",
+    "make_multitask_trajectory_figures.py": "973c636d0fd3ca84a636ecf7a51a27163152f60dd49628e70b343653068af53e",
+    "make_publication_figures.py": "4b24cf5f5365738068c1ebe50022088a821fa052640c5f4108dcfdc4a9eea56c",
+    "figures/multitask_setup.pdf": "b02709e356b630750436e9a6204b31392be2dbb487cebedfd74ea452b4766fec",
+    "figures/multitask_effect_intervals.pdf": "d2968ebbbff6ce5158b219c90db3dde36229ed4b3e1598bb2ae4b731f798da95",
+    "figures/calibration_reliability.pdf": "d0dfce38206f29813a47499d5ebb1b6639d71dbdb25dae828f2b2911e6c75151",
+    "figures/paired_placement_errors.pdf": "d00eaf031acb135c298e55d82fa4e216b3faa0f156d0bb33c22031da416546d4",
+    "figures/combined_trajectories.pdf": "29bbd552711f286f1a97bb1ec690c35de4bf05ab1e6731b050ce16ee00129574"
+  },
+  "analysis_json_sha256": "3ee6784ddec045ff6c7469cee9afa83fc4f26ed74997952ff22fed41f1931f79",
+  "trajectory_manifest_sha256": "94b8fd1f04177b1c708e5af88b218198749f7f61d6b6f760b34e9c23b3358b63",
+  "publication_figure_validation_sha256": "e84c9973ad295e245b874bed3540595a284dd32fc21bce5b03a69c1cd1123d04",
+  "compilation_status": "Current source compiled locally: nine pages; no LaTeX warnings, overfull boxes or undefined references; visual check complete."
+}

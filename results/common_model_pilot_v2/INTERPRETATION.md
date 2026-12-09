@@ -1,0 +1,1 @@
+Harness diagnostic only. Combined gate had two accepted solves, below the required three, due to shared three-frame reacquisition. No fresh full trials started. No solver failures were observed. V3 adds preflight and extends the gate to one second.

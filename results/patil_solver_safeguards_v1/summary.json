@@ -1,0 +1,108 @@
+{
+  "study_id": "patil_solver_safeguards_v1",
+  "status": "trust_region_stalled",
+  "plan_accepted": false,
+  "saved_problem_replays": 1,
+  "new_robot_episodes": 0,
+  "robot_commands_applied": 0,
+  "validation_passed": false,
+  "integrity_checks": {
+    "physical_model_and_objective_unchanged_at_original_candidate": true,
+    "all_converged_stages_pass_new_rule": true,
+    "independent_information_form_covariance_agrees": true,
+    "controls_within_actuator_bounds": true,
+    "recorded_constraint_violation_within_tolerance": true,
+    "no_stage_exceeded_iteration_limit": true
+  },
+  "old_candidate_model_max_errors": {
+    "objective": 0.0,
+    "states": 0.0,
+    "covariances": 0.0,
+    "constraints": 0.0,
+    "visibility_distances": 0.0
+  },
+  "independent_covariance_max_error": 2.710505431213761e-20,
+  "wall_s": 2.6678348749992438,
+  "objective_at_stop": 0.46448707098650277,
+  "constraint_violation": 0.0,
+  "final_alpha": 1.0,
+  "converged_stage_count": 0,
+  "stages": [
+    {
+      "alpha": 1.0,
+      "status": "trust_region_stalled",
+      "iterations": 28,
+      "accepted_trials": 19,
+      "accepted_backtracked_steps": 14,
+      "curvature_updates_skipped_for_visibility": 16,
+      "last_iteration": {
+        "iteration": 27,
+        "loss": 0.46448707098650277,
+        "violation": 0.0,
+        "trust_radius": 1.71661376953125e-05,
+        "penalty": 100.0,
+        "predicted_reduction": 6.617588228473663e-08,
+        "step_norm_inf": 1.7166137695312934e-05,
+        "qp": {
+          "backend": "qrqp",
+          "qrqp_status": "success",
+          "success": true
+        },
+        "physical_stationarity": {
+          "residual_inf": 0.0006718717544434254,
+          "physical_active_rows": 2,
+          "excludes_trust_bounds": true
+        },
+        "small_model_step": true,
+        "stationary": false,
+        "line_search": [
+          {
+            "fraction": 1.0,
+            "predicted_reduction": 6.617588228473663e-08,
+            "actual_reduction": -5.366127947548094e-08,
+            "ratio": -0.8108887652542539,
+            "visibility_feature_changes": [
+              5
+            ],
+            "visibility_linearization_max_error_m": 4.396684912917213e-06
+          },
+          {
+            "fraction": 0.5,
+            "predicted_reduction": 3.3213570533641163e-08,
+            "actual_reduction": -2.539748344965176e-08,
+            "ratio": -0.7646718808484414,
+            "visibility_feature_changes": [
+              5
+            ],
+            "visibility_linearization_max_error_m": 2.1065987169365744e-06
+          },
+          {
+            "fraction": 0.25,
+            "predicted_reduction": 1.663819260654235e-08,
+            "actual_reduction": -1.1299940261277897e-08,
+            "ratio": -0.6791567166276592,
+            "visibility_feature_changes": [
+              5
+            ],
+            "visibility_linearization_max_error_m": 9.615555193731275e-07
+          },
+          {
+            "fraction": 0.125,
+            "predicted_reduction": 8.326948138201617e-09,
+            "actual_reduction": -4.2597574356761925e-09,
+            "ratio": -0.5115628637259867,
+            "visibility_feature_changes": [
+              5
+            ],
+            "visibility_linearization_max_error_m": 3.8903389552811925e-07
+          }
+        ],
+        "accepted": false
+      }
+    }
+  ],
+  "controller_has_new_numerical_safeguards": true,
+  "base_settings_or_limits_changed": false,
+  "post_outcome_retuning_or_retries": false,
+  "published_comparator_admitted": false
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "scenario": "delay",
+    "grasp_seed": 74001,
+    "checks": {
+      "task_config.json": true,
+      "scene_config.json": true,
+      "nmpc_config.json": true,
+      "uncertainty_config.json": true,
+      "belief_mpc_config.json": true,
+      "grasp_prediction_config.json": true,
+      "motion_covariance_model.json": true,
+      "pause_config.json": true,
+      "joint_settings_except_mode": true,
+      "identical_initial_integration_state": true
+    }
+  }
+]

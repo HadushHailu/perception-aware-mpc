@@ -1,0 +1,15 @@
+..................................................................PRECHECK retired grasp=901 nominal, complete task required
+......PRECHECK retired grasp=901 nominal, five sensor-driven commands
+...................................CasADi - 2026-12-08 12:17:47 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+CasADi - 2026-12-08 12:17:47 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+.CasADi - 2026-12-08 12:17:48 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+CasADi - 2026-12-08 12:17:48 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+CasADi - 2026-12-08 12:17:49 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+CasADi - 2026-12-08 12:17:49 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+CasADi - 2026-12-08 12:17:50 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+CasADi - 2026-12-08 12:17:50 WARNING("benchmark_solver:nlp_grad_f failed: NaN detected for output grad_f_x, at (row 3, col 0).") [.../casadi/core/oracle_function.cpp:408]
+..........................................
+----------------------------------------------------------------------
+Ran 150 tests in 47.609s
+
+OK

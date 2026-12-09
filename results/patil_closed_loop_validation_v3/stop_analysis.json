@@ -1,0 +1,438 @@
+{
+  "scope": "offline_saved_trace_and_candidate_algebra_no_optimizer_plant_or_sensor_calls",
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "status": "planner_inner_iteration_limit",
+      "commands_applied": 0,
+      "accepted_plan_count": 0,
+      "admitted_fallbacks": [
+        {
+          "step": 0,
+          "alpha": 27.0,
+          "iteration_zero_based": 37,
+          "original_SLSQP_success": false,
+          "polished_certificate": {
+            "passed": true,
+            "checks": {
+              "dimensions": true,
+              "finite_data_and_solution": true,
+              "valid_bounds": true,
+              "primal_feasibility": true,
+              "stationarity": true,
+              "complementarity": true,
+              "nonnegative_duals": true,
+              "unbounded_rows_have_zero_dual": true,
+              "symmetric_hessian": true,
+              "positive_semidefinite_hessian": true,
+              "finite_residuals": true
+            },
+            "metrics": {
+              "primal_violation": 2.7652547406834677e-12,
+              "stationarity_residual": 1.8617052344183094e-14,
+              "complementarity": 2.7652547406834664e-12,
+              "minimum_multiplier": 0.0,
+              "unbounded_row_multiplier_inf": 0.0,
+              "hessian_symmetry_error": 0.0,
+              "hessian_min_eigenvalue": 0.0,
+              "hessian_roundoff_tolerance": 1e-12,
+              "objective": -2.6423699785646203e-06
+            },
+            "tolerances": {
+              "primal": 1e-07,
+              "stationarity": 1e-05,
+              "complementarity": 1e-05,
+              "dual_nonnegative": 1e-10,
+              "inactive_dual": 1e-10,
+              "hessian_relative_roundoff": 1e-12
+            },
+            "basis": "polished_primal_dual_certificate_not_original_SLSQP_success_flag"
+          },
+          "nonlinear_trial_accepted": true
+        }
+      ],
+      "rejected_plans": [
+        {
+          "step": 0,
+          "status": "inner_iteration_limit",
+          "plan_wall_s": 15.004272370002582,
+          "failed_alpha": 27.0,
+          "stage_iterations": 40,
+          "candidate_reconstruction_passed": true,
+          "candidate_audit": {
+            "all_checks_passed": false,
+            "checks": {
+              "accepted_status": false,
+              "nonempty_verified_stage_certificates": true,
+              "every_optimized_stage_converged": false,
+              "independent_forecast_covariance": true,
+              "independent_objective": true,
+              "independent_constraints": true,
+              "independent_mean_dynamics": true,
+              "homotopy_binary_agreement": false,
+              "outer_iteration_limits": true,
+              "planning_wall_limit": true
+            },
+            "stage_certificates": [
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 5.2648076749100756e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000005838672e-07,
+                "alpha": 1.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 6.401764172246811e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 4.440892098500626e-16,
+                "alpha": 3.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 3.646979669137858e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000028043132e-07,
+                "alpha": 9.0
+              }
+            ],
+            "covariance_max_error": 7.589415207398531e-19,
+            "objective_error": 4.440892098500626e-16,
+            "constraint_max_error": 8.881784197001252e-16,
+            "mean_dynamics_max_error": 2.220446049250313e-16,
+            "binary_agreement_max_error": 0.3702705804107055,
+            "new_optimizer_or_plant_calls": 0,
+            "scope": "finite_sampled_local_model_certificates_not_exact_Clarke_optimality"
+          },
+          "last_pretrial_iterate": {
+            "iteration": 39,
+            "loss": 3.24296672101695,
+            "violation": 0.0,
+            "trust_radius": 0.03125,
+            "sampling_radius_rad": 1e-07,
+            "step_norm_inf": 0.009598172918900132,
+            "predicted_reduction": 1.2747233870447515e-05,
+            "small_model_step": false,
+            "stationary": false,
+            "accepted": true,
+            "step_fraction": 3.0517578125e-05,
+            "accepted_step_norm_inf": 2.9291299190979406e-07,
+            "actual_reduction": 7.780145416802497e-10,
+            "ratio": 0.9999961717781409,
+            "branch_counts": [
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "last_pretrial_certificate_audit": {
+            "passed": false,
+            "checks": {
+              "convex_weights": true,
+              "normal_multipliers_nonnegative": true,
+              "physical_active_rows": true,
+              "stationarity_residual": false,
+              "residual_record_matches": true,
+              "feasible": true,
+              "final_sampling_radius": true,
+              "samples_within_recorded_neighborhood": true,
+              "small_model_step": false
+            },
+            "residual_inf": 0.0004799086458064177,
+            "convex_weight_error": 2.220446049250313e-16,
+            "sample_distance_inf_rad": 1.0000000005838672e-07,
+            "alpha": 27.0
+          },
+          "last_pretrial_residual_record_matches": true,
+          "last_pretrial_certificate_passed": false,
+          "last_pretrial_and_returned_controls_max_difference": 2.9291299191713804e-07,
+          "final_stage_trial_evaluations": 216,
+          "final_stage_accepted_steps": 34,
+          "final_stage_minimum_accepted_fraction": 1.52587890625e-05
+        }
+      ]
+    },
+    {
+      "case_id": "rotating_camera",
+      "status": "planner_inner_iteration_limit",
+      "commands_applied": 0,
+      "accepted_plan_count": 0,
+      "admitted_fallbacks": [
+        {
+          "step": 0,
+          "alpha": 27.0,
+          "iteration_zero_based": 37,
+          "original_SLSQP_success": true,
+          "polished_certificate": {
+            "passed": true,
+            "checks": {
+              "dimensions": true,
+              "finite_data_and_solution": true,
+              "valid_bounds": true,
+              "primal_feasibility": true,
+              "stationarity": true,
+              "complementarity": true,
+              "nonnegative_duals": true,
+              "unbounded_rows_have_zero_dual": true,
+              "symmetric_hessian": true,
+              "positive_semidefinite_hessian": true,
+              "finite_residuals": true
+            },
+            "metrics": {
+              "primal_violation": 4.579000919492806e-19,
+              "stationarity_residual": 2.842170943040401e-14,
+              "complementarity": 3.4759991526052996e-13,
+              "minimum_multiplier": 0.0,
+              "unbounded_row_multiplier_inf": 0.0,
+              "hessian_symmetry_error": 0.0,
+              "hessian_min_eigenvalue": 0.0,
+              "hessian_roundoff_tolerance": 1e-12,
+              "objective": -2.64233660533619e-06
+            },
+            "tolerances": {
+              "primal": 1e-07,
+              "stationarity": 1e-05,
+              "complementarity": 1e-05,
+              "dual_nonnegative": 1e-10,
+              "inactive_dual": 1e-10,
+              "hessian_relative_roundoff": 1e-12
+            },
+            "basis": "polished_primal_dual_certificate_not_original_SLSQP_success_flag"
+          },
+          "nonlinear_trial_accepted": true
+        },
+        {
+          "step": 0,
+          "alpha": 27.0,
+          "iteration_zero_based": 38,
+          "original_SLSQP_success": false,
+          "polished_certificate": {
+            "passed": true,
+            "checks": {
+              "dimensions": true,
+              "finite_data_and_solution": true,
+              "valid_bounds": true,
+              "primal_feasibility": true,
+              "stationarity": true,
+              "complementarity": true,
+              "nonnegative_duals": true,
+              "unbounded_rows_have_zero_dual": true,
+              "symmetric_hessian": true,
+              "positive_semidefinite_hessian": true,
+              "finite_residuals": true
+            },
+            "metrics": {
+              "primal_violation": 1.106371779266294e-12,
+              "stationarity_residual": 1.4210854715202004e-14,
+              "complementarity": 1.1061317199134197e-12,
+              "minimum_multiplier": 0.0,
+              "unbounded_row_multiplier_inf": 0.0,
+              "hessian_symmetry_error": 0.0,
+              "hessian_min_eigenvalue": 0.0,
+              "hessian_roundoff_tolerance": 1e-12,
+              "objective": -3.502419730637202e-05
+            },
+            "tolerances": {
+              "primal": 1e-07,
+              "stationarity": 1e-05,
+              "complementarity": 1e-05,
+              "dual_nonnegative": 1e-10,
+              "inactive_dual": 1e-10,
+              "hessian_relative_roundoff": 1e-12
+            },
+            "basis": "polished_primal_dual_certificate_not_original_SLSQP_success_flag"
+          },
+          "nonlinear_trial_accepted": true
+        }
+      ],
+      "rejected_plans": [
+        {
+          "step": 0,
+          "status": "inner_iteration_limit",
+          "plan_wall_s": 20.95451691398921,
+          "failed_alpha": 27.0,
+          "stage_iterations": 40,
+          "candidate_reconstruction_passed": true,
+          "candidate_audit": {
+            "all_checks_passed": false,
+            "checks": {
+              "accepted_status": false,
+              "nonempty_verified_stage_certificates": true,
+              "every_optimized_stage_converged": false,
+              "independent_forecast_covariance": true,
+              "independent_objective": true,
+              "independent_constraints": true,
+              "independent_mean_dynamics": true,
+              "homotopy_binary_agreement": false,
+              "outer_iteration_limits": true,
+              "planning_wall_limit": true
+            },
+            "stage_certificates": [
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 5.264802611314699e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000005838672e-07,
+                "alpha": 1.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 6.401778138300819e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 4.440892098500626e-16,
+                "alpha": 3.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 3.6472429389366144e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000028043132e-07,
+                "alpha": 9.0
+              }
+            ],
+            "covariance_max_error": 1.3010426069826053e-18,
+            "objective_error": 0.0,
+            "constraint_max_error": 8.881784197001252e-16,
+            "mean_dynamics_max_error": 6.661338147750939e-16,
+            "binary_agreement_max_error": 0.37027058039654664,
+            "new_optimizer_or_plant_calls": 0,
+            "scope": "finite_sampled_local_model_certificates_not_exact_Clarke_optimality"
+          },
+          "last_pretrial_iterate": {
+            "iteration": 39,
+            "loss": 3.243583031177546,
+            "violation": 0.0,
+            "trust_radius": 0.03125,
+            "sampling_radius_rad": 1e-07,
+            "step_norm_inf": 0.009598173078413251,
+            "predicted_reduction": 1.2747233470317076e-05,
+            "small_model_step": false,
+            "stationary": false,
+            "accepted": true,
+            "step_fraction": 3.0517578125e-05,
+            "accepted_step_norm_inf": 2.9291299677774815e-07,
+            "actual_reduction": 7.780145416802497e-10,
+            "ratio": 0.9999962033465661,
+            "branch_counts": [
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "last_pretrial_certificate_audit": {
+            "passed": false,
+            "checks": {
+              "convex_weights": true,
+              "normal_multipliers_nonnegative": true,
+              "physical_active_rows": true,
+              "stationarity_residual": false,
+              "residual_record_matches": true,
+              "feasible": true,
+              "final_sampling_radius": true,
+              "samples_within_recorded_neighborhood": true,
+              "small_model_step": false
+            },
+            "residual_inf": 0.0004799086537820244,
+            "convex_weight_error": 0.0,
+            "sample_distance_inf_rad": 1.0000000005838672e-07,
+            "alpha": 27.0
+          },
+          "last_pretrial_residual_record_matches": true,
+          "last_pretrial_certificate_passed": false,
+          "last_pretrial_and_returned_controls_max_difference": 2.929129967743638e-07,
+          "final_stage_trial_evaluations": 216,
+          "final_stage_accepted_steps": 34,
+          "final_stage_minimum_accepted_fraction": 1.52587890625e-05
+        }
+      ]
+    }
+  ],
+  "new_optimizer_calls": 0,
+  "new_robot_episodes": 0,
+  "interpretation": "QP admission, accepted nonlinear SQP steps, complete plan acceptance and executed robot commands are distinct. A tiny accepted backtracking step does not certify stationarity. The last recorded model/certificate belongs to the pretrial controls; the returned candidate can include a final accepted step and is audited separately. No rejected plan is relabelled accepted.",
+  "closed_loop_or_comparator_admission": false
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "Pre-use development seed audit; manifest files only",
+  "files_checked": 70,
+  "excluded": "current gate-only manifest",
+  "grasp_seed": 74001,
+  "sensor_seed": 84001,
+  "prior_matches": []
+}

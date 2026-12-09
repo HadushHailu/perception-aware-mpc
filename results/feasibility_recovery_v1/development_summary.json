@@ -1,0 +1,141 @@
+{
+  "scope": "Retired-seed development; versions differ and were tuned using these outcomes. No per-version source snapshots were saved. Timings may include concurrent development/tests and are not comparative performance measurements. Early termination has unknown full-run physical outcome.",
+  "runs": [
+    {
+      "path": "outputs/runs/feasibility_development/belief-grasp-feasible_nominal_901/result.json",
+      "result_sha256": "302b993cfadc5aee33069a6033cb5ffb13a544ec5ad41d1b64faf7af1c0a76f2",
+      "controller": "belief-grasp-feasible",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 6.499999999999506,
+      "optimizer": {
+        "solves": 66,
+        "failures": 28,
+        "solve_mean_ms": 340.4328758787859,
+        "solve_max_ms": 471.2315230000286,
+        "deadline_misses": 66
+      },
+      "termination": "recovery_timeout"
+    },
+    {
+      "path": "outputs/runs/feasibility_development_v2/belief-grasp-feasible_nominal_901/result.json",
+      "result_sha256": "d61b600bc8d28cf172e8ace61302ba8e17dae1f7e0cc3fd3ac3dd2cfaf437e06",
+      "controller": "belief-grasp-feasible",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 4.3999999999997375,
+      "optimizer": {
+        "solves": 45,
+        "failures": 1,
+        "solve_mean_ms": 403.0138165999764,
+        "solve_max_ms": 1523.6901109999508,
+        "deadline_misses": 45
+      },
+      "termination": "no_validated_recovery"
+    },
+    {
+      "path": "outputs/runs/feasibility_development_v3/belief-grasp-feasible_nominal_901/result.json",
+      "result_sha256": "70d5f46361c66ffa1b786e890debb99ceda019cde523fd370b36b1dbf8191f5c",
+      "controller": "belief-grasp-feasible",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 3.899999999999792,
+      "optimizer": {
+        "solves": 40,
+        "failures": 9,
+        "solve_mean_ms": 390.2964675999925,
+        "solve_max_ms": 1028.2439650000015,
+        "deadline_misses": 40
+      },
+      "termination": "no_validated_recovery"
+    },
+    {
+      "path": "outputs/runs/feasibility_development_v4/belief-grasp-feasible_nominal_901/result.json",
+      "result_sha256": "ff2d258b786cff2f5f18cbe7bfa3aa015a24c72662379d486c70953452cbfb96",
+      "controller": "belief-grasp-feasible",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 8.899999999999642,
+      "optimizer": {
+        "solves": 90,
+        "failures": 4,
+        "solve_mean_ms": 787.4039504444479,
+        "solve_max_ms": 2146.36826800006,
+        "deadline_misses": 90
+      },
+      "termination": "no_validated_recovery"
+    },
+    {
+      "path": "outputs/runs/feasibility_development_v5/belief-grasp-feasible_nominal_901/result.json",
+      "result_sha256": "c55a10e717320163a76d2653117dac0404b49f444c8d5c90e2fb1c4c270929a2",
+      "controller": "belief-grasp-feasible",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 4.499999999999726,
+      "optimizer": {
+        "solves": 46,
+        "failures": 1,
+        "solve_mean_ms": 846.0686918043472,
+        "solve_max_ms": 4019.5111049999923,
+        "deadline_misses": 46
+      },
+      "termination": "no_validated_recovery"
+    },
+    {
+      "path": "outputs/runs/feasibility_development_v6/belief-grasp-feasible_nominal_901/result.json",
+      "result_sha256": "e7ce1591565d97499fc554f69269c1a38ed4304feee4241c3c547358a3de1c14",
+      "controller": "belief-grasp-feasible",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 4.599999999999715,
+      "optimizer": {
+        "solves": 47,
+        "failures": 2,
+        "solve_mean_ms": 832.0787442766076,
+        "solve_max_ms": 3456.634871999995,
+        "deadline_misses": 47
+      },
+      "termination": "no_validated_recovery"
+    },
+    {
+      "path": "outputs/runs/feasibility_development_v7/belief-grasp-feasible-solver_nominal_901/result.json",
+      "result_sha256": "e2cb0378d813afdf2b85243ecb20fedc71a3386dd02d7908b543d533de4d4937",
+      "controller": "belief-grasp-feasible-solver",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 4.3999999999997375,
+      "optimizer": {
+        "solves": 45,
+        "failures": 1,
+        "solve_mean_ms": 166.74829106666243,
+        "solve_max_ms": 491.29053500018927,
+        "deadline_misses": 42
+      },
+      "termination": "no_validated_recovery"
+    },
+    {
+      "path": "outputs/runs/feasibility_development_v7/belief-grasp-feasible_nominal_901/result.json",
+      "result_sha256": "d129e83ff167bbf173d840d3e3a5545421d007a747251df44eb867054a64273a",
+      "controller": "belief-grasp-feasible",
+      "completed": false,
+      "strict_success": false,
+      "observed_collision": false,
+      "duration_s": 4.3999999999997375,
+      "optimizer": {
+        "solves": 45,
+        "failures": 1,
+        "solve_mean_ms": 1465.7076556889126,
+        "solve_max_ms": 5745.975607000219,
+        "deadline_misses": 45
+      },
+      "termination": "no_validated_recovery"
+    }
+  ]
+}

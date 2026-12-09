@@ -1,0 +1,93 @@
+{
+  "study_id": "patil_closed_loop_validation_v3",
+  "date": "2026-12-08",
+  "scope": "post_polished_QP_acceptance_repair_native_model_engineering_revalidation",
+  "base_configuration": "configs/patil_2014_reconstruction_v1.json",
+  "base_configuration_sha256": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+  "frozen_before_execution": true,
+  "model_objective_limits_solver_tolerances_changed": false,
+  "case_ids": [
+    "fixed_camera",
+    "rotating_camera"
+  ],
+  "maximum_episodes": 2,
+  "maximum_steps_per_case": 12,
+  "maximum_plan_wall_s": 60.0,
+  "maximum_total_wall_s": 900.0,
+  "seeds": [
+    330001,
+    330002
+  ],
+  "seed_role": "same_engineering_cases_after_code_repair_not_independent_performance_trials",
+  "retry_cases": false,
+  "outcome_dependent_tuning": false,
+  "failure_policy": "stop_case_on_unaccepted_plan_or_estimator_error_then_attempt_other_predeclared_case",
+  "record": [
+    "prior_belief",
+    "warm_start",
+    "candidate_plans_and_solver_status",
+    "applied_first_command",
+    "acquisition_status_and_observations",
+    "negative_observation_halfspaces",
+    "posterior_belief",
+    "evaluator_truth_separate_from_controller"
+  ],
+  "offline_validation": [
+    "frozen_source_hashes",
+    "first_action_only",
+    "shrinking_horizon_and_warm_start",
+    "plant_and_sensor_draw_replay",
+    "independent_Gaussian_measurement_update",
+    "truncated_moment_replay",
+    "covariance_symmetry_PSD",
+    "bounds_and_plan_acceptance",
+    "every_accepted_plan_sampled_branch_stopping_certificate_and_objective"
+  ],
+  "task_pass": {
+    "all_12_steps_completed": true,
+    "maximum_final_true_tip_error_m": 0.04
+  },
+  "negative_observation_coverage": "report_whether_exercised_without_changing_cases_to_force_it",
+  "recordings": "posthoc_two_case_trajectory_stills_uncertainty_plots_and_MP4",
+  "render_during_numeric_runs": false,
+  "plant_clock": "paused_while_optimizing_not_real_time",
+  "method_comparison_admitted": false,
+  "exact_author_reproduction_claim": false,
+  "solver_kind": "sampled_branch_sqp",
+  "numerical_repair_reference": "results/patil_qp_repair_v1/freeze_receipt.json",
+  "numerical_source_sha256": {
+    "perception_mpc/benchmarks/patil_mpc.py": "bc839d3eebaf5099827a1e8623c44b1eaeab8acf254c2c41978b29925abe8478",
+    "perception_mpc/benchmarks/patil_nonsmooth.py": "cd8a3c034b12e07af4f525c5e1571bf620d731c5489ba372a3d14eda746bbca8",
+    "perception_mpc/benchmarks/patil_geometry.py": "642eb1a9aee20809d003100cf3d507d87502d1a0bdcffb5f36900834099e5c94",
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "perception_mpc/benchmarks/patil_qp_certificate.py": "74972b6516e5d43d4defe5eddb3b92213991a0d57ba9c2618940ba2371e16a2f"
+  },
+  "branch_settings": {
+    "sampling_radius_init_rad": 0.001,
+    "sampling_radius_final_rad": 1e-07,
+    "sampling_radius_multiplier": 0.1,
+    "gradient_difference_steps_rad": [
+      1e-07,
+      1e-08,
+      1e-09
+    ],
+    "sampling_directions": "coordinate_axes_and_two_full_diagonals",
+    "dual_simplex_tolerance": 1e-06,
+    "curvature_policy": "damped_bfgs_only_between_single_branch_models",
+    "line_search_max_halvings": 16,
+    "sampling_refinement_trust_policy": "retain_current_trust_radius",
+    "branch_representative_policy": "try_all_observed_points_keep_smooth_samples_record_unusable_points"
+  },
+  "runner_changes": "source_snapshots_include_polished_QP_checker_and_regression_fixtures_no_plant_or_estimator_changes",
+  "execution_status": "prepared_not_executed",
+  "qp_acceptance": "fallback_admitted_by_verified_polished_primal_dual_certificate_original_SLSQP_status_recorded_not_required",
+  "qp_certificate_tolerances": {
+    "primal": 1e-07,
+    "stationarity": 1e-05,
+    "complementarity": 1e-05,
+    "dual_nonnegative": 1e-10,
+    "inactive_dual": 1e-10,
+    "hessian_relative_roundoff": 1e-12
+  },
+  "preceding_failed_validation": "results/patil_closed_loop_validation_v2/summary.json"
+}

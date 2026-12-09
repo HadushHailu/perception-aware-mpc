@@ -1,0 +1,98 @@
+[
+  {
+    "condition": "S0",
+    "pipeline": "D-F",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:09:42.621300+00:00",
+    "finished_at_utc": "2026-12-09T02:10:00.601949+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S0",
+    "pipeline": "D-A",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:10:00.605242+00:00",
+    "finished_at_utc": "2026-12-09T02:10:18.745547+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S0",
+    "pipeline": "G-F",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:10:18.749117+00:00",
+    "finished_at_utc": "2026-12-09T02:10:37.409488+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S0",
+    "pipeline": "G-A",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:10:37.413131+00:00",
+    "finished_at_utc": "2026-12-09T02:10:56.644588+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S1",
+    "pipeline": "D-F",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:10:56.648285+00:00",
+    "finished_at_utc": "2026-12-09T02:11:05.737552+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S1",
+    "pipeline": "D-A",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:11:05.741544+00:00",
+    "finished_at_utc": "2026-12-09T02:11:14.632587+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S1",
+    "pipeline": "G-F",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:11:14.636926+00:00",
+    "finished_at_utc": "2026-12-09T02:11:24.097672+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S1",
+    "pipeline": "G-A",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:11:24.101986+00:00",
+    "finished_at_utc": "2026-12-09T02:11:33.863313+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S2",
+    "pipeline": "D-F",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:11:33.867722+00:00",
+    "finished_at_utc": "2026-12-09T02:11:43.712992+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S2",
+    "pipeline": "D-A",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:11:43.717810+00:00",
+    "finished_at_utc": "2026-12-09T02:11:53.582936+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S2",
+    "pipeline": "G-F",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:11:53.587588+00:00",
+    "finished_at_utc": "2026-12-09T02:12:04.053863+00:00",
+    "independent_audit_passed": true
+  },
+  {
+    "condition": "S2",
+    "pipeline": "G-A",
+    "status": "completed",
+    "started_at_utc": "2026-12-09T02:12:04.058986+00:00",
+    "finished_at_utc": "2026-12-09T02:12:14.698539+00:00",
+    "independent_audit_passed": true
+  }
+]

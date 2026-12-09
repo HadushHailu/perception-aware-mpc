@@ -1,0 +1,10 @@
+{
+  "frozen_execution_source_hashes_passed": true,
+  "tested_source_hashes_match_execution_snapshot": true,
+  "test_count": 58,
+  "new_numeric_trials_after_protocol_execution": 0,
+  "all_four_numeric_sources_match_accepted_saved_problem_version": true,
+  "numeric_sources_changed_after_outcome": false,
+  "accepted_plan_audit_scope": "zero_accepted_plans_no_accepted_plan_certificate_coverage",
+  "failed_candidate_scope": "forecasts_and_converged_intermediate_stages_independently_checked_QP_residuals_only_logged"
+}

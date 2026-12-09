@@ -1,0 +1,35 @@
+{
+  "study_id": "patil_qp_capture_v1",
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "status": "qp_failure",
+      "accepted": false,
+      "planning_wall_s": 14.332764642997063,
+      "captured_qps": 1,
+      "legacy_stages_and_iteration_counts_match": true,
+      "legacy_final_control_max_error": 0.0,
+      "independent_polished_QP_certificate_passed": true,
+      "capture_validation_passed": true
+    },
+    {
+      "case_id": "rotating_camera",
+      "status": "qp_failure",
+      "accepted": false,
+      "planning_wall_s": 20.756412763992557,
+      "captured_qps": 1,
+      "legacy_stages_and_iteration_counts_match": true,
+      "legacy_final_control_max_error": 0.0,
+      "independent_polished_QP_certificate_passed": true,
+      "capture_validation_passed": true
+    }
+  ],
+  "validation_passed": true,
+  "planner_replays": 2,
+  "wall_s": 35.26549365300161,
+  "new_robot_episodes": 0,
+  "commands_applied": 0,
+  "sensor_frames": 0,
+  "acceptance_policy_changed_during_capture": false,
+  "closed_loop_validation_passed": false
+}

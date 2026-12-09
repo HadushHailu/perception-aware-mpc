@@ -1,0 +1,27 @@
+{
+  "status": "not_admitted",
+  "setup_ready": false,
+  "bounded_execution_finished": true,
+  "robot_episodes": 2,
+  "independent_retired_seed_pairs": 1,
+  "fault_episodes": 0,
+  "adaptive_episodes": 0,
+  "optimizer_calls": 73,
+  "optimizer_rejections": 11,
+  "margin_intervention_solves": 0,
+  "nominal_full_task_gate_passed": false,
+  "actual_fault_overlap_validated": false,
+  "covariance_margin_motion_effect_validated": false,
+  "additional_fresh_evaluation_episodes": 0,
+  "guard_and_saved_candidate_regression_tests_passed": 8,
+  "source_and_raw_copy_checks": 421,
+  "video_decoded": true,
+  "report_sha256": "2d9fc4225b12a505f2a0de89b3a7805e3e39d6db78dc0fe2c466f58dc35d016e",
+  "finalization_source_sha256": "ad04a88f2097f5996f15b29c4ce191e851b23d7278ca91467e6467fd18aca824",
+  "completed_240_case_archive_integrity": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "next": "No batch admitted; nominal constrained traversal remains unresolved."
+}

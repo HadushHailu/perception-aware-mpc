@@ -1,0 +1,56 @@
+GATE delay deterministic
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.040
+GATE DONE deterministic passed= True p95_ms= 48.542495402216446
+GATE delay frozen_gaussian
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.063
+GATE DONE frozen_gaussian passed= True p95_ms= 89.17273080296582
+GATE delay joint
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=3.846
+GATE DONE joint passed= True p95_ms= 4774.565230999724
+FULL delay 74001 deterministic
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.041
+JOINT update=10 ref=0.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.049
+JOINT update=15 ref=1.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.040
+JOINT update=20 ref=1.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.048
+JOINT update=25 ref=2.4 accepted=True status=Solve_Succeeded iterations=6 solve_s=0.058
+JOINT update=30 ref=2.9 accepted=True status=Solve_Succeeded iterations=6 solve_s=0.057
+JOINT update=35 ref=3.4 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.049
+JOINT update=40 ref=3.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.049
+JOINT update=45 ref=4.4 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.048
+JOINT update=50 ref=4.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.049
+JOINT update=55 ref=5.4 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.049
+JOINT update=60 ref=5.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.049
+JOINT update=65 ref=6.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.040
+JOINT update=70 ref=6.9 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.042
+JOINT update=75 ref=7.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.041
+JOINT update=80 ref=7.9 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.040
+JOINT update=85 ref=8.4 accepted=True status=Solve_Succeeded iterations=6 solve_s=0.058
+JOINT update=90 ref=8.9 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.041
+DONE deterministic physical= True rejected= 0 xy_mm= 6.901338585727842
+FULL delay 74001 frozen_gaussian
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.063
+JOINT update=10 ref=0.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.077
+JOINT update=15 ref=1.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.063
+JOINT update=20 ref=1.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.076
+JOINT update=25 ref=2.4 accepted=True status=Solve_Succeeded iterations=6 solve_s=0.089
+JOINT update=30 ref=2.9 accepted=True status=Solve_Succeeded iterations=7 solve_s=0.102
+JOINT update=35 ref=3.4 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.076
+JOINT update=40 ref=3.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.075
+JOINT update=45 ref=4.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.063
+JOINT update=50 ref=4.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.076
+JOINT update=55 ref=5.4 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.076
+JOINT update=60 ref=5.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.077
+JOINT update=65 ref=6.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.063
+JOINT update=70 ref=6.9 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.063
+JOINT update=75 ref=7.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.063
+JOINT update=80 ref=7.9 accepted=True status=Solve_Succeeded iterations=6 solve_s=0.090
+JOINT update=85 ref=8.4 accepted=True status=Solve_Succeeded iterations=6 solve_s=0.090
+JOINT update=90 ref=8.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=0.077
+DONE frozen_gaussian physical= True rejected= 0 xy_mm= 9.484862652931206
+FULL delay 74001 joint
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=3.675
+JOINT update=10 ref=0.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=4.831
+JOINT update=15 ref=1.4 accepted=True status=Solve_Succeeded iterations=5 solve_s=4.519
+JOINT update=20 ref=1.9 accepted=True status=Solve_Succeeded iterations=5 solve_s=4.750
+JOINT update=25 ref=2.4 accepted=True status=Solve_Succeeded iterations=6 solve_s=5.634
+DONE joint physical= False rejected= 3 xy_mm= 387.32370324996356

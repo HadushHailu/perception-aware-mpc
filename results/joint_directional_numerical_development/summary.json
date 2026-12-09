@@ -1,0 +1,100 @@
+[
+  {
+    "version": "v1",
+    "scope": "Retired-seed 0.5 s numerical smoke; not a placement trial",
+    "updates": 5,
+    "accepted": 0,
+    "mean_solve_s": 20.052788782399148,
+    "settings": {
+      "gain_regularization": 1e-07,
+      "projection_variance_floor": 1e-08,
+      "input_variance_floor": 1e-08,
+      "input_risk_budget": 0.05,
+      "future_information_scale": 1.0,
+      "process_speed_weight": 0.5,
+      "fov_transition_width": 0.1,
+      "near_transition_m": 0.01,
+      "joint_process_floor_rad": 1e-06,
+      "jacobian_regularization": 0.0001,
+      "max_delay_steps": 6,
+      "max_iterations": 400,
+      "solver_tolerance": 1e-06,
+      "max_cpu_time_s": 20.0,
+      "gain_variable_scale": 1000.0,
+      "hessian_approximation": "limited-memory",
+      "ad_batch_size": 8,
+      "jit": true,
+      "jit_flags": [
+        "-O0"
+      ],
+      "progress_every": 1
+    }
+  },
+  {
+    "version": "v2",
+    "scope": "Retired-seed 0.5 s numerical smoke; not a placement trial",
+    "updates": 5,
+    "accepted": 0,
+    "mean_solve_s": 20.009280490000673,
+    "settings": {
+      "gain_regularization": 1e-07,
+      "projection_variance_floor": 1e-08,
+      "input_variance_floor": 1e-08,
+      "input_risk_budget": 0.05,
+      "future_information_scale": 1.0,
+      "process_speed_weight": 0.5,
+      "fov_transition_width": 0.1,
+      "near_transition_m": 0.01,
+      "joint_process_floor_rad": 1e-06,
+      "jacobian_regularization": 0.0001,
+      "max_delay_steps": 6,
+      "max_iterations": 400,
+      "solver_tolerance": 1e-06,
+      "max_cpu_time_s": 20.0,
+      "gain_variable_scale": 100.0,
+      "hessian_approximation": "limited-memory",
+      "ad_batch_size": 8,
+      "jit": true,
+      "jit_flags": [
+        "-O0"
+      ],
+      "progress_every": 1,
+      "feedback_parameterization": "task_space",
+      "task_space_gain_limit_s_inv": 20.0
+    }
+  },
+  {
+    "version": "v3",
+    "scope": "Retired-seed 0.5 s numerical smoke; not a placement trial",
+    "updates": 5,
+    "accepted": 5,
+    "mean_solve_s": 1.2006177395989652,
+    "settings": {
+      "gain_regularization": 1e-07,
+      "projection_variance_floor": 1e-08,
+      "input_variance_floor": 1e-08,
+      "input_risk_budget": 0.05,
+      "future_information_scale": 1.0,
+      "process_speed_weight": 0.5,
+      "fov_transition_width": 0.1,
+      "near_transition_m": 0.01,
+      "joint_process_floor_rad": 1e-06,
+      "jacobian_regularization": 0.0001,
+      "max_delay_steps": 6,
+      "max_iterations": 400,
+      "solver_tolerance": 1e-06,
+      "max_cpu_time_s": 20.0,
+      "gain_variable_scale": 100.0,
+      "hessian_approximation": "exact",
+      "ad_batch_size": 1,
+      "jit": true,
+      "jit_flags": [
+        "-O1",
+        "-fno-inline"
+      ],
+      "progress_every": 1,
+      "feedback_parameterization": "task_space",
+      "task_space_gain_limit_s_inv": 20.0
+    }
+  }
+]

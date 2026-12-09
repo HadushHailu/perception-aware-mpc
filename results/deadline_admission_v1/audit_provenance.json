@@ -1,0 +1,10 @@
+{
+  "snapshot_hashes_match": true,
+  "current_files_differ_from_execution_snapshot": [
+    "docs/DEADLINE_EXECUTION_SPEC.md",
+    "perception_mpc/analysis/episode_score.py",
+    "perception_mpc/simulation/replay.py",
+    "tests/test_deadline.py"
+  ],
+  "posthoc_scorer_sha256": "6dfa85fdb74b423d022aa0a431da293590a6bb54c23c9adab0e504351ce84c20"
+}

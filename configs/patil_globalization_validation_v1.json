@@ -1,0 +1,92 @@
+{
+  "study_id": "patil_globalization_validation_v1",
+  "frozen_before_saved_stage_validation": true,
+  "frozen_timestamp_utc": "2026-12-08T23:48:40.379793+00:00",
+  "base_configuration": "configs/patil_2014_reconstruction_v1.json",
+  "maximum_saved_stage_solves": 2,
+  "maximum_full_plan_calls": 0,
+  "maximum_new_robot_episodes": 0,
+  "entry_policy": "original_alpha_27_stage_first_pretrial_controls_reset_trust_curvature_and_sampling_as_original_stage",
+  "per_saved_stage_iteration_limit": 40,
+  "per_saved_stage_wall_limit_s": 60,
+  "globalization_settings": {
+    "maximum_points_per_future_pose": 8,
+    "maximum_memory_radius_rad": 0.001,
+    "short_step_fraction_threshold": 0.25,
+    "accepted_step_trust_multiplier": 2.0,
+    "memory_policy": "nearest_point_per_feature_set_recompute_slopes_prune_on_refinement",
+    "certificate_policy": "all_used_points_inside_recorded_radius_final_radius_unchanged"
+  },
+  "branch_settings": {
+    "sampling_radius_init_rad": 0.001,
+    "sampling_radius_final_rad": 1e-07,
+    "sampling_radius_multiplier": 0.1,
+    "gradient_difference_steps_rad": [
+      1e-07,
+      1e-08,
+      1e-09
+    ],
+    "sampling_directions": "coordinate_axes_and_two_full_diagonals",
+    "dual_simplex_tolerance": 1e-06,
+    "curvature_policy": "damped_bfgs_only_between_single_branch_models",
+    "line_search_max_halvings": 16,
+    "sampling_refinement_trust_policy": "retain_current_trust_radius",
+    "branch_representative_policy": "try_all_observed_points_keep_smooth_samples_record_unusable_points"
+  },
+  "acceptance_policy": "both_stages_converged_with_independently_checked_final_radius_certificates_and_forecasts_no_post_result_tuning",
+  "unchanged": "physical_model_objective_constraints_tolerances_homotopy_and_original_outer_limits",
+  "limitations": [
+    "saved_stage_only_not_full_homotopy",
+    "sixty_second_standalone_ceiling_not_original_remaining_plan_time",
+    "shared_visibility_geometry",
+    "finite_sampled_local_certificate_not_exact_Clarke_stationarity",
+    "custom_numerical_extension_not_verified_author_implementation"
+  ],
+  "cases": [
+    {
+      "id": "fixed_camera",
+      "rotating_camera": false,
+      "saved_record": "results/patil_closed_loop_validation_v3/fixed_camera/step_00.json",
+      "stage_index": -1,
+      "entry_iteration": 0,
+      "alpha": 27.0
+    },
+    {
+      "id": "rotating_camera",
+      "rotating_camera": true,
+      "saved_record": "results/patil_closed_loop_validation_v3/rotating_camera/step_00.json",
+      "stage_index": -1,
+      "entry_iteration": 0,
+      "alpha": 27.0
+    }
+  ],
+  "source_and_input_sha256": {
+    "configs/patil_2014_reconstruction_v1.json": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "perception_mpc/benchmarks/patil_geometry.py": "642eb1a9aee20809d003100cf3d507d87502d1a0bdcffb5f36900834099e5c94",
+    "perception_mpc/benchmarks/patil_mpc.py": "bc839d3eebaf5099827a1e8623c44b1eaeab8acf254c2c41978b29925abe8478",
+    "perception_mpc/benchmarks/patil_nonsmooth.py": "227eee206e67971c5589264133c634027df4c22fb15c4ebec512978855a9759b",
+    "perception_mpc/benchmarks/patil_globalization.py": "752af29b3ce015adcb54c91dc7024078edc8f54d9566d534c3df9c25eaea2823",
+    "perception_mpc/benchmarks/patil_qp_certificate.py": "74972b6516e5d43d4defe5eddb3b92213991a0d57ba9c2618940ba2371e16a2f",
+    "perception_mpc/experiments/validate_patil_reconstruction.py": "ba949c328cfc3bd59f75757fb317255df9dca4dec10d25d196f7a35814bd05a8",
+    "perception_mpc/experiments/validate_patil_globalization.py": "992974c7bf98b74b13d37770c3af6e77ce7cbad5f88e87e48d52902ce5a77511",
+    "perception_mpc/analysis/audit_patil_nonsmooth.py": "bd001321af550f224d446b3d815c6ea593eaede11382d92967dea4e4bd2e06a1",
+    "perception_mpc/analysis/audit_patil_directional.py": "a4868186c7bbb0939e6874af498c5cee28712a43c96dee64ba12999e2904da29",
+    "tests/test_patil_belief.py": "450a58f01cca03a5ad06778e2e4a3f7c72b4b54afc05a73c98e57198fa0d1677",
+    "tests/test_patil_reconstruction.py": "b5657d09d79231e886ecc5e18843ed0391c30f1b5ec5996daacf338eef768754",
+    "tests/test_patil_closed_loop_audit.py": "a09c729260189de77a735bd2a3878bb19e7e644671ef3bedb2662df1951460ec",
+    "tests/test_patil_closed_loop_freeze.py": "4d1bacc3ec16a3946a37bec44d836e68d86be0ecd2406ca22c26414a4283ea2e",
+    "tests/test_patil_nondetection.py": "9125aa5a4f461467f2a299cb289f97d6eb897c25ae5900fcd26e154964932f2a",
+    "tests/test_patil_solver_safeguards.py": "26777954cc8df85fd62b4959a5b0359c20b30c60771875af8ec6c58b5acef9c0",
+    "tests/test_patil_nonsmooth.py": "6f994d85098b1089bbc0fd6ddfa68a940171a22e3ee879a96fff5f65972ec304",
+    "tests/test_patil_nonsmooth_audit.py": "7bf1c903d2baae10c54f900d6d7dcd92dfa31f620df0cc053d385518019c61b7",
+    "tests/test_patil_qp_certificate.py": "5867e08f336ebf110732bc44daba7ebd07fb66f6431d7c98267cf1c923c024c0",
+    "tests/test_patil_globalization.py": "6a0a655d6ef0636430566760ec69de807b387f77841984e98402ee075916851c",
+    "tests/fixtures/patil_rejected_branch_point.json": "0dceb563b3035199601f4cd342183d95e7b08ef8b5ebd6b966fbce2451d46871",
+    "tests/fixtures/patil_branch_representative.json": "3906955b030c7976451ea77cc38ca9bff15f398a87fbaa5a1e980037bd30a317",
+    "outputs/checks/patil_globalization_v1/targeted_tests.log": "389fa3fb415b7f13426b2554f97311b7ff39cd88b2e89b86b00ebc799e2ff4e4",
+    "outputs/checks/patil_globalization_v1/targeted_tests.json": "719c345f79e5a6f9321628137ad0d38f622e02b577b74b261e0e33acf886ad7b",
+    "results/patil_closed_loop_validation_v3/fixed_camera/step_00.json": "5c258fd024e4b055c61088fa7e0d9e4e92cedc48725198e8ebee1b4b40227284",
+    "results/patil_closed_loop_validation_v3/rotating_camera/step_00.json": "fa82696310674470b453e95fcf14ffe169642c322691af587bccdbbbc3ec42ca"
+  }
+}

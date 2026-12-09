@@ -1,0 +1,37 @@
+[
+  {
+    "original_path": "episodes/S0_G-F/belief.json",
+    "archive_path": "episodes/S0_G-F/belief.json.gz",
+    "original_sha256": "86684c6494e9488bdfe51359ba911aa43ca9e0fe78bed9672b0a843e33337058",
+    "original_size_bytes": 686942,
+    "compressed_sha256": "dc0767643eec2ae1a8f0b284814160ffa5e88d7b0391b0e75831470f12438461"
+  },
+  {
+    "original_path": "episodes/S0_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "feeb9030f86dd0440b6ea85e8f2e7be7b8e7cab8b11dde5fa2ab821c10ea2c2f",
+    "original_size_bytes": 466429,
+    "compressed_sha256": "ca613bf983924b3a204e01e47cb9aeb62b638f54faeb9ca079b5a9ab6687888a"
+  },
+  {
+    "original_path": "episodes/S0_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_G-F/joint_policy.json.gz",
+    "original_sha256": "f2328e17ddb72b64eda54576229db0437bae5c4a60d9fa21d16bb84da16d4ce3",
+    "original_size_bytes": 4169323,
+    "compressed_sha256": "408997cae11cd6dc7949a8e80b26e0cb2ff170c84238d3b316ead55f2e0b899a"
+  },
+  {
+    "original_path": "episodes/S0_G-F/recording/model.mjb",
+    "archive_path": "episodes/S0_G-F/recording/model.mjb.gz",
+    "original_sha256": "09f689da9ddcc4a930cce9b7303ef5726cc6f8af676427fe03ca2c4c19923358",
+    "original_size_bytes": 32846780,
+    "compressed_sha256": "7f4140c0e35cab0e5f0ca989bac62a3ac7ead9d205a084c744610051a422c8b5"
+  },
+  {
+    "original_path": "episodes/S0_G-F/recording/updates.json",
+    "archive_path": "episodes/S0_G-F/recording/updates.json.gz",
+    "original_sha256": "e76dd60b8b90c7e0bd88908fae610661ce62d4ad9eec77e173bcfdfd81570e58",
+    "original_size_bytes": 558345,
+    "compressed_sha256": "3a1be153d3094511f30963a8762c072859356e58285775510b22fe0e71777a74"
+  }
+]

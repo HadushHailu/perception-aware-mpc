@@ -1,0 +1,36 @@
+[
+  {
+    "scenario": "nominal",
+    "success": true,
+    "collision": false,
+    "optimizer_failures": 0,
+    "audit": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "43b3c285c91f4aae6f10fbe97665593da26e7908eb0c1bf03669ded3e45059ea"
+    }
+  },
+  {
+    "scenario": "combined",
+    "success": true,
+    "collision": false,
+    "optimizer_failures": 0,
+    "audit": {
+      "passed": true,
+      "samples": 8110,
+      "physics_transitions": 7950,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "ca394fce70a46edbcec1236aae41d058c2820b09bd97ac3d1c47afe3139f2b86"
+    }
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "episode": "combined/grasp_73011/deterministic",
+    "audit": {
+      "passed": true,
+      "samples": 8110,
+      "physics_transitions": 7950,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "412280255c8f0781eb3d4c4333eeb15f716e6cab6f193c5bbd5c163c738da345"
+    }
+  },
+  {
+    "episode": "combined/grasp_73011/frozen_gaussian",
+    "audit": {
+      "passed": true,
+      "samples": 8110,
+      "physics_transitions": 7950,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "993f9b36dc91ab973810b5bba05138b1442459d477b7770184274d6e97929292"
+    }
+  },
+  {
+    "episode": "combined/grasp_73011/joint",
+    "audit": {
+      "passed": true,
+      "samples": 8110,
+      "physics_transitions": 7950,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "466b957e90f5789ec5779362a854bf6109cdc86c0424d398b18feab8b988ad0e"
+    }
+  },
+  {
+    "episode": "combined/grasp_73012/deterministic",
+    "audit": {
+      "passed": true,
+      "samples": 8110,
+      "physics_transitions": 7950,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "e855b21b743ff906583ce1373a07a80ad875860dfb2f7ef9647b29cd459ff79f"
+    }
+  },
+  {
+    "episode": "combined/grasp_73012/frozen_gaussian",
+    "audit": {
+      "passed": true,
+      "samples": 8110,
+      "physics_transitions": 7950,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "a70e2de52520eaae4437a519d03c62fd4b61d396bd1f10498753995ac3f72d71"
+    }
+  },
+  {
+    "episode": "combined/grasp_73012/joint",
+    "audit": {
+      "passed": true,
+      "samples": 8110,
+      "physics_transitions": 7950,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "8e4a61a82c61c9da05c7455ee1a08c873671edac1e90cb37a3845b5a9295bab3"
+    }
+  },
+  {
+    "episode": "gate/combined/deterministic",
+    "audit": {
+      "passed": true,
+      "samples": 511,
+      "physics_transitions": 500,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "c4aac0b64573d4809143b023881d04c9fe06efe1051c13f1f75da4a11c6ad5e7"
+    }
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "audit": {
+      "passed": true,
+      "samples": 511,
+      "physics_transitions": 500,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "32e6fce11786811ff530c41970e6dd299902541ccb56528c1738f717a5ce9249"
+    }
+  },
+  {
+    "episode": "gate/combined/joint",
+    "audit": {
+      "passed": true,
+      "samples": 511,
+      "physics_transitions": 500,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "5bed5917d221cc6dc80e55e52a9476e9a3dd4b096c1e5b7940606ce3110828da"
+    }
+  },
+  {
+    "episode": "gate/nominal/deterministic",
+    "audit": {
+      "passed": true,
+      "samples": 511,
+      "physics_transitions": 500,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "fcb33b557274f007ab86e0f86f6f480d8714a117604bb194980037929ddb9cc1"
+    }
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "audit": {
+      "passed": true,
+      "samples": 511,
+      "physics_transitions": 500,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "b38630e274aca3694661bb495aa761d270025af7c5c18368ce05482be85a082b"
+    }
+  },
+  {
+    "episode": "gate/nominal/joint",
+    "audit": {
+      "passed": true,
+      "samples": 511,
+      "physics_transitions": 500,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "aac964885a04f6e1d0fb49add6d90dfe603e665c38a057dd3fb8a672c08f39f4"
+    }
+  },
+  {
+    "episode": "nominal/grasp_73011/deterministic",
+    "audit": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "eb14f10eb91397d0c5c0d2a6126833e236d486037c5e7d29376680e805a7d3cf"
+    }
+  },
+  {
+    "episode": "nominal/grasp_73011/frozen_gaussian",
+    "audit": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "df9d37b158d90d1c559d5e87b107c50b220d58ce663b796431d05129016bfe99"
+    }
+  },
+  {
+    "episode": "nominal/grasp_73011/joint",
+    "audit": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "725282922125885b083bcd45919bc7fdb07c34874823cf2d530f77bf3a1b5e10"
+    }
+  },
+  {
+    "episode": "nominal/grasp_73012/deterministic",
+    "audit": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "5a6648a64f13666e3db27eb5e99387aa18811c4262eca0076391ae74f3bceed2"
+    }
+  },
+  {
+    "episode": "nominal/grasp_73012/frozen_gaussian",
+    "audit": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "ae7e43825ef93a1aa94e9ac33c8e948479c36e8a1a4c87ca34e9e97eb80efeaf"
+    }
+  },
+  {
+    "episode": "nominal/grasp_73012/joint",
+    "audit": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "d426f27fd98a35e09330ec026478947fa6dcfe17b925e1ab906281ed53b28acb"
+    }
+  }
+]

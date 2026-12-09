@@ -1,0 +1,12 @@
+{
+  "study": "unknown_grasp_mpc_v1",
+  "grasp_seeds": [501, 502, 503],
+  "sensor_seeds": [601, 602, 603],
+  "methods": ["belief-paused", "belief-grasp-fixed", "belief-grasp-calibrated"],
+  "scenarios": ["nominal", "delay", "combined"],
+  "control_period_s": 0.1,
+  "timeout_seconds": 18.0,
+  "placement_tolerance_xy_m": 0.01,
+  "process_force_std_n": 0.0,
+  "motion_covariance_model": "results/motion_covariance_calibration_v1/calibrated_model.json"
+}

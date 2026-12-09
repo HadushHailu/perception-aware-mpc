@@ -1,0 +1,31 @@
+{
+  "study_id": "patil_mechanism_diagnostic_v1",
+  "frozen_before_execution": true,
+  "scope": "offline_failure_diagnosis_and_scripted_sensor_mechanism_not_performance",
+  "base_configuration": "configs/patil_2014_reconstruction_v1.json",
+  "base_configuration_sha256": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+  "saved_failure": "results/patil_closed_loop_validation_v1/rotating_camera/step_01.json",
+  "saved_failure_sha256": "77f7e651bc9665ae31123b7b4924d364fc9af444ac4061aeae8670a0a6fcef87",
+  "whole_rollout_difference_steps_rad_s": [0.0001, 0.00001, 0.000001],
+  "geometry_difference_steps_rad": [0.0001, 0.00001, 0.000001],
+  "maximum_saved_problem_optimizer_replays": 1,
+  "replay_parameters": "unchanged_controller_and_base_settings",
+  "line_probe_fractions": [-1.0, -0.5, -0.1, 0.0, 0.1, 0.5, 1.0],
+  "maximum_new_robot_episodes": 0,
+  "maximum_robot_commands_applied": 0,
+  "scripted_sensor_fixture": {
+    "rotating_camera": false,
+    "estimated_object": "centroid_of_largest_visible_triangle_at_initial_joint_mean",
+    "hidden_object": "20mm_beyond_nearest_exterior_witness_along_mean_to_witness_ray",
+    "hidden_object_exterior_distance_m": 0.02,
+    "command_rad_s": [0.0, 0.0, 0.0],
+    "sensor_noise_sample": "zero_deterministic_mechanism_fixture",
+    "frame_index": 0,
+    "acquisition_conditions": ["completed", "camera_dropout"],
+    "oracle": "independent_scalar_truncnorm_moments_then_sequential_full_Gaussian_moment_matching",
+    "posterior_mean_tolerance": 1e-9,
+    "posterior_covariance_tolerance": 1e-10
+  },
+  "controller_repairs_or_parameter_tuning_in_this_protocol": false,
+  "comparative_or_calibration_claims_admitted": false
+}

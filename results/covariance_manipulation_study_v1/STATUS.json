@@ -1,0 +1,7 @@
+{
+  "status": "prepared_not_run",
+  "robot_episodes_started": 0,
+  "robot_episodes_completed": 0,
+  "MPC_calls": 0,
+  "maximum_robot_episodes": 240
+}

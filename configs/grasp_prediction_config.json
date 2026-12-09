@@ -1,0 +1,22 @@
+{
+  "study": "uncertain_grasp_prediction_v1",
+  "grasp_seeds": [101, 102, 103],
+  "sensor_seeds": [201, 202, 203],
+  "motion_time_scales": [1.0, 0.8],
+  "control_period_s": 0.05,
+  "held_reference_duration_s": 8.5,
+  "prediction_horizons_s": [0.1, 0.3, 0.6],
+  "grasp_prior_std_m": [0.012, 0.012, 0.003],
+  "offset_diffusion_m_sqrt_s": 0.001,
+  "cv_acceleration_psd_m2_s3": 0.16,
+  "cv_velocity_prior_std_m_s": 0.1,
+  "encoder_position_std_m": 0.0005,
+  "future_motion_std_m": 0.003,
+  "localization_tolerance_m": 0.01,
+  "replay_lag_s": 1.0,
+  "camera_delay_s": 0.3,
+  "noise_std_multiplier": 4.0,
+  "noise_interval_s": [4.0, 7.0],
+  "dropout_interval_s": [5.0, 6.2],
+  "scenarios": ["nominal", "delay", "noise", "dropout", "combined"]
+}

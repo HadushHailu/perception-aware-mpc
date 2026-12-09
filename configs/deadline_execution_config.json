@@ -1,0 +1,6 @@
+{
+  "budget_s": 0.1,
+  "max_plan_age_s": 0.12,
+  "application_jitter_tolerance_s": 0.002,
+  "injected_delay_s": 0.0
+}

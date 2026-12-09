@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/fmesserer/ofsmpc",
+  "commit": "6c94ee56a0cfd0b7195c8e2d9e6c948b9a8ff87e",
+  "license": "MIT",
+  "files_sha256": {
+    "LICENSE": "37029ef0699def6e9a1a4743f8974be952666d9b49e1d7d80078f4a42aabc639",
+    "README.md": "c138895de342e7076b2197e1e602407fe2ea3cc66b10813653fd66f7ab13ce9c",
+    "package_versions.txt": "148817e63d28f8160f224eeaf32b5e0a565a0fff5885fa2657ffcac676b18cf2",
+    "requirements.txt": "aa9ff7c1bf272581b85766f20d1182c3ab60ee3d07f7e43574fef2c2d4e88dec",
+    "src/ellipsoid_utils.py": "a40d552cf192254f748055dd161f8dcd85bd07b915b7245360fb93289f42ec0c",
+    "src/extendedKalmanFilter.py": "ffcd4571ebcd41dd2840121f7d27dc79488bb46d828a20eddda872cb5c26923e",
+    "src/robot_nl_probdef.py": "8d48746015d71cac79976041618c755075ac0de41e3237ff407f28ed2731a808",
+    "src/robot_nl_run_example.py": "eff1d4961a8f8edd504aaae369e502f6635c221f55f64eb9067343a42dfe0967",
+    "src/simulate_closed_loop.py": "4d207daa7c512c8e90241eb8972f9ecb9bd530cb93080f8311e01b144e4eb67d",
+    "src/solverNominalMPC.py": "10db90adb7925b35ff941ce1ef7e2b4dcbc2d0282e13b5bf62a34f3186b0ca42",
+    "src/solverOpenLoopSMPC.py": "54218a9483d1d5ea44c9d5d6787fff9551231b9e19eb7cff46806b9636e4caa1",
+    "src/solverOutputFeedbackSMPC.py": "c6b51fdc7492096e772eb445aec4bd2398d6ca3d0838a156e6d2a2711499f831",
+    "src/utils.py": "dab561da7fa6161577e368df8f8d362b190765746be66dfa23a80ee035d7eaf9"
+  },
+  "modifications": "None. Selected numerical modules and original run script; excludes binary historical results and plotting modules."
+}

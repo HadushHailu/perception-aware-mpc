@@ -1,0 +1,12 @@
+{
+  "variance_scale": 3.232731461358079,
+  "unconstrained_variance_scale": 3.232731461358079,
+  "pairs": 1392,
+  "bounds": [
+    1.0,
+    100.0
+  ],
+  "weighting": "equal_per_available_pair",
+  "uses_state_truth": false,
+  "fit_scope": "caller_supplied_development_pairs_only"
+}

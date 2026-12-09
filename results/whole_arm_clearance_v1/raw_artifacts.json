@@ -1,0 +1,10 @@
+{
+  "scope": "Posthoc analysis of the two retired deadline-v3 recordings, not new independent trials",
+  "distance_logs": "outputs/analysis/whole_arm_clearance_v3/{nominal,combined}/clearance.csv.gz",
+  "recordings": "outputs/runs/deadline_admission_v3/{nominal,combined}/recording",
+  "rejected_development": "outputs/analysis/whole_arm_clearance_v1/combined uses the inaccurate legacy backend; excluded",
+  "distance_log_sha256": {
+    "nominal": "8a28cec1e143ca70bf11ae55e1624857e48c46b795809017de4fdd13fc316f5c",
+    "combined": "d469fa224a7bc080c2779b044b3bd0979cd4269d2b0fd379366b853209ad265e"
+  }
+}

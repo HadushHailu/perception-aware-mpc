@@ -1,0 +1,1737 @@
+{
+  "status": "inner_iteration_limit",
+  "accepted": false,
+  "controls": [
+    [
+      0.48670514424179934,
+      -0.061164187876074104,
+      -0.027430939147757693,
+      6.602498316892706e-12
+    ],
+    [
+      0.1494131625864172,
+      -0.20057226760457916,
+      -0.031039176375700715,
+      8.090348839390212e-14
+    ],
+    [
+      0.10204862014564797,
+      -0.22430303112122385,
+      -0.031260236152473475,
+      2.2557020772794934e-13
+    ],
+    [
+      0.09721223805243223,
+      -0.2243111463841279,
+      -0.03126023587449585,
+      4.049414793099551e-12
+    ],
+    [
+      0.09280703243161192,
+      -0.2243006848717686,
+      -0.031260236128680285,
+      1.0370729774995066e-12
+    ],
+    [
+      0.07581202238447783,
+      -0.23098073249034207,
+      -0.031082300264616215,
+      2.7882953886163367e-13
+    ],
+    [
+      0.04158738507003303,
+      -0.2440464159899363,
+      -0.031204886006662602,
+      5.781127152916589e-13
+    ],
+    [
+      0.011095185726468825,
+      -0.2556658239193945,
+      -0.031273104966931246,
+      3.08067778176473e-14
+    ],
+    [
+      -0.022351098013327218,
+      -0.27159194262086817,
+      -0.03793177168663593,
+      -1.5028404787656603e-12
+    ],
+    [
+      -0.06933387190109358,
+      -0.2969077970307493,
+      -0.04933472726193157,
+      -1.4587368046930937e-12
+    ],
+    [
+      -0.12422130529438705,
+      -0.3285660526248959,
+      -0.06474911190941575,
+      -6.999986731303439e-13
+    ]
+  ],
+  "stages": [
+    {
+      "stage": 0,
+      "optimized_alpha": 1.0,
+      "inner_status": "converged",
+      "sqp_iterations": [
+        {
+          "iteration": 0,
+          "loss": 0.4818966527752081,
+          "violation": 0.04093763177308386,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 2.1925689090893137,
+          "step_norm_inf": 0.19028651272142255,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.5495909061002076,
+          "ratio": 0.7067467296815004,
+          "accepted": true
+        },
+        {
+          "iteration": 1,
+          "loss": 0.4679508765806051,
+          "violation": 0.024113418990055993,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 4.268579229742247,
+          "step_norm_inf": 0.09238139356508437,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 4.268730895470218,
+          "ratio": 1.0000355307280966,
+          "accepted": true
+        },
+        {
+          "iteration": 2,
+          "loss": 0.46494859529535687,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0004522350986051564,
+          "step_norm_inf": 0.053089796504498715,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.00029956092172195303,
+          "ratio": 0.6624008677033221,
+          "accepted": true
+        },
+        {
+          "iteration": 3,
+          "loss": 0.4646490343736349,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00017368949154043044,
+          "step_norm_inf": 0.031622170655016255,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.0001336977640597481,
+          "ratio": 0.7697516002493835,
+          "accepted": true
+        },
+        {
+          "iteration": 4,
+          "loss": 0.46451533660957517,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 1.5487952828456905e-05,
+          "step_norm_inf": 0.009470733311783105,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -2.9023753193857527e-05,
+          "ratio": -1.8739567143134965,
+          "accepted": false
+        },
+        {
+          "iteration": 5,
+          "loss": 0.46451533660957517,
+          "violation": 0.0,
+          "trust_radius": 0.125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.5487952828456905e-05,
+          "step_norm_inf": 0.009470733311783105,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -2.9023753193857527e-05,
+          "ratio": -1.8739567143134965,
+          "accepted": false
+        },
+        {
+          "iteration": 6,
+          "loss": 0.46451533660957517,
+          "violation": 0.0,
+          "trust_radius": 0.03125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.5487952828456905e-05,
+          "step_norm_inf": 0.009470733311783105,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -2.9023753193857527e-05,
+          "ratio": -1.8739567143134965,
+          "accepted": false
+        },
+        {
+          "iteration": 7,
+          "loss": 0.46451533660957517,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.5389103940927213e-05,
+          "step_norm_inf": 0.007812500000000002,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -2.9679457794862252e-05,
+          "ratio": -1.92860207512992,
+          "accepted": false
+        },
+        {
+          "iteration": 8,
+          "loss": 0.46451533660957517,
+          "violation": 0.0,
+          "trust_radius": 0.001953125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.0036202760780635e-05,
+          "step_norm_inf": 0.001953125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 5.252410213263392e-06,
+          "ratio": 0.5233463630078005,
+          "accepted": true
+        },
+        {
+          "iteration": 9,
+          "loss": 0.4645100841993619,
+          "violation": 0.0,
+          "trust_radius": 0.001953125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.991706476011133e-05,
+          "step_norm_inf": 0.001953125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.0840830211356067e-05,
+          "ratio": 0.5442985872630899,
+          "accepted": true
+        },
+        {
+          "iteration": 10,
+          "loss": 0.46449924336915055,
+          "violation": 0.0,
+          "trust_radius": 0.001953125,
+          "penalty": 100.0,
+          "predicted_reduction": 5.4362513400106735e-06,
+          "step_norm_inf": 0.0019531250000000004,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -1.1676568983376434e-06,
+          "ratio": -0.21479082281271986,
+          "accepted": false
+        },
+        {
+          "iteration": 11,
+          "loss": 0.46449924336915055,
+          "violation": 0.0,
+          "trust_radius": 0.00048828125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.8788752872115515e-06,
+          "step_norm_inf": 0.0004882812500000001,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.0842021724855044e-19,
+            "stationarity_residual": 2.394445241893071e-14,
+            "complementarity": 2.1529777045526865e-09,
+            "polish_iterations": 11
+          },
+          "actual_reduction": 2.1170121800029307e-06,
+          "ratio": 1.1267443850117371,
+          "accepted": true
+        },
+        {
+          "iteration": 12,
+          "loss": 0.46449712635697055,
+          "violation": 0.0,
+          "trust_radius": 0.000732421875,
+          "penalty": 100.0,
+          "predicted_reduction": 2.9949040091851063e-06,
+          "step_norm_inf": 0.0007324218750000026,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 3.2532409610652735e-06,
+          "ratio": 1.086258842048984,
+          "accepted": true
+        },
+        {
+          "iteration": 13,
+          "loss": 0.4644938731160095,
+          "violation": 0.0,
+          "trust_radius": 0.0010986328125,
+          "penalty": 100.0,
+          "predicted_reduction": 4.380350397768707e-06,
+          "step_norm_inf": 0.0010986328125000017,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -4.684562331325193e-06,
+          "ratio": -1.0694492234482993,
+          "accepted": false
+        },
+        {
+          "iteration": 14,
+          "loss": 0.4644938731160095,
+          "violation": 0.0,
+          "trust_radius": 0.000274658203125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.2211502102306865e-06,
+          "step_norm_inf": 0.00027465820312500087,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.2534267969099844e-06,
+          "ratio": 1.0264312992856142,
+          "accepted": true
+        },
+        {
+          "iteration": 15,
+          "loss": 0.46449261968921257,
+          "violation": 0.0,
+          "trust_radius": 0.0004119873046875,
+          "penalty": 100.0,
+          "predicted_reduction": 1.8239058709341472e-06,
+          "step_norm_inf": 0.00041198730468750087,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -9.697920052009756e-07,
+          "ratio": -0.5317116528082004,
+          "accepted": false
+        },
+        {
+          "iteration": 16,
+          "loss": 0.46449261968921257,
+          "violation": 0.0,
+          "trust_radius": 0.000102996826171875,
+          "penalty": 100.0,
+          "predicted_reduction": 4.7358743342016656e-07,
+          "step_norm_inf": 0.00010299682617187673,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 4.7484901294359005e-07,
+          "ratio": 1.0026638787991324,
+          "accepted": true
+        },
+        {
+          "iteration": 17,
+          "loss": 0.46449214484019963,
+          "violation": 0.0,
+          "trust_radius": 0.0001544952392578125,
+          "penalty": 100.0,
+          "predicted_reduction": 6.927805274221784e-07,
+          "step_norm_inf": 0.00015449523925781337,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 3.6942794190419903e-07,
+          "ratio": 0.533253934372019,
+          "accepted": true
+        },
+        {
+          "iteration": 18,
+          "loss": 0.4644917754122577,
+          "violation": 0.0,
+          "trust_radius": 0.0001544952392578125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.394296705212508e-06,
+          "step_norm_inf": 0.00015449523925781423,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 4.896299500289913e-07,
+          "ratio": 0.3511662533509076,
+          "accepted": true
+        },
+        {
+          "iteration": 19,
+          "loss": 0.4644912857823077,
+          "violation": 0.0,
+          "trust_radius": 0.0001544952392578125,
+          "penalty": 100.0,
+          "predicted_reduction": 3.151956056979324e-07,
+          "step_norm_inf": 0.0001544952392578125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 4.7061304464524056e-08,
+          "ratio": 0.14930825053958793,
+          "accepted": true
+        },
+        {
+          "iteration": 20,
+          "loss": 0.46449123872100323,
+          "violation": 0.0,
+          "trust_radius": 0.0001544952392578125,
+          "penalty": 100.0,
+          "predicted_reduction": 7.051309259575507e-07,
+          "step_norm_inf": 0.0001544952392578151,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -1.0149429530148524e-07,
+          "ratio": -0.14393680884675203,
+          "accepted": false
+        },
+        {
+          "iteration": 21,
+          "loss": 0.46449123872100323,
+          "violation": 0.0,
+          "trust_radius": 3.8623809814453125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 3.316214883276784e-07,
+          "step_norm_inf": 3.8623809814455944e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          }
+        }
+      ],
+      "violation": 0.0,
+      "audit_alpha": 3.0,
+      "binary_error": 0.48320879373009934,
+      "audited_loss": 0.42415194372308473
+    },
+    {
+      "stage": 1,
+      "optimized_alpha": 3.0,
+      "inner_status": "converged",
+      "sqp_iterations": [
+        {
+          "iteration": 0,
+          "loss": 0.42415194372308473,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.016166691864138008,
+          "step_norm_inf": 0.5,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.018795720944479344,
+          "ratio": -1.1626201020242872,
+          "accepted": false
+        },
+        {
+          "iteration": 1,
+          "loss": 0.42415194372308473,
+          "violation": 0.0,
+          "trust_radius": 0.125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.010102640318316767,
+          "step_norm_inf": 0.125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.004898006797138421,
+          "ratio": -0.4848244263688182,
+          "accepted": false
+        },
+        {
+          "iteration": 2,
+          "loss": 0.42415194372308473,
+          "violation": 0.0,
+          "trust_radius": 0.03125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0037862447698562636,
+          "step_norm_inf": 0.03125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -7.85348132711361e-05,
+          "ratio": -0.020742138462991524,
+          "accepted": false
+        },
+        {
+          "iteration": 3,
+          "loss": 0.42415194372308473,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0010764089633305883,
+          "step_norm_inf": 0.0078125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.0002853388595131512,
+          "ratio": 0.2650840612012978,
+          "accepted": true
+        },
+        {
+          "iteration": 4,
+          "loss": 0.4238666048635716,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00023256635378367623,
+          "step_norm_inf": 0.007812500000000002,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.00023789155826592356,
+          "ratio": 1.022897570502398,
+          "accepted": true
+        },
+        {
+          "iteration": 5,
+          "loss": 0.42362871330530566,
+          "violation": 0.0,
+          "trust_radius": 0.01171875,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0002695946266137225,
+          "step_norm_inf": 0.01171875,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.0002518067997164253,
+          "ratio": 0.9340200985430478,
+          "accepted": true
+        },
+        {
+          "iteration": 6,
+          "loss": 0.42337690650558923,
+          "violation": 0.0,
+          "trust_radius": 0.017578125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00033224612880487255,
+          "step_norm_inf": 0.017578125000000003,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.00020163168296272183,
+          "ratio": 0.6068744388023847,
+          "accepted": true
+        },
+        {
+          "iteration": 7,
+          "loss": 0.4231752748226265,
+          "violation": 0.0,
+          "trust_radius": 0.017578125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00025220610528103383,
+          "step_norm_inf": 0.017578125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.00025500234660319476,
+          "ratio": 1.0110871278038456,
+          "accepted": true
+        },
+        {
+          "iteration": 8,
+          "loss": 0.4229202724760233,
+          "violation": 0.0,
+          "trust_radius": 0.0263671875,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00024077719602592218,
+          "step_norm_inf": 0.0263671875,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.00023875307594228845,
+          "ratio": 0.9915933895857155,
+          "accepted": true
+        },
+        {
+          "iteration": 9,
+          "loss": 0.42268151940008103,
+          "violation": 0.0,
+          "trust_radius": 0.03955078125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00023158205611371223,
+          "step_norm_inf": 0.03955078125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.0003244695006352494,
+          "ratio": -1.4010994896596272,
+          "accepted": false
+        },
+        {
+          "iteration": 10,
+          "loss": 0.42268151940008103,
+          "violation": 0.0,
+          "trust_radius": 0.0098876953125,
+          "penalty": 100.0,
+          "predicted_reduction": 8.085424339980152e-05,
+          "step_norm_inf": 0.0098876953125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 5.163612387476535e-05,
+          "ratio": 0.6386322065922901,
+          "accepted": true
+        },
+        {
+          "iteration": 11,
+          "loss": 0.42262988327620626,
+          "violation": 0.0,
+          "trust_radius": 0.0098876953125,
+          "penalty": 100.0,
+          "predicted_reduction": 6.359118773876737e-05,
+          "step_norm_inf": 0.0098876953125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -2.4879620640350097e-05,
+          "ratio": -0.3912432134866798,
+          "accepted": false
+        },
+        {
+          "iteration": 12,
+          "loss": 0.42262988327620626,
+          "violation": 0.0,
+          "trust_radius": 0.002471923828125,
+          "penalty": 100.0,
+          "predicted_reduction": 2.282934439701882e-05,
+          "step_norm_inf": 0.0024719238281250004,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.955809835813005e-05,
+          "ratio": 0.8567087174296627,
+          "accepted": true
+        },
+        {
+          "iteration": 13,
+          "loss": 0.42261032517784813,
+          "violation": 0.0,
+          "trust_radius": 0.0037078857421875,
+          "penalty": 100.0,
+          "predicted_reduction": 2.623583549857427e-05,
+          "step_norm_inf": 0.0037078857421875,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 2.758599533253525e-05,
+          "ratio": 1.0514624294711084,
+          "accepted": true
+        },
+        {
+          "iteration": 14,
+          "loss": 0.4225827391825156,
+          "violation": 0.0,
+          "trust_radius": 0.00556182861328125,
+          "penalty": 100.0,
+          "predicted_reduction": 5.581308716516328e-05,
+          "step_norm_inf": 0.005561828613281256,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -7.641545915004766e-05,
+          "ratio": -1.3691315609171986,
+          "accepted": false
+        },
+        {
+          "iteration": 15,
+          "loss": 0.4225827391825156,
+          "violation": 0.0,
+          "trust_radius": 0.0013904571533203125,
+          "penalty": 100.0,
+          "predicted_reduction": 2.5771816568772412e-05,
+          "step_norm_inf": 0.001390457153320315,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -2.268562874946367e-05,
+          "ratio": -0.8802495039077587,
+          "accepted": false
+        },
+        {
+          "iteration": 16,
+          "loss": 0.4225827391825156,
+          "violation": 0.0,
+          "trust_radius": 0.0003476142883300781,
+          "penalty": 100.0,
+          "predicted_reduction": 9.563355240220154e-06,
+          "step_norm_inf": 0.0003476142883300807,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -2.3793744338695966e-06,
+          "ratio": -0.24880121820245402,
+          "accepted": false
+        },
+        {
+          "iteration": 17,
+          "loss": 0.4225827391825156,
+          "violation": 0.0,
+          "trust_radius": 8.690357208251953e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 2.593490008320116e-06,
+          "step_norm_inf": 8.690357208252213e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          }
+        }
+      ],
+      "violation": 0.0,
+      "audit_alpha": 9.0,
+      "binary_error": 0.45036697148240434,
+      "audited_loss": 0.33872946459552933
+    },
+    {
+      "stage": 2,
+      "optimized_alpha": 9.0,
+      "inner_status": "converged",
+      "sqp_iterations": [
+        {
+          "iteration": 0,
+          "loss": 0.33872946459552933,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.002213475196522158,
+          "step_norm_inf": 0.2085536314098217,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.013115797312900523,
+          "ratio": -5.925432249481829,
+          "accepted": false
+        },
+        {
+          "iteration": 1,
+          "loss": 0.33872946459552933,
+          "violation": 0.0,
+          "trust_radius": 0.125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.002009084022242538,
+          "step_norm_inf": 0.125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.0065777218284741035,
+          "ratio": -3.2739904133686033,
+          "accepted": false
+        },
+        {
+          "iteration": 2,
+          "loss": 0.33872946459552933,
+          "violation": 0.0,
+          "trust_radius": 0.03125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0009516988406994784,
+          "step_norm_inf": 0.03125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.0013190980662280971,
+          "ratio": -1.386045679385916,
+          "accepted": false
+        },
+        {
+          "iteration": 3,
+          "loss": 0.33872946459552933,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00032610979126676385,
+          "step_norm_inf": 0.0078125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.00025195488406437594,
+          "ratio": -0.7726075414223676,
+          "accepted": false
+        },
+        {
+          "iteration": 4,
+          "loss": 0.33872946459552933,
+          "violation": 0.0,
+          "trust_radius": 0.001953125,
+          "penalty": 100.0,
+          "predicted_reduction": 8.937855845050941e-05,
+          "step_norm_inf": 0.001953125,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.6664350021428076e-14,
+            "stationarity_residual": 1.6105349546714312e-14,
+            "complementarity": 7.527591171364615e-16,
+            "polish_iterations": 2
+          },
+          "actual_reduction": -5.1851023266547e-05,
+          "ratio": -0.5801282115694212,
+          "accepted": false
+        },
+        {
+          "iteration": 5,
+          "loss": 0.33872946459552933,
+          "violation": 0.0,
+          "trust_radius": 0.00048828125,
+          "penalty": 100.0,
+          "predicted_reduction": 2.29286879115055e-05,
+          "step_norm_inf": 0.00048828125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -7.29426848644632e-06,
+          "ratio": -0.3181284735785554,
+          "accepted": false
+        },
+        {
+          "iteration": 6,
+          "loss": 0.33872946459552933,
+          "violation": 0.0,
+          "trust_radius": 0.0001220703125,
+          "penalty": 100.0,
+          "predicted_reduction": 5.7719334740841255e-06,
+          "step_norm_inf": 0.0001220703125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 3.350879087038461e-06,
+          "ratio": 0.5805470735385024,
+          "accepted": true
+        },
+        {
+          "iteration": 7,
+          "loss": 0.3387261137164423,
+          "violation": 0.0,
+          "trust_radius": 0.0001220703125,
+          "penalty": 100.0,
+          "predicted_reduction": 2.6556457071653497e-06,
+          "step_norm_inf": 0.00012207031250000426,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 4.466455055807117e-08,
+          "ratio": 0.016818715854136412,
+          "accepted": false
+        },
+        {
+          "iteration": 8,
+          "loss": 0.3387261137164423,
+          "violation": 0.0,
+          "trust_radius": 3.0517578125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 9.078883620372764e-07,
+          "step_norm_inf": 3.0517578125000014e-05,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.3552527156068805e-20,
+            "stationarity_residual": 2.842170943040401e-14,
+            "complementarity": 3.867910436411563e-08,
+            "polish_iterations": 9
+          }
+        }
+      ],
+      "violation": 0.0,
+      "audit_alpha": 27.0,
+      "binary_error": 0.3549284979783489,
+      "audited_loss": 0.27452299146385106
+    },
+    {
+      "stage": 3,
+      "optimized_alpha": 27.0,
+      "inner_status": "inner_iteration_limit",
+      "sqp_iterations": [
+        {
+          "iteration": 0,
+          "loss": 0.27452299146385106,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.001511389426861378,
+          "step_norm_inf": 0.16396814006428045,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.007090331392693272,
+          "ratio": -4.691267033286971,
+          "accepted": false
+        },
+        {
+          "iteration": 1,
+          "loss": 0.27452299146385106,
+          "violation": 0.0,
+          "trust_radius": 0.125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0014699194003050498,
+          "step_norm_inf": 0.125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.0052531767350056935,
+          "ratio": -3.573785565327943,
+          "accepted": false
+        },
+        {
+          "iteration": 2,
+          "loss": 0.27452299146385106,
+          "violation": 0.0,
+          "trust_radius": 0.03125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0008614558556481668,
+          "step_norm_inf": 0.03125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -0.0009371281142501742,
+          "ratio": -1.087842294072133,
+          "accepted": false
+        },
+        {
+          "iteration": 3,
+          "loss": 0.27452299146385106,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0003204119187989903,
+          "step_norm_inf": 0.0078125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.00017889226519152146,
+          "ratio": 0.5583196338702654,
+          "accepted": true
+        },
+        {
+          "iteration": 4,
+          "loss": 0.27434409919865954,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00012903522902778006,
+          "step_norm_inf": 0.0078125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 0.00011264909175623394,
+          "ratio": 0.8730103600775697,
+          "accepted": true
+        },
+        {
+          "iteration": 5,
+          "loss": 0.2742314501069033,
+          "violation": 0.0,
+          "trust_radius": 0.01171875,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00011168785202860922,
+          "step_norm_inf": 0.01171875,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -8.35946491770101e-05,
+          "ratio": -0.748466799733932,
+          "accepted": false
+        },
+        {
+          "iteration": 6,
+          "loss": 0.2742314501069033,
+          "violation": 0.0,
+          "trust_radius": 0.0029296875,
+          "penalty": 100.0,
+          "predicted_reduction": 3.740057884837102e-05,
+          "step_norm_inf": 0.0029296875,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.4195601316546735e-05,
+          "ratio": 0.37955565805808444,
+          "accepted": true
+        },
+        {
+          "iteration": 7,
+          "loss": 0.27421725450558676,
+          "violation": 0.0,
+          "trust_radius": 0.0029296875,
+          "penalty": 100.0,
+          "predicted_reduction": 3.2739916744776235e-05,
+          "step_norm_inf": 0.0029296875,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 2.4122793606390358e-14,
+            "stationarity_residual": 2.842170943040401e-14,
+            "complementarity": 2.8237405080215833e-15,
+            "polish_iterations": 3
+          },
+          "actual_reduction": 2.0287980058597554e-05,
+          "ratio": 0.6196710949741364,
+          "accepted": true
+        },
+        {
+          "iteration": 8,
+          "loss": 0.27419696652552816,
+          "violation": 0.0,
+          "trust_radius": 0.0029296875,
+          "penalty": 100.0,
+          "predicted_reduction": 2.854221680815209e-05,
+          "step_norm_inf": 0.002929687500000001,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 3.30052998582242e-05,
+          "ratio": 1.156367779001573,
+          "accepted": true
+        },
+        {
+          "iteration": 9,
+          "loss": 0.27416396122566994,
+          "violation": 0.0,
+          "trust_radius": 0.00439453125,
+          "penalty": 100.0,
+          "predicted_reduction": 4.017887244493762e-05,
+          "step_norm_inf": 0.004394531250000003,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 3.885739959796908e-07,
+          "ratio": 0.009671102555508612,
+          "accepted": false
+        },
+        {
+          "iteration": 10,
+          "loss": 0.27416396122566994,
+          "violation": 0.0,
+          "trust_radius": 0.0010986328125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.2523045662989303e-05,
+          "step_norm_inf": 0.0010986328125000017,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": -1.3504911954842491e-06,
+          "ratio": -0.10784047521885992,
+          "accepted": false
+        },
+        {
+          "iteration": 11,
+          "loss": 0.27416396122566994,
+          "violation": 0.0,
+          "trust_radius": 0.000274658203125,
+          "penalty": 100.0,
+          "predicted_reduction": 3.6882973344536215e-06,
+          "step_norm_inf": 0.0002746582031250013,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.8895718403300066e-06,
+          "ratio": 0.5123154857063401,
+          "accepted": true
+        },
+        {
+          "iteration": 12,
+          "loss": 0.2741620716538296,
+          "violation": 0.0,
+          "trust_radius": 0.000274658203125,
+          "penalty": 100.0,
+          "predicted_reduction": 2.5606157202537473e-06,
+          "step_norm_inf": 0.00027465820312500304,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.737924053557549e-06,
+          "ratio": 0.6787133421899508,
+          "accepted": true
+        },
+        {
+          "iteration": 13,
+          "loss": 0.27416033372977605,
+          "violation": 0.0,
+          "trust_radius": 0.000274658203125,
+          "penalty": 100.0,
+          "predicted_reduction": 2.0940729378906454e-06,
+          "step_norm_inf": 0.000274658203125,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 3.627437231341381e-15,
+            "stationarity_residual": 4.020341651460581e-14,
+            "complementarity": 9.928507874504246e-16,
+            "polish_iterations": 15
+          },
+          "actual_reduction": 1.6497063976550486e-06,
+          "ratio": 0.787797964342538,
+          "accepted": true
+        },
+        {
+          "iteration": 14,
+          "loss": 0.2741586840233784,
+          "violation": 0.0,
+          "trust_radius": 0.0004119873046875,
+          "penalty": 100.0,
+          "predicted_reduction": 3.231510530603686e-06,
+          "step_norm_inf": 0.0004119873046875,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.2686695159583143e-13,
+            "stationarity_residual": 2.5406760029156317e-14,
+            "complementarity": 1.4939724631622874e-14,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 1.9256320140104144e-06,
+          "ratio": 0.5958922292760354,
+          "accepted": true
+        },
+        {
+          "iteration": 15,
+          "loss": 0.2741567583913644,
+          "violation": 0.0,
+          "trust_radius": 0.0004119873046875,
+          "penalty": 100.0,
+          "predicted_reduction": 3.258659395122275e-06,
+          "step_norm_inf": 0.00041198730468750043,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 3.2127842449214405e-06,
+          "ratio": 0.9859220787942726,
+          "accepted": true
+        },
+        {
+          "iteration": 16,
+          "loss": 0.27415354560711946,
+          "violation": 0.0,
+          "trust_radius": 0.00061798095703125,
+          "penalty": 100.0,
+          "predicted_reduction": 5.220852131992479e-06,
+          "step_norm_inf": 0.0006179809570312528,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 2.0458616503682414e-06,
+          "ratio": 0.39186354998096096,
+          "accepted": true
+        },
+        {
+          "iteration": 17,
+          "loss": 0.2741514997454691,
+          "violation": 0.0,
+          "trust_radius": 0.00061798095703125,
+          "penalty": 100.0,
+          "predicted_reduction": 3.808342062926013e-06,
+          "step_norm_inf": 0.00061798095703125,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.0359490030572964e-14,
+            "stationarity_residual": 2.842170943040401e-14,
+            "complementarity": 9.591928825378117e-16,
+            "polish_iterations": 11
+          },
+          "actual_reduction": 4.125868557358636e-06,
+          "ratio": 1.0833765689074322,
+          "accepted": true
+        },
+        {
+          "iteration": 18,
+          "loss": 0.27414737387691174,
+          "violation": 0.0,
+          "trust_radius": 0.000926971435546875,
+          "penalty": 100.0,
+          "predicted_reduction": 6.652391942561178e-06,
+          "step_norm_inf": 0.0009269714355468778,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 2.572929073907382e-06,
+          "ratio": 0.3867675110130089,
+          "accepted": true
+        },
+        {
+          "iteration": 19,
+          "loss": 0.27414480094783783,
+          "violation": 0.0,
+          "trust_radius": 0.000926971435546875,
+          "penalty": 100.0,
+          "predicted_reduction": 6.022354368951207e-06,
+          "step_norm_inf": 0.0009269714355468751,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 7.161059067617437e-06,
+          "ratio": 1.1890796570419246,
+          "accepted": true
+        },
+        {
+          "iteration": 20,
+          "loss": 0.2741376398887702,
+          "violation": 0.0,
+          "trust_radius": 0.0013904571533203125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.1249403500745937e-05,
+          "step_norm_inf": 0.0013904571533203125,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.878210111852692e-13,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 2.2075355968135752e-14,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 1.446914855096626e-06,
+          "ratio": 0.12862147357419285,
+          "accepted": true
+        },
+        {
+          "iteration": 21,
+          "loss": 0.2741361929739151,
+          "violation": 0.0,
+          "trust_radius": 0.0013904571533203125,
+          "penalty": 100.0,
+          "predicted_reduction": 6.849769900157995e-06,
+          "step_norm_inf": 0.0013904571533203125,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 3.802699867776378e-14,
+            "stationarity_residual": 1.5697512734114127e-14,
+            "complementarity": 4.472445846789482e-15,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 7.828714032154238e-06,
+          "ratio": 1.1429163528505772,
+          "accepted": true
+        },
+        {
+          "iteration": 22,
+          "loss": 0.27412836425988296,
+          "violation": 0.0,
+          "trust_radius": 0.0020856857299804688,
+          "penalty": 100.0,
+          "predicted_reduction": 1.1096288011965941e-05,
+          "step_norm_inf": 0.0020856857299804688,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.287599448720686e-13,
+            "stationarity_residual": 1.6780847544861643e-14,
+            "complementarity": 1.5132648877544908e-14,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 2.2811543362588615e-06,
+          "ratio": 0.2055781477372366,
+          "accepted": true
+        },
+        {
+          "iteration": 23,
+          "loss": 0.2741260831055467,
+          "violation": 0.0,
+          "trust_radius": 0.0020856857299804688,
+          "penalty": 100.0,
+          "predicted_reduction": 9.735368738646124e-06,
+          "step_norm_inf": 0.0020856857299804688,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 0.0,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 1.2602923608192955e-08,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 1.1797948108627221e-05,
+          "ratio": 1.2118645349090222,
+          "accepted": true
+        },
+        {
+          "iteration": 24,
+          "loss": 0.2741142851574381,
+          "violation": 0.0,
+          "trust_radius": 0.003128528594970703,
+          "penalty": 100.0,
+          "predicted_reduction": 1.9221880124651403e-05,
+          "step_norm_inf": 0.003128528594970703,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 8.366937242869354e-15,
+            "stationarity_residual": 2.244688809827089e-14,
+            "complementarity": 4.709458570183738e-16,
+            "polish_iterations": 3
+          },
+          "actual_reduction": -3.2896673839433177e-06,
+          "ratio": -0.17114181144665613,
+          "accepted": false
+        },
+        {
+          "iteration": 25,
+          "loss": 0.2741142851574381,
+          "violation": 0.0,
+          "trust_radius": 0.0007821321487426758,
+          "penalty": 100.0,
+          "predicted_reduction": 6.088438571233824e-06,
+          "step_norm_inf": 0.0007821321487426758,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.172170677578646e-13,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 1.3791735569198757e-14,
+            "polish_iterations": 7
+          },
+          "actual_reduction": 8.4842098030391e-07,
+          "ratio": 0.1393495180049057,
+          "accepted": true
+        },
+        {
+          "iteration": 26,
+          "loss": 0.27411343673645777,
+          "violation": 0.0,
+          "trust_radius": 0.0007821321487426758,
+          "penalty": 100.0,
+          "predicted_reduction": 2.612254562406603e-06,
+          "step_norm_inf": 0.0007821321487426758,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 7.031402437835017e-14,
+            "stationarity_residual": 2.842170943040401e-14,
+            "complementarity": 8.266408689940634e-15,
+            "polish_iterations": 8
+          },
+          "actual_reduction": 3.1112655250464805e-06,
+          "ratio": 1.1910269273987415,
+          "accepted": true
+        },
+        {
+          "iteration": 27,
+          "loss": 0.2741103254709327,
+          "violation": 0.0,
+          "trust_radius": 0.0011731982231140137,
+          "penalty": 100.0,
+          "predicted_reduction": 4.541330964680629e-06,
+          "step_norm_inf": 0.0011731982231140137,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 2.0155183538860325e-13,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 2.3678629482900834e-14,
+            "polish_iterations": 8
+          },
+          "actual_reduction": -8.24817846856174e-07,
+          "ratio": -0.18162469400954123,
+          "accepted": false
+        },
+        {
+          "iteration": 28,
+          "loss": 0.2741103254709327,
+          "violation": 0.0,
+          "trust_radius": 0.0002932995557785034,
+          "penalty": 100.0,
+          "predicted_reduction": 1.4577962933490037e-06,
+          "step_norm_inf": 0.0002932995557785034,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 2.364155759723187e-13,
+            "stationarity_residual": 1.3585486902112365e-14,
+            "complementarity": 2.7799476106157273e-14,
+            "polish_iterations": 5
+          },
+          "actual_reduction": 1.5272266778443289e-06,
+          "ratio": 1.0476269454189806,
+          "accepted": true
+        },
+        {
+          "iteration": 29,
+          "loss": 0.2741087982442549,
+          "violation": 0.0,
+          "trust_radius": 0.0004399493336677551,
+          "penalty": 100.0,
+          "predicted_reduction": 1.3972661771316894e-06,
+          "step_norm_inf": 0.0004399493336324081,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.2592640197603552e-13,
+            "stationarity_residual": 2.842170943040401e-14,
+            "complementarity": 1.4809797424774092e-14,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 5.106369231899777e-07,
+          "ratio": 0.3654542932100554,
+          "accepted": true
+        },
+        {
+          "iteration": 30,
+          "loss": 0.2741082876073317,
+          "violation": 0.0,
+          "trust_radius": 0.0004399493336677551,
+          "penalty": 100.0,
+          "predicted_reduction": 1.1409641324878652e-06,
+          "step_norm_inf": 0.0004399493336677551,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.5666246715151898e-13,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 1.8416908730326022e-14,
+            "polish_iterations": 4
+          },
+          "actual_reduction": 9.444739227371102e-07,
+          "ratio": 0.8277858136326255,
+          "accepted": true
+        },
+        {
+          "iteration": 31,
+          "loss": 0.27410734313340895,
+          "violation": 0.0,
+          "trust_radius": 0.0006599240005016327,
+          "penalty": 100.0,
+          "predicted_reduction": 1.569598019166569e-06,
+          "step_norm_inf": 0.0006599240005016327,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.5558645947710836e-06,
+          "ratio": 0.9912503556784702,
+          "accepted": true
+        },
+        {
+          "iteration": 32,
+          "loss": 0.2741057872688142,
+          "violation": 0.0,
+          "trust_radius": 0.000989886000752449,
+          "penalty": 100.0,
+          "predicted_reduction": 1.9757259741315645e-06,
+          "step_norm_inf": 0.000989886000734003,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.1577496536604396e-13,
+            "stationarity_residual": 1.8903281717719267e-14,
+            "complementarity": 1.360647900181642e-14,
+            "polish_iterations": 4
+          },
+          "actual_reduction": 1.813713315479415e-06,
+          "ratio": 0.9179984163930615,
+          "accepted": true
+        },
+        {
+          "iteration": 33,
+          "loss": 0.2741039735554987,
+          "violation": 0.0,
+          "trust_radius": 0.0014848290011286736,
+          "penalty": 100.0,
+          "predicted_reduction": 2.7264102386535553e-06,
+          "step_norm_inf": 0.0014848290011286736,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 8.866196080266342e-14,
+            "stationarity_residual": 2.696841894704022e-14,
+            "complementarity": 1.0408009338388337e-14,
+            "polish_iterations": 3
+          },
+          "actual_reduction": 1.6731995422514245e-06,
+          "ratio": 0.6137005790726998,
+          "accepted": true
+        },
+        {
+          "iteration": 34,
+          "loss": 0.27410230035595645,
+          "violation": 0.0,
+          "trust_radius": 0.0014848290011286736,
+          "penalty": 100.0,
+          "predicted_reduction": 1.938353878056962e-06,
+          "step_norm_inf": 0.0014848290011286736,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.8986398567233387e-06,
+          "ratio": 0.9795114701277183,
+          "accepted": true
+        },
+        {
+          "iteration": 35,
+          "loss": 0.27410040171609973,
+          "violation": 0.0,
+          "trust_radius": 0.0022272435016930103,
+          "penalty": 100.0,
+          "predicted_reduction": 2.3160843882270415e-06,
+          "step_norm_inf": 0.0022272435016930103,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.854928970840275e-13,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 2.1783540893895194e-14,
+            "polish_iterations": 3
+          },
+          "actual_reduction": 1.1436463583924805e-06,
+          "ratio": 0.49378440794548933,
+          "accepted": true
+        },
+        {
+          "iteration": 36,
+          "loss": 0.27409925806974134,
+          "violation": 0.0,
+          "trust_radius": 0.0022272435016930103,
+          "penalty": 100.0,
+          "predicted_reduction": 1.1963727203379871e-06,
+          "step_norm_inf": 0.0022272435016930103,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 2.815643835307746e-07,
+          "ratio": 0.23534838160738894,
+          "accepted": true
+        },
+        {
+          "iteration": 37,
+          "loss": 0.2740989765053578,
+          "violation": 0.0,
+          "trust_radius": 0.0022272435016930103,
+          "penalty": 100.0,
+          "predicted_reduction": 3.4711015592143227e-07,
+          "step_norm_inf": 0.00134288163543705,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 0.0,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 9.695920643036824e-10,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 4.5863177661198407e-07,
+          "ratio": 1.3212859629373521,
+          "accepted": true
+        },
+        {
+          "iteration": 38,
+          "loss": 0.2740985178735812,
+          "violation": 0.0,
+          "trust_radius": 0.0022272435016930103,
+          "penalty": 100.0,
+          "predicted_reduction": 3.414400402063883e-07,
+          "step_norm_inf": 0.0008210978668232113,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 4.8176818301859034e-14,
+            "stationarity_residual": 1.5944710829440822e-14,
+            "complementarity": 5.662931411657884e-15,
+            "polish_iterations": 2
+          },
+          "actual_reduction": 2.8162069343196094e-09,
+          "ratio": 0.008248027772657573,
+          "accepted": false
+        },
+        {
+          "iteration": 39,
+          "loss": 0.2740985178735812,
+          "violation": 0.0,
+          "trust_radius": 0.0005568108754232526,
+          "penalty": 100.0,
+          "predicted_reduction": 3.3109989115424896e-07,
+          "step_norm_inf": 0.0005568108754232532,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "actual_reduction": 1.0206273914903363e-07,
+          "ratio": 0.30825361733956547,
+          "accepted": true
+        }
+      ],
+      "violation": 0.0
+    }
+  ],
+  "wall_s": 6.752752824002528,
+  "remaining_intervals": 11,
+  "final_alpha": 27.0
+}

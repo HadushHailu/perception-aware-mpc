@@ -1,0 +1,16 @@
+{
+  "mujoco_version": "3.2.7",
+  "public_fixture_width_m": 0.14,
+  "rows": [
+    {
+      "orientation": "identity",
+      "projected_opening_clearance_m": 0.045000000000000005,
+      "mujoco_signed_distance_m": 0.04499999999999997
+    },
+    {
+      "orientation": "small_rotation",
+      "projected_opening_clearance_m": 0.04481066303248493,
+      "mujoco_signed_distance_m": 0.02240533151624244
+    }
+  ]
+}

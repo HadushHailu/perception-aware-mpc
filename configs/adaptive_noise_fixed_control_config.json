@@ -1,0 +1,26 @@
+{
+  "study": "adaptive_noise_fixed_control_v1",
+  "scope": "Exploratory paired common-model ablation; offline execution; no SOTA or real-time superiority claim",
+  "grasp_seeds": [
+    73011,
+    73012
+  ],
+  "sensor_seeds": [
+    83011,
+    83012
+  ],
+  "scenarios": [
+    "nominal",
+    "combined"
+  ],
+  "modes": [
+    "frozen_gaussian"
+  ],
+  "width_m": 0.18,
+  "horizon_steps": 3,
+  "gate_duration_s": 1.0,
+  "gate_minimum_optimizer_calls": 3,
+  "max_cpu_time_s": 5.0,
+  "max_iterations": 400,
+  "passage_config": "configs/passage_study_config.json"
+}

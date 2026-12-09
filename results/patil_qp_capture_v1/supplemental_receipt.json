@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-08T22:44:05.156548+00:00",
+  "captured_after_numerical_validation": true,
+  "purpose": "written_report_and_prepared_next_protocol_not_executed",
+  "source_sha256": {
+    "docs/PATIL_QP_ACCEPTANCE_REPAIR.md": "c4e15cdc78e2e92d6b3c909c8d18750305fd37443544bd279b7ada9f84ce5e50",
+    "configs/patil_closed_loop_validation_v3.json": "09ba127d22affca3444aeceeeea274bd2fdcc7cf8d84ca532abfce77784d068f"
+  }
+}

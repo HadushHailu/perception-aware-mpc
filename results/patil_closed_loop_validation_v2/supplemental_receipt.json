@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-12-08T22:31:50.931402+00:00",
+  "captured_after_numerical_execution": true,
+  "purpose": "offline_failure_analysis_source_missing_test_fixture_and_report_not_a_pre_run_source_claim",
+  "source_sha256": {
+    "perception_mpc/analysis/summarize_patil_closed_loop_failure.py": "0722083df16858a8fc40880d013d7ca23eaed60d7b65695826485257702763ea",
+    "tests/fixtures/patil_nonsmooth_certificate.json": "6752b5fb456b60e72385c1280ad9bf6796cd9f1191e362697df4ba6f4ecb1fe6",
+    "docs/PATIL_CLOSED_LOOP_REVALIDATION.md": "7cf3123991b1e030570edb82bc0d093026a23c4e742e5b46a94674b01ce55df7"
+  }
+}

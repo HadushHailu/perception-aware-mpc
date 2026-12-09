@@ -1,0 +1,6 @@
+{
+  "python": "system python3",
+  "matplotlib": "3.6.3",
+  "source": "analysis_scripts/plot_common_model.py",
+  "scope": "Posthoc plotting only, separate from controller runtime"
+}

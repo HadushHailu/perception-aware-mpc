@@ -1,0 +1,130 @@
+{
+  "review_date": "2026-12-09",
+  "scope": "Focused primary-source verification of manuscript claims; not an exhaustive systematic review or a full reproduction audit.",
+  "records": [
+    {
+      "bibtex_key": "sarkka2009vb",
+      "url": "https://users.aalto.fi/~ssarkka/pub/vb-akf-ieee.pdf",
+      "version_or_publication": "IEEE TAC 2009; author manuscript",
+      "checked_passages": "Section II-A and abstract",
+      "source_claim": "Linear VB estimator; known Q and diagonal measurement covariance.",
+      "scope_limit": "Not the scalar paired-camera algorithm."
+    },
+    {
+      "bibtex_key": "sarkka2013adaptive",
+      "url": "https://arxiv.org/html/1302.0681v1",
+      "version_or_publication": "arXiv v1, 2013",
+      "checked_passages": "Introduction; Sections 2.1–2.4",
+      "source_claim": "Full measurement covariance and nonlinear Gaussian-filtering extension.",
+      "scope_limit": "Known Q; distinguish from the 2009 diagonal formulation."
+    },
+    {
+      "bibtex_key": "ge2019adaptive",
+      "url": "https://www.mdpi.com/1424-8220/19/6/1371",
+      "version_or_publication": "Sensors 2019",
+      "checked_passages": "Section 3 and Appendix A1–A2",
+      "source_claim": "Redundant-measurement adaptation uses temporal and mutual differences.",
+      "scope_limit": "Our instantaneous shared-scale statistic is not a reproduction."
+    },
+    {
+      "bibtex_key": "zarei2025dualview",
+      "url": "https://arxiv.org/html/2510.05536v1",
+      "version_or_publication": "arXiv v1, 2025",
+      "checked_passages": "Sections III-D, IV-A and conclusion",
+      "source_claim": "Adaptive Lie-group dual-view fusion; missing-measurement updates; xArm with rover target.",
+      "scope_limit": "Correlated estimates are not identical to correlated raw sensor errors; task is moving-target estimation."
+    },
+    {
+      "bibtex_key": "sinopoli2004intermittent",
+      "url": "https://web.eng.ucsd.edu/~massimo/Papers_files/Kalman.pdf",
+      "version_or_publication": "IEEE TAC 2004",
+      "checked_passages": "Abstract and Sections I–II",
+      "source_claim": "Stochastic arrival model and expected covariance boundedness.",
+      "scope_limit": "Not finite-window posterior calibration during a scheduled outage."
+    },
+    {
+      "bibtex_key": "chen2024tuning",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10185809/1/Kalman_Filter_Auto-Tuning_With_Consistent_and_Robust_Bayesian_Optimization.pdf",
+      "version_or_publication": "IEEE TAES 2024 accepted manuscript",
+      "checked_passages": "Abstract and Introduction",
+      "source_claim": "Noise tuning ambiguity; reference versus mistuned NEES/NIS distributions.",
+      "scope_limit": "Our robot comparison does not benchmark their tuning method."
+    },
+    {
+      "bibtex_key": "kuleshov2018calibrated",
+      "url": "https://proceedings.mlr.press/v80/kuleshov18a.html",
+      "version_or_publication": "ICML 2018 proceedings",
+      "checked_passages": "Official abstract and proceedings metadata; earlier review supplies deeper reading",
+      "source_claim": "Predictive recalibration with time-series and model-based RL applications.",
+      "scope_limit": "Scalar calibration must not be presented as a joint posterior guarantee."
+    },
+    {
+      "bibtex_key": "levi2020calibrating",
+      "url": "https://arxiv.org/html/1905.11659v3",
+      "version_or_publication": "Inspected arXiv v3, 2020",
+      "checked_passages": "Sections 2–3, especially Eq. 5",
+      "source_claim": "Aggregate interval calibration can be uninformative; variance-conditioned error diagnostic.",
+      "scope_limit": "Do not claim our aggregate robot metrics establish their conditional criterion."
+    },
+    {
+      "bibtex_key": "ko2026ukn",
+      "url": "https://arxiv.org/html/2608.04201v2",
+      "version_or_publication": "arXiv v2, 2026",
+      "checked_passages": "Abstract, Section 3.3 Eq. 23 and conclusion",
+      "source_claim": "Learned noise/gain corrections with marginal calibration objective and posterior evaluation.",
+      "scope_limit": "Preprint; supervised training differs; no superiority claim against it."
+    },
+    {
+      "bibtex_key": "gibbs2021aci",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf",
+      "version_or_publication": "NeurIPS 2021",
+      "checked_passages": "Abstract and Introduction",
+      "source_claim": "Online conformal coverage with observed outcomes and long-time guarantees.",
+      "scope_limit": "Different feedback availability and coverage timescale."
+    },
+    {
+      "bibtex_key": "chee2024conformal",
+      "url": "https://proceedings.mlr.press/v242/chee24a/chee24a.pdf",
+      "version_or_publication": "L4DC 2024 proceedings",
+      "checked_passages": "Sections 2.2–3 and official abstract",
+      "source_claim": "Weighted conformal dynamics-error regions, constraint tightening and reference generation.",
+      "scope_limit": "Do not impose exchangeability as a blanket requirement; not a Gaussian posterior calibration theorem."
+    },
+    {
+      "bibtex_key": "platt2010belief",
+      "url": "https://www.roboticsproceedings.org/rss06/p37.pdf",
+      "version_or_publication": "RSS 2010",
+      "checked_passages": "Abstract and Introduction",
+      "source_claim": "Maximum-likelihood-observation belief dynamics; planar localization and grasping.",
+      "scope_limit": "Established belief-space mechanism; not a robot comparator here."
+    },
+    {
+      "bibtex_key": "patil2014sensing",
+      "url": "https://rll.berkeley.edu/~sachin/papers/Patil-ICRA2014.pdf",
+      "version_or_publication": "ICRA 2014 author paper",
+      "checked_passages": "Abstract and Introduction",
+      "source_claim": "Sensing-domain smoothing and non-detection belief truncation; mobile and planar-arm simulations.",
+      "scope_limit": "Prior missing-sensing planning work; no claim it omits covariance propagation."
+    },
+    {
+      "bibtex_key": "falanga2018pampc",
+      "url": "https://arxiv.org/abs/1804.04811",
+      "version_or_publication": "IROS 2018; arXiv v2 record",
+      "checked_passages": "Abstract and publication metadata",
+      "source_claim": "Visual objectives and quadrotor control with onboard evaluation.",
+      "scope_limit": "Abstract-level verification for these narrow claims; not posterior calibration."
+    },
+    {
+      "bibtex_key": "messerer2023dual",
+      "url": "https://arxiv.org/html/2209.07973v3",
+      "version_or_publication": "IEEE Control Systems Letters 2023; arXiv v3",
+      "checked_passages": "Sections III–IV and Remark 6",
+      "source_claim": "Output-feedback policy approximation preserving dual effect; nonholonomic-robot example.",
+      "scope_limit": "Our frozen forecast is not their full optimization or an independent benchmark."
+    }
+  ],
+  "excluded_from_manuscript_review": {
+    "piche2016consistency": "Detailed full-text assumptions not verified; unnecessary for the selected argument.",
+    "marques2026claps": "Action-prediction geometry is more distant from the current posterior-calibration comparison."
+  }
+}

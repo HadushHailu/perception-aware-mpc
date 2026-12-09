@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "frozen_source_integrity": true,
+  "report_sha256": "dc52a56fc1344502a1a3a6421cceb09e933271624cff9c2eb3d198453a7285d3",
+  "restored_exact_recording_audit": {
+    "passed": true,
+    "samples": 7141,
+    "physics_transitions": 7000,
+    "maximum_body_position_error_m": 0.0,
+    "maximum_body_quaternion_error": 0.0,
+    "maximum_contact_distance_error_m": 0.0,
+    "maximum_integration_state_error": 0.0,
+    "maximum_command_boundary_physics_error": 0.0,
+    "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+    "source_recording_sha256": "a51b002e61ad5c978a277c5af14774bd8029fc3e3965a1629d925f3d9454def8"
+  },
+  "original_archive_files_verified": 260,
+  "previous_study_integrity": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "previous_setup_integrity": {
+    "passed": true,
+    "files": 463,
+    "inventory_sha256": "a76dd7c03a8dcac58357a4a8a7681971583339610035878e00cedbd4cb45794d"
+  },
+  "optimizer_calls": 140,
+  "optimizer_rejections": 0,
+  "robot_episodes": 1,
+  "margin_probes": 0,
+  "fault_episodes": 0,
+  "nominal_physical_gate_passed": true,
+  "setup_admitted": false
+}

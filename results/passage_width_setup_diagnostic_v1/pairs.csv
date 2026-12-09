@@ -1,0 +1,5 @@
+width_m,scenario,grasp_seed,spectral_success,directional_success,spectral_collision,directional_collision,placement_error_xy_mm_directional_minus_spectral,mean_compute_ms_directional_minus_spectral,mean_actual_margin_mm_directional_minus_spectral,object_path_length_m_directional_minus_spectral
+0.22,nominal,901,False,False,True,True,0.2332756844921562,6.197854535431745,-3.815240156190505,0.00043629668953748535
+0.22,nominal,902,False,False,True,True,-0.01399971627184371,3.951407814020058,-3.923935770231081,-0.0016246556287216052
+0.22,nominal,903,False,False,True,True,-0.023409011556008608,4.378863892842276,-3.8659723462005022,0.0014007303858353248
+0.22,combined,901,False,False,True,True,0.17436833830589293,12.948329164802487,-3.7914770427120317,-0.0003291556243727456

@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "cases": 3,
+  "replay_and_interface_checks": true,
+  "overrun_guard": true
+}

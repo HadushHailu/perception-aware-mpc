@@ -1,0 +1,17 @@
+{
+  "kind": "numerical_safeguard_validation_with_preserved_planning_failure",
+  "tests_passed": 42,
+  "saved_problem_replays": 1,
+  "plan_accepted": false,
+  "validation_passed": false,
+  "replay_status": "trust_region_stalled",
+  "new_robot_episodes": 0,
+  "robot_commands_applied": 0,
+  "post_outcome_retuning_or_retries": false,
+  "controller_numerics_changed": true,
+  "physical_settings_and_limits_changed": false,
+  "comparator_admitted": false,
+  "summary": "summary.json",
+  "tests": "targeted_tests.json",
+  "plot": "safeguard_replay.png"
+}

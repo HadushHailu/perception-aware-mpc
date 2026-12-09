@@ -1,0 +1,515 @@
+{
+  "episodes": 18,
+  "reconstructed_reports_match": true,
+  "source_and_snapshot_hashes_match": true,
+  "paired_hidden_offsets_match": true,
+  "accepted_increment_plans_have_converged_guarded_final_stage": true,
+  "aggregate": {
+    "belief-grasp-directional": {
+      "episodes": 6,
+      "completed": 6,
+      "strict": 0,
+      "observed_collision_episodes": 0,
+      "final_rejections": 14,
+      "solves": 840,
+      "deadline_misses": 1
+    },
+    "belief-grasp-feasible-solver": {
+      "episodes": 6,
+      "completed": 0,
+      "strict": 0,
+      "observed_collision_episodes": 0,
+      "final_rejections": 5,
+      "solves": 322,
+      "deadline_misses": 303,
+      "stage_primary": 322,
+      "nonconvergence_status_9": 17,
+      "stage_retry": 18,
+      "stage_restoration": 2
+    },
+    "belief-grasp-feasible": {
+      "episodes": 6,
+      "completed": 0,
+      "strict": 0,
+      "observed_collision_episodes": 0,
+      "final_rejections": 6,
+      "solves": 361,
+      "deadline_misses": 361,
+      "stage_primary": 361,
+      "nonconvergence_status_9": 15,
+      "stage_retry": 18,
+      "nonconvergence_status_4": 1,
+      "stage_restoration": 3,
+      "nonconvergence_status_1": 1
+    }
+  },
+  "rejected_command_diagnostics": [
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.2,
+      "recorded_violation": 4.5032740729131215e-08,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.4,
+      "recorded_violation": 1.8714490287313756e-09,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.6000000000000005,
+      "recorded_violation": 1.5992141061058063e-08,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-feasible-solver",
+      "time_s": 4.800000000000001,
+      "recorded_violation": 0.0,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 22,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0010352505531761851,
+          "elapsed_s": 0.12126737600010529,
+          "objective": 0.08683933154822229
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 1,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0010352505531761851,
+          "elapsed_s": 0.012283149000040794,
+          "objective": 0.08683903051090062
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-feasible",
+      "time_s": 4.6000000000000005,
+      "recorded_violation": 8.909110201134329e-08,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": false,
+          "status": 9,
+          "iterations": 40,
+          "constraint_violation": 2.989849526678287e-06,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 1.7412261399999807,
+          "objective": 1.6276689719174928
+        },
+        {
+          "stage": "retry",
+          "solver_converged": false,
+          "status": 9,
+          "iterations": 40,
+          "constraint_violation": 8.909110201134329e-08,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 1.4262016489999496,
+          "objective": 1.381945838520132
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-feasible",
+      "time_s": 4.800000000000001,
+      "recorded_violation": 2.962766884259671e-09,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": false,
+          "status": 4,
+          "iterations": 14,
+          "constraint_violation": 0.7582065681883141,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 1.7681946629998038,
+          "objective": 1988.877309308538
+        },
+        {
+          "stage": "restoration",
+          "solver_converged": false,
+          "status": 1,
+          "iterations": 12,
+          "elapsed_s": 0.33900103399992076
+        },
+        {
+          "stage": "retry",
+          "solver_converged": false,
+          "status": 9,
+          "iterations": 40,
+          "constraint_violation": 2.962766884259671e-09,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 1.6437818140000218,
+          "objective": 0.3206715876816398
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-feasible",
+      "time_s": 8.9,
+      "recorded_violation": 0.0,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 19,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.003470792185254784,
+          "elapsed_s": 1.112529818999974,
+          "objective": 0.040369512901558824
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 1,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.003470792185254784,
+          "elapsed_s": 0.1477664689998619,
+          "objective": 0.040367797724511635
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.2,
+      "recorded_violation": 3.3383087327462646e-08,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.3,
+      "recorded_violation": 1.677812113375088e-08,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.4,
+      "recorded_violation": 0.0,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.5,
+      "recorded_violation": 0.0,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.6000000000000005,
+      "recorded_violation": 3.908396644519696e-10,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-feasible-solver",
+      "time_s": 8.700000000000001,
+      "recorded_violation": 0.0,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 20,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.003278189731868081,
+          "elapsed_s": 0.10255653100011841,
+          "objective": 0.033390293254858254
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 2,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.003278189731868081,
+          "elapsed_s": 0.01511203000018213,
+          "objective": 0.03337533773760074
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-feasible",
+      "time_s": 8.700000000000001,
+      "recorded_violation": 0.0,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 20,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0032541211954592864,
+          "elapsed_s": 1.093806054000197,
+          "objective": 0.03280214195650601
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 1,
+          "constraint_violation": 0.0,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0032541211954592864,
+          "elapsed_s": 0.11990637999997489,
+          "objective": 0.032796359424305595
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1203,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.4,
+      "recorded_violation": 2.3024798559076465e-08,
+      "attempts": []
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1203,
+      "controller": "belief-grasp-feasible-solver",
+      "time_s": 4.4,
+      "recorded_violation": 4.545009789358456e-08,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": false,
+          "status": 9,
+          "iterations": 40,
+          "constraint_violation": 6.08721734511597e-08,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 0.24417984799993064,
+          "objective": 11.710339343780538
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 1,
+          "constraint_violation": 4.545009789358456e-08,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0015762616712266652,
+          "elapsed_s": 0.011890607999703207,
+          "objective": 11.710334839676237
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1203,
+      "controller": "belief-grasp-feasible",
+      "time_s": 4.2,
+      "recorded_violation": 2.1386704993769934e-09,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 40,
+          "constraint_violation": 2.197715133142597e-09,
+          "guard_passed": false,
+          "minimum_guard_slack": -9.790326502115594e-05,
+          "elapsed_s": 1.7453157529998862,
+          "objective": 13.272952665508528
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 1,
+          "constraint_violation": 2.1386704993769934e-09,
+          "guard_passed": false,
+          "minimum_guard_slack": -9.790326502115594e-05,
+          "elapsed_s": 0.16040317099987078,
+          "objective": 13.272952323349525
+        }
+      ]
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.7,
+      "recorded_violation": 2.161127499854948e-07,
+      "attempts": []
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1201,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.9,
+      "recorded_violation": 1.513577919075304e-08,
+      "attempts": []
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.9,
+      "recorded_violation": 6.136695101729983e-09,
+      "attempts": []
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1202,
+      "controller": "belief-grasp-feasible-solver",
+      "time_s": 5.1000000000000005,
+      "recorded_violation": 1.294814145780948e-07,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": false,
+          "status": 9,
+          "iterations": 40,
+          "constraint_violation": 1.0365401058467713e-05,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 0.2497017569999116,
+          "objective": 1.6235937034456065
+        },
+        {
+          "stage": "restoration",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 0,
+          "elapsed_s": 0.00029444700021485914
+        },
+        {
+          "stage": "retry",
+          "solver_converged": false,
+          "status": 9,
+          "iterations": 40,
+          "constraint_violation": 1.294814145780948e-07,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 0.20615667899983237,
+          "objective": 1.3461049073079223
+        }
+      ]
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1203,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.7,
+      "recorded_violation": 1.1962864779856142e-07,
+      "attempts": []
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1203,
+      "controller": "belief-grasp-directional",
+      "time_s": 4.9,
+      "recorded_violation": 0.0,
+      "attempts": []
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1203,
+      "controller": "belief-grasp-feasible-solver",
+      "time_s": 4.9,
+      "recorded_violation": 1.864463005339656e-08,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": false,
+          "status": 9,
+          "iterations": 40,
+          "constraint_violation": 1.9620143792628553e-08,
+          "guard_passed": false,
+          "minimum_guard_slack": null,
+          "elapsed_s": 0.27327274200024476,
+          "objective": 11.703243190778784
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 1,
+          "constraint_violation": 1.864463005339656e-08,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0018944998728742234,
+          "elapsed_s": 0.015275406000000658,
+          "objective": 11.703239915662103
+        }
+      ]
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1203,
+      "controller": "belief-grasp-feasible",
+      "time_s": 4.800000000000001,
+      "recorded_violation": 1.7462259277456482e-09,
+      "attempts": [
+        {
+          "stage": "primary",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 34,
+          "constraint_violation": 2.0269087380730966e-09,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0007998977980625353,
+          "elapsed_s": 1.9231208559999686,
+          "objective": 0.2557893249430448
+        },
+        {
+          "stage": "retry",
+          "solver_converged": true,
+          "status": 0,
+          "iterations": 1,
+          "constraint_violation": 1.7462259277456482e-09,
+          "guard_passed": false,
+          "minimum_guard_slack": -0.0007998977980625353,
+          "elapsed_s": 0.16891619599982732,
+          "objective": 0.2557884383749769
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "scope": "offline_failed_plan_inspection_no_optimizer_plant_or_sensor_calls",
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "episode_status": "planner_qp_failure",
+      "applied_commands": 0,
+      "accepted_plans": 0,
+      "rejected_plans": [
+        {
+          "step": 0,
+          "status": "qp_failure",
+          "planning_wall_s": 14.892140053998446,
+          "failed_alpha": 27.0,
+          "failed_stage_iterations": 38,
+          "last_qp_log": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": false,
+            "slsqp_status": "Positive directional derivative for linesearch",
+            "primal_violation": 2.7652547406834677e-12,
+            "stationarity_residual": 1.8617052344183094e-14,
+            "complementarity": 2.7652547406834664e-12,
+            "polish_iterations": 2
+          },
+          "logged_qp_residuals_within_declared_tolerances": true,
+          "qp_residuals_independently_verified": false,
+          "failed_qp_matrices_and_polished_solution_recorded": false,
+          "candidate_reconstruction_passed": true,
+          "candidate_audit": {
+            "all_checks_passed": false,
+            "checks": {
+              "accepted_status": false,
+              "nonempty_verified_stage_certificates": true,
+              "every_optimized_stage_converged": false,
+              "independent_forecast_covariance": true,
+              "independent_objective": true,
+              "independent_constraints": true,
+              "independent_mean_dynamics": true,
+              "homotopy_binary_agreement": false,
+              "outer_iteration_limits": true,
+              "planning_wall_limit": true
+            },
+            "stage_certificates": [
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 5.2648076749100756e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000005838672e-07,
+                "alpha": 1.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 6.401764172246811e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 4.440892098500626e-16,
+                "alpha": 3.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 3.646979669137858e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000028043132e-07,
+                "alpha": 9.0
+              }
+            ],
+            "covariance_max_error": 2.2768245622195593e-18,
+            "objective_error": 4.440892098500626e-16,
+            "constraint_max_error": 4.440892098500626e-16,
+            "mean_dynamics_max_error": 2.220446049250313e-16,
+            "binary_agreement_max_error": 0.3702705851634848,
+            "new_optimizer_or_plant_calls": 0,
+            "scope": "finite_sampled_local_model_certificates_not_exact_Clarke_optimality"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "rotating_camera",
+      "episode_status": "planner_qp_failure",
+      "applied_commands": 0,
+      "accepted_plans": 0,
+      "rejected_plans": [
+        {
+          "step": 0,
+          "status": "qp_failure",
+          "planning_wall_s": 20.16187565799919,
+          "failed_alpha": 27.0,
+          "failed_stage_iterations": 39,
+          "last_qp_log": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": false,
+            "slsqp_status": "Positive directional derivative for linesearch",
+            "primal_violation": 1.106371779266294e-12,
+            "stationarity_residual": 1.4210854715202004e-14,
+            "complementarity": 1.1061317199134197e-12,
+            "polish_iterations": 2
+          },
+          "logged_qp_residuals_within_declared_tolerances": true,
+          "qp_residuals_independently_verified": false,
+          "failed_qp_matrices_and_polished_solution_recorded": false,
+          "candidate_reconstruction_passed": true,
+          "candidate_audit": {
+            "all_checks_passed": false,
+            "checks": {
+              "accepted_status": false,
+              "nonempty_verified_stage_certificates": true,
+              "every_optimized_stage_converged": false,
+              "independent_forecast_covariance": true,
+              "independent_objective": true,
+              "independent_constraints": true,
+              "independent_mean_dynamics": true,
+              "homotopy_binary_agreement": false,
+              "outer_iteration_limits": true,
+              "planning_wall_limit": true
+            },
+            "stage_certificates": [
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 5.264802611314699e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000005838672e-07,
+                "alpha": 1.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 6.401778138300819e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 4.440892098500626e-16,
+                "alpha": 3.0
+              },
+              {
+                "passed": true,
+                "checks": {
+                  "convex_weights": true,
+                  "normal_multipliers_nonnegative": true,
+                  "physical_active_rows": true,
+                  "stationarity_residual": true,
+                  "residual_record_matches": true,
+                  "feasible": true,
+                  "final_sampling_radius": true,
+                  "samples_within_recorded_neighborhood": true,
+                  "small_model_step": true
+                },
+                "residual_inf": 3.6472429389366144e-06,
+                "convex_weight_error": 0.0,
+                "sample_distance_inf_rad": 1.0000000028043132e-07,
+                "alpha": 9.0
+              }
+            ],
+            "covariance_max_error": 1.8973538018496328e-18,
+            "objective_error": 4.440892098500626e-16,
+            "constraint_max_error": 8.881784197001252e-16,
+            "mean_dynamics_max_error": 2.220446049250313e-16,
+            "binary_agreement_max_error": 0.37027055028778877,
+            "new_optimizer_or_plant_calls": 0,
+            "scope": "finite_sampled_local_model_certificates_not_exact_Clarke_optimality"
+          }
+        }
+      ]
+    }
+  ],
+  "new_episodes": 0,
+  "new_optimizer_calls": 0,
+  "interpretation": "Both QP backends reported failure. The frozen fallback additionally requires the original SLSQP success flag after active-set polishing; low logged residuals alone therefore cannot admit that result. This identifies an acceptance-policy issue to diagnose, not a verified usable replacement QP. Full QP data were not recorded, so its residuals cannot be independently reconstructed from this archive. No candidate was actuated or relabeled accepted.",
+  "task_success_or_comparator_admission": false
+}

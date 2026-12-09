@@ -1,0 +1,9 @@
+GATE delay deterministic
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.041
+GATE DONE deterministic passed= True p95_ms= 51.13416299573146
+GATE delay frozen_gaussian
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=0.064
+GATE DONE frozen_gaussian passed= True p95_ms= 93.29490559757686
+GATE delay joint
+JOINT update=5 ref=0.4 accepted=True status=Solve_Succeeded iterations=4 solve_s=3.837
+GATE DONE joint passed= True p95_ms= 4772.951216198271

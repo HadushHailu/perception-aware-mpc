@@ -1,0 +1,18 @@
+{
+  "independent_archive_group_minima_match": true,
+  "max_discrepancy_mm": 0.0,
+  "payload_clearance_pairs_increased": 25,
+  "payload_clearance_pairs_decreased": 4,
+  "payload_clearance_pairs_tied_tolerance_1e_9_mm": 1,
+  "carried_payload_minimum_times_s": [
+    4.263999999999752,
+    6.019999999999559
+  ],
+  "global_minimum_finger_table_S2": 58,
+  "scripts_sha256": {
+    "perception_mpc/analysis/analyze_covariance_motion_mechanism.py": "4ecd16b0f6fd0c2088b4651394a6bb5c2c2c4cebb34dcfea9b0993637464ba72",
+    "perception_mpc/analysis/summarize_covariance_motion_mechanism.py": "9e34f0a3956e2c5853ffd30b1f944b8a2c414ffbe1c49b72552cc8bd2117ed51",
+    "perception_mpc/analysis/verify_covariance_motion_mechanism.py": "726cf45b59b869fe45259aa96589b60e9860b015acbee4d759d11a57217489c2",
+    "tests/test_covariance_motion_mechanism.py": "b066e12f29b574dcada984332fb377bfd71fbdd6acce84b017107861b0cf32b6"
+  }
+}

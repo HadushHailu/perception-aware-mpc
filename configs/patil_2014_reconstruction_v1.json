@@ -1,0 +1,90 @@
+{
+  "reference_id": "patil_2014",
+  "reconstruction_id": "patil_planar_arm_reconstruction_v1",
+  "frozen_before_optimizer_trials": true,
+  "provenance": "All numerical values below are declared reconstruction choices except 12 intervals and homotopy multiplier 3. They are not recovered author parameters.",
+  "scope": "bounded_native_model_engineering_validation_not_comparative_evaluation",
+  "geometry": {
+    "link_lengths_m": [0.45, 0.35, 0.25],
+    "link_widths_m": [0.045, 0.045, 0.045],
+    "base_position_m": [0.0, 0.0],
+    "camera_position_m": [-0.1, -0.25],
+    "camera_heading_rad": 1.5707963267948966,
+    "camera_half_fov_rad": 0.9,
+    "camera_depth_m": 1.4,
+    "occlusion_model": "opaque_link_rectangles_point_target_event_ray_decomposition",
+    "local_complement": "one_excluding_face_per_visible_triangle_with_shared_exterior_witness"
+  },
+  "model": {
+    "time_step_s": 0.25,
+    "initial_intervals": 12,
+    "initial_joint_angles_rad": [1.2, -1.3, 1.0],
+    "initial_camera_offset_rad": 0.0,
+    "initial_object_mean_m": [0.4, 0.5],
+    "initial_joint_std_rad": 0.015,
+    "initial_camera_std_rad": 0.015,
+    "initial_object_std_m": 0.12,
+    "process_joint_std_rad_per_step": 0.003,
+    "process_camera_std_rad_per_step": 0.003,
+    "process_object_std_m_per_step": 0.0,
+    "measurement_joint_std_rad": 0.01,
+    "measurement_camera_std_rad": 0.01,
+    "measurement_object_std_m": 0.02,
+    "joint_limits_rad": [-2.8, 2.8],
+    "camera_offset_limits_rad": [-1.2, 1.2],
+    "joint_speed_limit_rad_s": 1.2,
+    "camera_speed_limit_rad_s": 0.8
+  },
+  "objective": {
+    "joint_covariance_weight": 1.0,
+    "camera_covariance_weight": 1.0,
+    "object_covariance_weight": 100.0,
+    "control_effort_weight": 0.02,
+    "terminal_mean_box_halfwidth_m": 0.015,
+    "extra_visibility_reward": 0.0
+  },
+  "solver": {
+    "transcription": "controls_only_single_shooting_exact_belief_recursion",
+    "algorithm": "trust_region_SQP_L1_terminal_slacks_damped_BFGS_QRQP",
+    "homotopy_alpha_init_per_m": 1.0,
+    "homotopy_multiplier": 3.0,
+    "homotopy_binary_tolerance": 0.03,
+    "max_homotopy_stages": 9,
+    "max_sqp_iterations_per_stage": 40,
+    "max_penalty_updates_per_stage": 3,
+    "penalty_init": 100.0,
+    "penalty_multiplier": 10.0,
+    "trust_radius_init_rad_s": 0.5,
+    "trust_radius_max_rad_s": 1.0,
+    "trust_radius_min_rad_s": 0.00001,
+    "acceptance_ratio": 0.1,
+    "step_tolerance_rad_s": 0.0001,
+    "predicted_improvement_tolerance": 0.0000001,
+    "feasibility_tolerance": 0.00001,
+    "geometry_difference_step_rad": 0.00001,
+    "max_plan_wall_s": 60.0,
+    "qp_max_iterations": 1000,
+    "fallback": "stop_engineering_episode_on_any_unaccepted_plan_no_success_credit"
+  },
+  "initialization": {
+    "method": "analytic_two_link_IK_with_last_joint_zero_nearest_elbow_branch_then_constant_joint_velocity",
+    "warm_start": "remaining_controls_after_execution_no_append_for_shrinking_horizon"
+  },
+  "validation": {
+    "max_closed_loop_episodes": 2,
+    "max_episode_steps": 12,
+    "max_total_wall_s": 900.0,
+    "cases": [
+      {"id": "fixed_camera", "rotating_camera": false, "seed": 330001},
+      {"id": "rotating_camera", "rotating_camera": true, "seed": 330002}
+    ],
+    "hidden_object_truth_m": [0.49, 0.54],
+    "true_initial_joint_equals_mean": true,
+    "true_initial_camera_equals_mean": true,
+    "reach_evaluation_tolerance_m": 0.04,
+    "sensor_model": "completed_reliable_acquisition_binary_geometric_detection_plus_independent_Gaussian_noise",
+    "camera_faults": "none_native_reconstruction_first",
+    "retries_or_outcome_dependent_parameter_changes": false,
+    "performance_claims_admitted": false
+  }
+}

@@ -1,0 +1,9 @@
+# Recording/replay admission v1
+
+This is retired-seed instrumentation validation, not a new controller-performance study. Both nominal and combined-fault full episodes completed with successful placement/passage, no collisions and no rejected optimizations. Each audit reconstructed all recorded poses/contacts and replayed every one-step physics transition with zero maximum discrepancy in this runtime: 7,000 nominal and 7,950 combined transitions. Version 2 validates the reusable runner and an added command-boundary invariant; it reuses the same retired seeds, not independent new trials.
+
+The full test suite passed 129 checks; the three focused recording tests also passed after the final audit refinement. Recording-on/off integration checks reproduce identical physical trajectories and outcome metrics. These tests establish implementation consistency, not real-time operation or perception/safety guarantees.
+
+Full MJB/NPZ blobs remain under ignored outputs/ and are indexed by checksum in raw_artifacts.json to keep this Git archive compact. This compact archive alone is not a complete physics replay bundle: retain/download the indexed raw blobs, or rerun the validation command to produce a new complete bundle. Each original recording/ folder is self-contained for the recorded MuJoCo version. The source snapshot records the code actually used for that version.
+
+Version 1 includes audited demonstration media: 30 fps, 960x322 overview/top/wrist composites, 421 nominal frames and 478 combined frames, plus selected PNGs. These are synthetic-pose simulation demonstrations with solver-paused physics, not hardware footage, matched controller comparisons or publication-quality results. Media retain their own original recording hash. Controller timing is illustrative; these instrumentation runs were not an isolated timing benchmark.

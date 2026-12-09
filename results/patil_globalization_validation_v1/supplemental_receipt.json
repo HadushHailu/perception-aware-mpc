@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-08T23:55:12.604314+00:00",
+  "after_saved_stage_solves": true,
+  "source_sha256": {
+    "docs/PATIL_GLOBALIZATION_VALIDATION.md": "1a0bbc07d6139f45d13d602dc8996d4d144b6dd897f10ecc6455d9a56cb542ae",
+    "docs/README.md": "428e18293d9d31492c917c15b49bd440dde47f914af86813fc6be845563d6291",
+    "results/README.md": "9eb080e3e8c0f54eb421893a519777a6da71e7673b2f3d5f87df09af8efe03b1",
+    "docs/INDEPENDENT_COMPARATOR_AUDIT.md": "8bd48391bd5ad98ae9279af7e69e5798d592ea1c06515af493922ac39483f18c",
+    "configs/patil_2014_admission.json": "1771122cf394bc09f66c004d9c06b8018d70b265b6f4bfdb8573eca304ec83a8",
+    "configs/independent_comparator_admission.json": "156607045cb1c94fcdc6ef80093640bdb257af02cad5e6f695d4633296a88bf9",
+    "perception_mpc/analysis/plot_patil_globalization.py": "8cc77bb92ff1942ed6e67c6dc0763fcac3e72e687cb00e09237c8f60aaf874f9"
+  }
+}

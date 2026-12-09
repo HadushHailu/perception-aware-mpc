@@ -1,0 +1,930 @@
+[
+  {
+    "sha256": "f798e4ac9db0b4f16870bed9f1ccd5ad88652eafc99d9265e4844697fbe450f9",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p02_stack_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p02_stack_G-A/recording/model.mjb"
+    ],
+    "size": 32847072
+  },
+  {
+    "sha256": "0c4bd98eb55019505695f4b4788c104175e3ccf64cd000317a7f46f6819957c7",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p00_precision_G-A/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p00_precision_G-F/recording/model.mjb"
+    ],
+    "size": 32845154
+  },
+  {
+    "sha256": "99aa8e01b81d4f94563ab639e458e403b8abcb133f1d891778001c4873f6bcc9",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p01_passage_G-A/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p01_passage_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "619768d3c09a7eb445a590cbc59b14ed4a012aac2a76d8d42a0088d2346deec1",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p02_precision_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p02_precision_G-A/recording/model.mjb"
+    ],
+    "size": 32845154
+  },
+  {
+    "sha256": "cd80106e6407c51d01c6444cec01b459567d9075cdf60219f38d16a26dcd6e64",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p01_stack_G-A/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p01_stack_G-F/recording/model.mjb"
+    ],
+    "size": 32847072
+  },
+  {
+    "sha256": "8437713768fe5d9d786145b5f133365c07fc37b840799143a8fd01d4c880c881",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p00_passage_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p00_passage_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "8466567af38d05fddb5ef77bd2af37594c97c2305abec6d3ef04bf358d35f277",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p01_precision_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p01_precision_G-A/recording/model.mjb"
+    ],
+    "size": 32845154
+  },
+  {
+    "sha256": "179616ef77aa7826d7e28cf29c422af67596ffaf25573098e22d398a7f660467",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p00_stack_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p00_stack_G-A/recording/model.mjb"
+    ],
+    "size": 32847072
+  },
+  {
+    "sha256": "393b0364ccdd9c5dc01d6af394d73a3eea3cb9abb16e3cd7d64ce1acaf7845ea",
+    "files": [
+      "outputs/covariance_multitask_readiness_v1/episodes/p02_passage_G-A/recording/model.mjb",
+      "outputs/covariance_multitask_readiness_v1/episodes/p02_passage_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "files": [
+      "outputs/runs/information_choice_repair_v4/gate/delay/joint/recording/model.mjb",
+      "outputs/runs/information_choice_repair_v7/gate/delay/joint/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/joint/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/gate/combined/joint/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/gate/combined/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/gate/combined/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/gate/nominal/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/gate/nominal/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/gate/nominal/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/gate/combined/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/gate/combined/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/gate/combined/deterministic/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/gate/nominal/joint/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/gate/nominal/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/gate/nominal/deterministic/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/gate/combined/joint/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/gate/combined/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/gate/combined/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v2/gate/nominal/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v2/gate/nominal/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v2/gate/nominal/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v2/gate/combined/deterministic/recording/model.mjb",
+      "outputs/runs/information_choice_repair_v1/gate/delay/deterministic/recording/model.mjb",
+      "outputs/runs/deadline_admission_v3/injected_overrun/recording/model.mjb",
+      "outputs/runs/deadline_admission_v3/nominal/recording/model.mjb",
+      "outputs/runs/deadline_admission_v3/combined/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v1/gate/nominal/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v1/gate/nominal/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v1/gate/nominal/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v1/gate/combined/deterministic/recording/model.mjb",
+      "outputs/runs/information_choice_repair_v3/gate/delay/joint/recording/model.mjb",
+      "outputs/runs/information_choice_repair_v3/gate/delay/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/information_choice_repair_v2/gate/delay/deterministic/recording/model.mjb",
+      "outputs/runs/information_choice_development_v1/gate/delay/joint/recording/model.mjb",
+      "outputs/runs/information_choice_development_v1/gate/delay/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/information_choice_development_v1/gate/delay/deterministic/recording/model.mjb",
+      "outputs/runs/adaptive_noise_fixed_control_v1/gate/nominal/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_fixed_control_v1/gate/combined/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/recording_validation_v1/nominal/recording/model.mjb",
+      "outputs/runs/recording_validation_v1/combined/recording/model.mjb",
+      "outputs/runs/deadline_admission_v1/injected_overrun/recording/model.mjb",
+      "outputs/runs/deadline_admission_v1/nominal/recording/model.mjb",
+      "outputs/runs/deadline_admission_v1/joint_short/recording/model.mjb",
+      "outputs/runs/deadline_admission_v1/combined/recording/model.mjb",
+      "outputs/runs/information_choice_development_v2/gate/delay/joint/recording/model.mjb",
+      "outputs/runs/information_choice_development_v2/gate/delay/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/information_choice_development_v2/gate/delay/deterministic/recording/model.mjb",
+      "outputs/runs/recording_validation_v2/nominal/recording/model.mjb",
+      "outputs/runs/recording_validation_v2/combined/recording/model.mjb",
+      "outputs/runs/information_choice_repair_v6/gate/delay/joint/recording/model.mjb",
+      "outputs/runs/deadline_admission_v2/injected_overrun/recording/model.mjb",
+      "outputs/runs/deadline_admission_v2/nominal/recording/model.mjb",
+      "outputs/runs/deadline_admission_v2/combined/recording/model.mjb",
+      "outputs/runs/information_choice_repair_v5/gate/delay/joint/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S2/D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S2/G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S2/D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S2/G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S0/D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S0/G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S0/D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S0/G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S1/D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S1/G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S1/D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_admission_v1/S1/G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "76dc77f84291066b4bbc5e20f5c34f6b1810296bb443fb2945ef87d7901cc823",
+    "files": [
+      "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/joint/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/joint/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/deterministic/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "edfad6139bfbbc47d69c1741ee2bc09bb9bdd43521f259b6562391b671572fef",
+    "files": [
+      "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/joint/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/joint/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/deterministic/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "862d1dd524f2732d906ff8b73c68db62c4500fa94517a7dcd5f31f074d4a84ed",
+    "files": [
+      "outputs/runs/common_model_pilot_v3/nominal/grasp_1201/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/nominal/grasp_1201/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/nominal/grasp_1201/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/combined/grasp_1201/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/combined/grasp_1201/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/combined/grasp_1201/deterministic/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "a093b630774a0e1ee415e2f6c285051fb823c44636d7518771761592c5e7e411",
+    "files": [
+      "outputs/runs/common_model_pilot_v3/nominal/grasp_1202/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/nominal/grasp_1202/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/nominal/grasp_1202/deterministic/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/combined/grasp_1202/joint/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/combined/grasp_1202/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/common_model_pilot_v3/combined/grasp_1202/deterministic/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "9ca4d1609ad573a37c7c82a63212282497d565b4742bc9ff9c5b3b40a3fdacb1",
+    "files": [
+      "outputs/runs/adaptive_noise_pilot_v1/nominal/grasp_73012/joint/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/nominal/grasp_73012/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/nominal/grasp_73012/deterministic/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/combined/grasp_73012/joint/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/combined/grasp_73012/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/combined/grasp_73012/deterministic/recording/model.mjb",
+      "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73012/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73012/frozen_gaussian/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "5b9b29c6e569b31d3eaf58f356cbf44f409125f4be34f811127cea5bde8d5ddd",
+    "files": [
+      "outputs/runs/adaptive_noise_pilot_v1/nominal/grasp_73011/joint/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/nominal/grasp_73011/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/nominal/grasp_73011/deterministic/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/combined/grasp_73011/joint/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/combined/grasp_73011/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_pilot_v1/combined/grasp_73011/deterministic/recording/model.mjb",
+      "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73011/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73011/frozen_gaussian/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "44e4404985f9ad3a30cf9f1d03269eb0c9cc6dc954b76f4605f30410c035afe4",
+    "files": [
+      "outputs/runs/information_choice_development_v2/delay/grasp_74001/joint/recording/model.mjb",
+      "outputs/runs/information_choice_development_v2/delay/grasp_74001/frozen_gaussian/recording/model.mjb",
+      "outputs/runs/information_choice_development_v2/delay/grasp_74001/deterministic/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "0a6d84c4500c7dd8ba724c6fcf6ca6c2342d0078507c36b3b646e7e383a47e11",
+    "files": [
+      "outputs/covariance_multitask_fault_validation_v1/episodes/precision_G-A/recording/model.mjb",
+      "outputs/covariance_multitask_fault_validation_v1/episodes/precision_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_setup_v1/episodes/precision_G-A/recording/model.mjb",
+      "outputs/covariance_multitask_setup_v1/episodes/precision_G-F/recording/model.mjb"
+    ],
+    "size": 32845154
+  },
+  {
+    "sha256": "261734f19b35e2aac7f821630a45e23b65b6c312cfad3d1ce1d4face77c2ed0e",
+    "files": [
+      "outputs/covariance_multitask_fault_validation_v1/episodes/stack_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_fault_validation_v1/episodes/stack_G-A/recording/model.mjb",
+      "outputs/covariance_multitask_setup_v1/episodes/stack_G-F/recording/model.mjb",
+      "outputs/covariance_multitask_setup_v1/episodes/stack_G-A/recording/model.mjb"
+    ],
+    "size": 32847072
+  },
+  {
+    "sha256": "09f689da9ddcc4a930cce9b7303ef5726cc6f8af676427fe03ca2c4c19923358",
+    "files": [
+      "outputs/covariance_payload_setup_v3/episodes/S0_G-F/recording/model.mjb",
+      "outputs/covariance_margin_check_v4/episodes/S2_G-F/recording/model.mjb",
+      "outputs/covariance_margin_check_v4/episodes/S2_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "daa9938fa15f14b451710e3d75f21f48c87feb7ef1e50c985aaa7593056a2ed4",
+    "files": [
+      "outputs/covariance_safety_setup_v2/episodes/S0_G-F/recording/model.mjb",
+      "outputs/covariance_safety_setup_v1/episodes/S0_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "ce8c3fe09cdb65d8970441d0c095ee23bcdd3dca660aada50ee80a3d816e5d29",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p09_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p09_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p09_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p09_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p09_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p09_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p09_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p09_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p09_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p09_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p09_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p09_D-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "afe7dc1307465858335fa7be0c9d52c00ec584daa78e020d9a7d01b8232b6994",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p14_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p14_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p14_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p14_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p14_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p14_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p14_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p14_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p14_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p14_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p14_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p14_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "61a5b210aaaffd24246219cb0b6f80c58971a194b4727e12f29e2e8d8d8dd0d4",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p19_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p19_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p19_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p19_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p19_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p19_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p19_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p19_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p19_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p19_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p19_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p19_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "b107f6263138aeb4ce2cb3ad8b7a7555d6835aa5c1705d7ad78dd62cb7f1c4a8",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p05_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p05_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p05_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p05_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p05_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p05_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p05_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p05_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p05_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p05_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p05_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p05_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "56138bebce1cb1cd58b8abb6fd75b5a8ae0f93042d511e072902fd4bc87128e8",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p18_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p18_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p18_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p18_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p18_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p18_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p18_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p18_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p18_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p18_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p18_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p18_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "a0e869a2b32d9775dcdfd2179fe3f567fabf7b026e2ff68dce738cce5a5f4b87",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p02_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p02_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p02_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p02_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p02_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p02_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p02_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p02_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p02_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p02_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p02_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p02_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "e73b05e8c80db68b267c3bd5ac2d01245921d94d776bef00ebdd89f90632f092",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p07_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p07_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p07_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p07_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p07_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p07_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p07_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p07_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p07_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p07_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p07_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p07_D-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "8b9ee0ba38362b7acbc5e2745ddb4f039c9c20bee9990c25272f11b16739f97d",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p10_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p10_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p10_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p10_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p10_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p10_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p10_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p10_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p10_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p10_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p10_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p10_D-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "6c57aad1a2d32a1ad36dee8edba3294b73dae6c415069f95527db822bd978b17",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p01_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p01_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p01_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p01_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p01_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p01_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p01_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p01_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p01_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p01_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p01_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p01_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "e2e9aa3924e43cdfcb2240e54d18512b76196b31d459fbf1c4d773b0fb2728d6",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p17_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p17_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p17_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p17_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p17_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p17_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p17_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p17_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p17_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p17_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p17_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p17_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "2453be023e9b95fd6e578d7a15193905359e6973b03f5b7459c2e8ca764524e5",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p08_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p08_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p08_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p08_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p08_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p08_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p08_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p08_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p08_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p08_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p08_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p08_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "aef7949760645a974d77c3f6a737dc5b23e7c09f25093d20da6e9e250360268b",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p20_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p20_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p20_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p20_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p20_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p20_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p20_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p20_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p20_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p20_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p20_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p20_D-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "a51074369f20ab51da6d09c0cad2a2c250329b98b11849f66f61b7383b77fddd",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p04_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p04_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p04_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p04_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p04_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p04_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p04_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p04_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p04_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p04_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p04_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p04_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "d1f185d40ea7eeafe7ba9c166069b596de4371959e1a8ffce25f8d1a4ac28dc9",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p13_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p13_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p13_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p13_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p13_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p13_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p13_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p13_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p13_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p13_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p13_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p13_D-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "b72245c1bd8c9567520234094cabaefb7fe04a57d3bfadb54757240c60ddbad2",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p06_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p06_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p06_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p06_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p06_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p06_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p06_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p06_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p06_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p06_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p06_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p06_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "e05afd21bfa64450b27a94f8f255fcb6e4f8723d686162d1f8cdaa6e2ca0ce58",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p16_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p16_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p16_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p16_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p16_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p16_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p16_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p16_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p16_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p16_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p16_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p16_D-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "ff5430c2ebfff744b390f063779ea3e6c1665b2b3d1a49cb240aa0e7cb76dd6a",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p11_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p11_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p11_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p11_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p11_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p11_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p11_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p11_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p11_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p11_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p11_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p11_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "decad463cc6388b00aa7907aca0e273b20bf82b889d8d9212341f188e0091012",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p15_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p15_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p15_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p15_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p15_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p15_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p15_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p15_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p15_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p15_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p15_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p15_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "e610b8da47e2fae7e2219256a69806424ba300a00169cc994da1b9d44a5c1a2a",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p03_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p03_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p03_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p03_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p03_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p03_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p03_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p03_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p03_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p03_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p03_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p03_D-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "2afbd4dea30d5d852bf05a5310b0a09bd37d5a27637adfcb57c9de77ea90b552",
+    "files": [
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p12_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p12_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p12_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p12_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p12_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p12_D-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S2_p12_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p12_G-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S1_p12_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p12_D-A/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p12_G-F/recording/model.mjb",
+      "outputs/covariance_manipulation_study_v1/episodes/S0_p12_D-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "62c35394abb6c1eed8dca15d3b6f3fc89d5ae92e71e19c5e143deed0bc76639e",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p29_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p29_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p29_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p29_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "138adbd414d7026137a0ce2e1ff708c72f02140c359f2d8a97651be2a725cb1d",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p19_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p19_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p19_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p19_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "4d04d1f7060f2e818f8a857b54bf89819f3091c05cccdb591686a470abd7bbd2",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p02_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p02_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p02_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p02_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "3fcbfbd30afea9695ad5d3af630a1c66291d40f89620196b2868f2c7ec6c4318",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p26_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p26_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p26_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p26_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "ad7f8fb6844bcc4275c87f5fcd5fd84e9d1e08cd0e2bf329e8410d8eb1fffa2c",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p22_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p22_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p22_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p22_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "9863feed937cb24fbaada1446e572101812c5be17c504a3c068a781ea491bb55",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p07_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p07_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p07_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p07_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "efa17ac50c24063dc5c4e39aebf2920572edbff99f840bd88b022e2b11a16885",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p27_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p27_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p27_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p27_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "b13df6ee1783bfa52a73e09dc42d34d7341583b5099e75109f95e7eae718ee3d",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p17_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p17_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p17_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p17_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "460f88dbf0bca8da9a166162ea19d16b0a2d59dbf1f32a7745e6d3ff6ed5d5b1",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p20_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p20_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p20_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p20_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "18037a579a82ad9be85e5a5095699088a8406f7af3207677ded716d628735a45",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p04_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p04_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p04_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p04_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "079bbd1987d021825a72b78b04fc279e545a3bb9ec509a62b78db81aaf63a4ac",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p13_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p13_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p13_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p13_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "17657db6af5e738cf6ae9daae5d9320a9d63588087bb8fd4d1151a62309424b2",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p16_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p16_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p16_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p16_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "a16f561ee391078ee9c260cbd676ac353466cd191d060d537b59caf752f55111",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p18_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p18_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p18_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p18_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "3d21826bbc0934642e2a9c01ef53438f4a5a48bb2dc474b98c2f43df186a2025",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p14_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p14_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p14_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p14_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "5acb36b0876c6dbebbe984d27519354b50d5e6edd39115ae07bd9ab87e261fe7",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p28_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p28_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p28_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p28_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "ab611aa6ae08f125c7081311967f3f58097c5d31f048870d7956e1c8b7109751",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p05_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p05_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p05_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p05_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "b2b93280d7dbadaeab24b2688cc3dbb7308da5bd6c95a0edffc3f689d9f108a5",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p06_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p06_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p06_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p06_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "2c19109273f76a73f40baf09e1fb7198aa6d18db7cc5f72ab4315ba0cb4b7c38",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p09_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p09_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p09_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p09_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "736cd0e4cc7ea5c66c79d4f81bdb41f68b57f611d35c108ff1aaafd1389de5bc",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p11_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p11_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p11_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p11_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "da1b733d46a06a74502a3accda67ed3edccbdd9fcaa91db0dea72835e67ce90b",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p24_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p24_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p24_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p24_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "d0ff52a27298e5dfacfe23b7f1898a5f22548e9d912acef83e416cfea978ed0f",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p25_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p25_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p25_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p25_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "2b3ddb9d3e1c5147397e52f5fd914257cd7dc3e7379d893f47dbc814a5451d60",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p03_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p03_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p03_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p03_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "4b9b8c523bf68f909f5934524c392d33159ee7639540e689b0f8234b713f6ff3",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p01_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p01_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p01_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p01_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "a3c30cb5fde97e6fa014f1ab9108ba4e0bc5ae6016e08da59df10eb8d271abc9",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p12_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p12_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p12_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p12_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "62664ee63c8d6b92bc52d032bd009e40713f438d73a9963c16836764cdec6f2b",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p15_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p15_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p15_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p15_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "058d9401e472dd868c413327125e61b44d2bb0c9b9f51b49ff3c3f6bc238b59c",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p21_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p21_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p21_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p21_G-F/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "56726d2432f0a5e5ef307d380858d920ecc48e10b4d7d2bdcf2e38aeb609298f",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p08_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p08_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p08_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p08_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "84476f0b70b7871242be005de1ba7b43d41ef3a7885404fd0cdf76e1f3b7c020",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p30_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p30_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p30_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p30_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "63a4bf634da2f229f54e9b4acd06e8d88f50617c78ccc4ad4d51502e33274bfc",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p23_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p23_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p23_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p23_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  },
+  {
+    "sha256": "65927c062477c3009796921c8d4537d3b66abe0f7033217cf3ffabf4fe305aa3",
+    "files": [
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p10_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p10_G-F/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S2_p10_G-A/recording/model.mjb",
+      "outputs/covariance_payload_evaluation_run_v1/episodes/S0_p10_G-A/recording/model.mjb"
+    ],
+    "size": 32846780
+  }
+]

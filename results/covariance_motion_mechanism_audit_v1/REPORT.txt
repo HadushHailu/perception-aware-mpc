@@ -1,0 +1,55 @@
+EXPLORATORY MOTION-MECHANISM AUDIT — 2026-12-09
+
+Conclusion
+The adaptive pipeline changes applied targets and executed motion and has larger minimum payload–wall clearance during passage. The difference is not confined to future horizon stages or erased by observation holds. The previous whole-robot minimum-clearance endpoint usually measured another body pair at another task stage. Final placement and task-success outcomes remain unresolved; the audit does not isolate covariance from estimated-mean changes or establish reduced collision probability.
+
+Scope
+All 120 frozen episodes were retained, with 30 paired seed blocks per sensing condition, including all ten failed placements. This is post hoc analysis of existing recordings, not a new experiment or prespecified confirmatory endpoint. No optimization or physics stepping was performed. Models were used only for forward kinematics. The audit protocol and its hash were saved before extraction, after the original outcomes were known.
+
+Alignment and definitions
+Pairs match on simulation time, reference time, task phase, hold status and plan availability. The first planned target equals the command applied. Planned future stage 3 is not executed at the current tick. World-frame separation norms measure how far apart the methods are, not whether one is more accurate. Execution is sampled at the next control boundary (100 ms). Native-geometry clearances use every 2 ms recorded physics sample, retaining interval endpoints. Whole-block bootstrap intervals use 10,000 draws (seed 98173) and are descriptive; time samples are not independent replicates.
+
+Fault-condition findings
+Increase in mean maximum margin (mm): 0.843348; descriptive 95% interval [0.775813, 0.886205].
+First planned grasp-site separation, optimized ticks (mm): 3.343162; descriptive 95% interval [3.023720, 3.601508].
+Third planned grasp-site separation, optimized ticks (mm): 3.357959; descriptive 95% interval [3.039289, 3.616119].
+Next-tick executed payload separation, same optimized ticks (mm): 3.190643; descriptive 95% interval [2.880912, 3.446832].
+Applied-target separation, including hold ticks (mm): 3.409668; descriptive 95% interval [3.069806, 3.698576].
+Executed payload separation, including hold ticks (mm): 3.285639; descriptive 95% interval [2.951812, 3.573371].
+Minimum payload-wall clearance, fixed (mm): 16.629207; descriptive 95% interval [15.826341, 17.452334].
+Minimum payload-wall clearance, adaptive (mm): 18.904654; descriptive 95% interval [18.445214, 19.325616].
+Paired minimum payload-wall clearance difference, adaptive minus fixed (mm): 2.275448; descriptive 95% interval [1.616087, 2.898549].
+
+Near-active object-obstacle plans: 178/1350 fixed and 268/1350 adaptive. No new plans during the hold; missing planning values are not interpreted as zero margin or zero effect. The 4.4–5.4 s hold includes the 4.4–5.2 s camera outage and reacquisition. Within each method, its previous joint target is exactly held. Between methods, targets remain different. Mean net gripper movement during the hold is 12.130 mm fixed and 12.179 mm adaptive: holding a target does not instantly freeze physical motion.
+
+Payload clearance increases in 25 pairs, decreases in four, and ties in one (1e-9 mm tolerance). All carried-payload minima occur from 4.264 to 6.020 s; the primary-window contrast exactly matches the independently archived whole-carried-phase geometry summaries (maximum numerical discrepancy below 3e-15 mm). In nominal sensing, the corresponding paired clearance difference is only about +0.00063 mm.
+
+Why the original endpoints looked unchanged
+In 58/60 fault-condition episodes, the episode-wide minimum is the right-finger–table distance; the remaining two minima are link-5–wall during lift. These are not payload–wall minima during traversal. The original +0.002 mm global-minimum contrast and the new +2.275 mm payload-specific contrast describe different endpoints and are compatible. Mean executed payload separation decreases from 3.466 mm during transfer to 0.971 mm during lowering and 0.250 mm during release. Mean applied grasp-site target separation at release is 0.026 mm. Final success remains 28/30 in each method, with the same paired failures; no equivalence conclusion follows.
+
+What is established and what remains open
+The recorded chain reaches execution and a local geometric outcome. It does not vanish inside the optimizer. The audit shows which geometry dominates the aggregate metric and where motion differences shrink. It does not prove covariance margins alone caused the clearance increase: adaptation also changes estimated means, state histories and observations. It does not identify placement-failure causes. The local clearance finding is exploratory and needs independently prespecified replication before a confirmatory superiority claim. It is not a calibrated collision-risk guarantee or a claim of real-time execution.
+
+Reproduction from repository root
+1. Extraction (MuJoCo 3.2.7, original recordings required):
+   env -u PYTHONPATH OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv-franka-benchmark/bin/python perception_mpc/analysis/analyze_covariance_motion_mechanism.py
+2. Summaries (NumPy):
+   python3 -m perception_mpc.analysis.summarize_covariance_motion_mechanism
+3. Figure from portable paper data (NumPy/Matplotlib):
+   MPLCONFIGDIR=/tmp/paper-mpl python3 paper/make_motion_mechanism_figure.py
+4. Independent archived-geometry verification:
+   python3 -m perception_mpc.analysis.verify_covariance_motion_mechanism
+5. Unit checks:
+   python3 -m unittest tests.test_covariance_motion_mechanism -v
+
+Artifacts
+protocol.json and protocol.sha256: analysis scope and definitions.
+manifest.json: all 120 cases and original-source integrity hashes.
+data.npz: extracted per-tick controller, covariance, path and geometry quantities.
+summary.json: all paired block summaries and descriptive intervals.
+timeseries.json: full paired time-series data; absent plans encoded as null.
+independent_checks.json: direct archived-geometry cross-check and source identities.
+paper/main.tex: revised manuscript with explicitly exploratory method/results.
+paper/figures/motion_mechanism_audit.pdf: four-panel scientific figure.
+
+Verification: 1321 source files hash-verified; maximum tool reconstruction error 2.220e-16 m. All saved primary margin and activity summaries reproduced. Four unit checks passed.

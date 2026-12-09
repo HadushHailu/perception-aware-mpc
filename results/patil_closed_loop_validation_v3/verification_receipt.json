@@ -1,0 +1,16 @@
+{
+  "frozen_source_hashes_verified": true,
+  "all_frozen_sources_still_match_working_sources": true,
+  "referenced_test_report": "results/patil_qp_repair_v1/targeted_tests.json",
+  "referenced_test_count": 67,
+  "test_sources_unchanged": true,
+  "test_suite_rerun_for_this_protocol": false,
+  "new_optimizer_or_plant_calls_in_offline_audits": 0,
+  "numeric_sources_or_settings_changed_after_outcome": false,
+  "retry_cases": false,
+  "accepted_plan_count": 0,
+  "applied_commands": 0,
+  "converged_intermediate_stage_certificates_verified": 6,
+  "final_pretrial_convergence_certificates_passed": false,
+  "method_comparison_or_native_author_reproduction_admitted": false
+}

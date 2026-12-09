@@ -1,0 +1,10 @@
+{
+  "study": "motion_covariance_calibration_v1",
+  "fit": {"grasp_seeds": [301, 302, 303, 304], "motion_time_scales": [0.9, 1.1]},
+  "calibration": {"grasp_seeds": [311, 312, 313, 314], "motion_time_scales": [0.85, 1.15]},
+  "validation": {"grasp_seeds": [321, 322, 323, 324], "sensor_seeds": [421, 422, 423, 424], "motion_time_scales": [0.75, 1.05]},
+  "displacement_edges_m": [0.02, 0.06],
+  "minimum_bin_samples": 40,
+  "motion_covariance_floor_std_m": 0.0005,
+  "target_coverage": 0.95
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "case": "nominal",
+    "analytic_mesh_vertex_table_gap_m": 0.011801605359529566,
+    "query_gap_m": 0.011801605359529564,
+    "mesh_footprint_inside_table": true,
+    "cap_1m_and_10m": [
+      0.011801605359529564,
+      0.011801605359529564
+    ],
+    "passed": true
+  },
+  {
+    "case": "combined",
+    "analytic_mesh_vertex_table_gap_m": 0.011823263541869244,
+    "query_gap_m": 0.011823263541869244,
+    "mesh_footprint_inside_table": true,
+    "cap_1m_and_10m": [
+      0.011823263541869244,
+      0.011823263541869244
+    ],
+    "passed": true
+  }
+]

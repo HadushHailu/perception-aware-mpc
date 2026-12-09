@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-08T21:43:33.154148+00:00",
+  "command": "env -u PYTHONPATH OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv-franka-benchmark/bin/python -m unittest tests.test_patil_belief tests.test_patil_reconstruction tests.test_patil_closed_loop_audit tests.test_patil_nondetection -v",
+  "tests_run": 35,
+  "failures": 0,
+  "errors": 0,
+  "duration_s": 0.411,
+  "passed": true,
+  "test_result_source": "observed_unittest_tool_output_not_a_second_run",
+  "verification_source_sha256": {
+    "perception_mpc/analysis/audit_patil_trust_region.py": "7d9235327c2ca4a1c0ccc9c87c47beb2f10ecdbdb9c781ac7ca06a0100cfe991",
+    "perception_mpc/analysis/plot_patil_diagnostic.py": "55401c6dd49efcb3d19a606a402ef4a3be9e2cdbed4512375f464c06032ec9e5",
+    "perception_mpc/experiments/validate_patil_nondetection.py": "c6d705d44b97b0d2b24d4bfe0e4086fdbd014a4e4901ad8fbe91a5205f097b61",
+    "perception_mpc/analysis/audit_patil_closed_loop.py": "02a08bf734a6e1091182714cb9eda04eac1b31e6749cce82c458fa55981094c2",
+    "tests/test_patil_nondetection.py": "9125aa5a4f461467f2a299cb289f97d6eb897c25ae5900fcd26e154964932f2a",
+    "tests/test_patil_belief.py": "450a58f01cca03a5ad06778e2e4a3f7c72b4b54afc05a73c98e57198fa0d1677",
+    "tests/test_patil_reconstruction.py": "b5657d09d79231e886ecc5e18843ed0391c30f1b5ec5996daacf338eef768754",
+    "tests/test_patil_closed_loop_audit.py": "a09c729260189de77a735bd2a3878bb19e7e644671ef3bedb2662df1951460ec",
+    "tests/fixtures/patil_fixed_failed_qp.npz": "e3e07cc5575e1de12270e40f108e4a29017914b2e4e4b582a618727f76b5af7c",
+    "tests/fixtures/patil_closed_loop_prefix.json": "980e3a5d9cad342d8f0f2a9428395480c3e1021bfbde4ec2b4565dffe0d093d8",
+    "configs/patil_2014_admission.json": "d8615b1eec627109403c4cfecc7ed3dd71b4e3681ba6a10d985d81c2f08fc8ae",
+    "configs/independent_comparator_admission.json": "945f1d728ebe31e7f2e9a1fb6d8bc5eaab8c1a825d98b02e9090f782429f2980",
+    "docs/PATIL_MECHANISM_DIAGNOSTIC.md": "a30b6cc4ef73330558872f86885d06134052b14b00c92c17ac61128a3b686d7f"
+  },
+  "new_robot_episodes": 0
+}

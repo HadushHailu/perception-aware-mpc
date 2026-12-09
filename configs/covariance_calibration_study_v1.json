@@ -1,0 +1,274 @@
+{
+  "study_id": "covariance_calibration_study_v1",
+  "status": "planned_execution_locked_pending_preparation_and_full_task_admission",
+  "artifact_kind": "planning_manifest_not_an_executable_frozen_protocol",
+  "execution_admitted": false,
+  "new_experiments_run_for_this_plan": 0,
+  "document": "docs/COVARIANCE_CALIBRATION_STUDY_PLAN.md",
+  "working_paper_title": "An Experimental Evaluation of Covariance Calibration in Gaussian Chance-Constrained Robotic Manipulation",
+  "question": "Do reported position covariances match actual estimation errors under changing camera noise and outages, and does online noise adaptation improve that agreement?",
+  "primary_contribution": "controlled_empirical_evaluation_of_covariance_calibration",
+  "scope": {
+    "platform": "fixed_base_Franka_Panda_MuJoCo",
+    "task": "already_grasped_object_transport_through_static_passage_and_placement",
+    "observation_model": "two_synthetic_pose_cameras_independent_errors_shared_hidden_variance_scale",
+    "execution_mode": "offline_physics_paused_during_optimization",
+    "deferred": [
+      "Patil_reconstruction_repairs",
+      "published_controller_reconstruction",
+      "joint_belief_optimization",
+      "active_viewpoint_selection",
+      "mobile_robots",
+      "camera_delay",
+      "dynamic_obstacles",
+      "contact_rich_grasping",
+      "new_optimizer_development",
+      "bias_and_correlated_camera_faults"
+    ]
+  },
+  "reused_components": {
+    "common_model_specification": "docs/COMMON_MODEL_SPEC.md",
+    "adaptation_specification": "docs/ADAPTIVE_NOISE_SPEC.md",
+    "prior_development_results": "docs/ADAPTIVE_NOISE_RESULTS.md",
+    "controller_module": "perception_mpc/controllers/joint_directional_mpc.py",
+    "controller_modes_used": [
+      "deterministic",
+      "frozen_gaussian"
+    ],
+    "joint_mode_allowed": false,
+    "current_runner_requires_factorial_and_explicit_scenario_support": true,
+    "historical_results_pooled_with_evaluation": false
+  },
+  "proposed_fixed_settings": {
+    "passage_configuration": "configs/passage_study_config.json",
+    "passage_width_m": 0.18,
+    "control_period_s": 0.1,
+    "horizon_steps": 3,
+    "task_timeout_s": 18.0,
+    "placement_xy_tolerance_m": 0.01,
+    "nominal_risk_allocation_parameter": 0.05,
+    "nominal_risk_scope": "local_Gaussian_surrogates_not_episode_collision_probability",
+    "optimizer_max_iterations": 400,
+    "optimizer_max_cpu_s": 5.0,
+    "adaptation_rate": 0.2,
+    "adaptation_variance_scale_bounds": [
+      1.0,
+      100.0
+    ],
+    "external_force_std_n": 0.0,
+    "reacquisition_frames": 3,
+    "schedules_available_to_controller": false,
+    "evaluator_truth_available_to_controller": false,
+    "effective_configuration_hashes_required_before_admission": true
+  },
+  "pipelines": [
+    {
+      "id": "D-F",
+      "mode": "deterministic",
+      "adaptive_measurement_noise": false
+    },
+    {
+      "id": "D-A",
+      "mode": "deterministic",
+      "adaptive_measurement_noise": true
+    },
+    {
+      "id": "G-F",
+      "mode": "frozen_gaussian",
+      "adaptive_measurement_noise": false
+    },
+    {
+      "id": "G-A",
+      "mode": "frozen_gaussian",
+      "adaptive_measurement_noise": true
+    }
+  ],
+  "conditions": [
+    {
+      "id": "S0",
+      "label": "nominal",
+      "camera_delay_s": 0.0,
+      "noise_std_multiplier": 1.0,
+      "noise_interval_s": [
+        0.0,
+        0.0
+      ],
+      "dropout_interval_s": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "S1",
+      "label": "increased_noise",
+      "camera_delay_s": 0.0,
+      "noise_std_multiplier": 4.0,
+      "noise_interval_s": [
+        4.0,
+        7.0
+      ],
+      "dropout_interval_s": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "S2",
+      "label": "increased_noise_and_outage",
+      "camera_delay_s": 0.0,
+      "noise_std_multiplier": 4.0,
+      "noise_interval_s": [
+        4.0,
+        7.0
+      ],
+      "dropout_interval_s": [
+        5.0,
+        6.2
+      ]
+    }
+  ],
+  "admission": {
+    "maximum_full_robot_episodes": 12,
+    "retired_grasp_seed": 901,
+    "retired_sensor_seed": 1001,
+    "nominal_all_pipelines_must_complete": true,
+    "nominal_maximum_optimizer_rejections": 0,
+    "nominal_minimum_sampled_forbidden_clearance_m": 0.001,
+    "contact_allowlist_required": true,
+    "fault_cases_must_succeed_to_be_admitted": false,
+    "fault_case_requirement": "valid_harness_geometry_logging_exposure_and_termination_accounting",
+    "new_solver_development_if_admission_fails": false,
+    "nominal_admission_failure_action": "stop_and_return_scope_decision_before_evaluation"
+  },
+  "estimator_diagnostic": {
+    "independent_seed_blocks": 300,
+    "conditions_per_block": 3,
+    "filters_per_stream": 2,
+    "streams": 900,
+    "filter_evaluations": 1800,
+    "robot_episodes": 0,
+    "duration_s": 12.0,
+    "period_s": 0.1,
+    "identical_observations_for_fixed_and_adaptive": true,
+    "seed_list": [],
+    "seed_selection_status": "fresh_disjoint_list_required_before_freeze"
+  },
+  "closed_loop_evaluation": {
+    "independent_seed_pairs": 20,
+    "pipeline_count": 4,
+    "condition_count": 3,
+    "planned_robot_episodes": 240,
+    "maximum_admission_plus_evaluation_robot_episodes": 252,
+    "seed_pairs": [],
+    "seed_selection_status": "select_after_admission_check_prior_use_then_freeze",
+    "paired_noise_index": "capture_tick_and_camera_not_delivery_order",
+    "method_order": "deterministic_rotation_across_seed_condition_blocks",
+    "identical_delivered_observations_assumed": false,
+    "append_cases_after_inspecting_results": false,
+    "rare_collision_probability_validation": false
+  },
+  "analysis": {
+    "primary_estimation_contrast": "adaptive_minus_fixed_absolute_95_percent_coverage_error_on_S2_synthetic_streams_during_4_to_7_seconds",
+    "strict_success": "completed_valid_passage_XY_within_10mm_existing_Z_settling_criteria_no_sampled_forbidden_penetration",
+    "legacy_contact_success_reported_separately": true,
+    "initialization_exclusion_s": [
+      0.0,
+      1.0
+    ],
+    "baseline_window_s": [
+      1.0,
+      4.0
+    ],
+    "noise_window_s": [
+      4.0,
+      7.0
+    ],
+    "outage_window_s": [
+      5.0,
+      6.2
+    ],
+    "synthetic_recovery_window_s": [
+      7.0,
+      12.0
+    ],
+    "held_object_recovery_window_s": [
+      7.0,
+      8.5
+    ],
+    "held_object_metrics_end_at_release": true,
+    "coverage_levels": [
+      0.5,
+      0.8,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "NEES_dimension": 3,
+    "NEES_nominal_reference": 3.0,
+    "lower_NEES_always_better": false,
+    "covariance_sharpness_and_RMS_reported": true,
+    "constraint_active_slack_threshold_m": 0.001,
+    "bootstrap_seed_blocks": true,
+    "bootstrap_draws": 10000,
+    "confidence_level": 0.95,
+    "time_samples_are_independent_trials": false,
+    "paired_binary_counts_and_binomial_intervals_required": true,
+    "all_success_zero_width_bootstrap_used_as_certainty": false,
+    "incomplete_case_exposure_and_denominators_required": true,
+    "factorial_interaction_scope": "secondary_planning_mode_dependence_not_pure_margin_mediation",
+    "secondary_application_contrast": "G-A_minus_G-F_strict_physical_success_rate_in_S2",
+    "measurement_R_adaptation_alone_proves_posterior_P_calibration": false
+  },
+  "media": {
+    "main_video": "four_pipelines_S2_first_prelisted_evaluation_seed_pair",
+    "failure_clip": "first_failed_case_in_frozen_manifest_order_if_any",
+    "still_frames": [
+      "before_noise",
+      "during_outage",
+      "reacquisition",
+      "final_placement_or_explicit_termination"
+    ],
+    "show_simulated_time_faults_uncertainty_and_holds": true,
+    "paused_physics_label_required": true,
+    "truth_overlay_evaluator_only_and_distinct": true
+  },
+  "stopping_rules": {
+    "scientific_failures_retried_to_replace_outcome": false,
+    "infrastructure_resume_requires_matching_frozen_inputs": true,
+    "source_change_during_evaluation_stops_version": true,
+    "no_advantage_triggers_more_tuning_or_more_seeds": false,
+    "inactive_constraints_action": "report_limited_control_sensitivity_do_not_retune_scene"
+  },
+  "literature_review": {
+    "report": "docs/COVARIANCE_CALIBRATION_REVIEW.md",
+    "evidence_matrix": "docs/COVARIANCE_CALIBRATION_EVIDENCE.json",
+    "reviewed_on": "2026-12-08",
+    "status": "bounded_first_pass_completed_with_recorded_access_and_reproduction_limits",
+    "novelty_established": false
+  },
+  "estimator_baseline_revision": {
+    "status": "recommended_pending_qualification_and_versioned_pre_freeze_amendment",
+    "recommended_ids": ["F-N", "F-D", "A-P", "A-VB"],
+    "external_candidate": "Sarkka_Nummenmaa_2009_linear_VB_AKF",
+    "original_two_filter_budget_retained_until_amendment": true,
+    "conditional_filters_per_stream": 4,
+    "conditional_filter_evaluations": 3600,
+    "additional_robot_episodes": 0,
+    "additional_downstream_pipelines": 0,
+    "implementation_admitted": false
+  },
+  "analysis_revision_before_freeze": {
+    "status": "specification_pending_no_evaluation_data_collected",
+    "required_diagnostics": [
+      "predicted_variance_reliability_with_development_defined_bins",
+      "whitened_error_mean_and_covariance",
+      "fixed_axis_and_passage_normal_projections",
+      "phase_and_observation_age_strata",
+      "predictive_innovation_scores_using_pre_measurement_noise_parameters"
+    ],
+    "primary_contrast_replaced_after_results": false
+  },
+  "next_action": "existing_artifact_logging_audit_and_bounded_published_linear_estimator_qualification_specification_before_protocol_amendment_no_robot_episodes",
+  "primary_objective": "estimator_covariance_calibration_coverage_sharpness_and_error",
+  "MPC_role": "secondary_downstream_manipulation_validation_not_controller_family_ranking"
+}

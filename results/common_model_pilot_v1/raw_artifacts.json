@@ -1,0 +1,4 @@
+{
+  "raw_root": "/home/hadush/Desktop/Diagnosing_RL_Simulator_Faults/perception_mpc/outputs/runs/common_model_pilot_v1",
+  "scope": "Gate harness development only; excluded from full-task comparisons; full replay blobs stay under ignored outputs"
+}

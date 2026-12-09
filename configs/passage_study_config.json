@@ -1,0 +1,74 @@
+{
+  "study": "passage_width_v2",
+  "grasp_seeds": [
+    901,
+    902,
+    903
+  ],
+  "sensor_seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "widths_m": [
+    0.22,
+    0.18,
+    0.14
+  ],
+  "scenarios": [
+    "nominal",
+    "combined"
+  ],
+  "methods": [
+    "belief-grasp-calibrated",
+    "belief-grasp-directional"
+  ],
+  "center_xy_m": [
+    0.4,
+    0.06
+  ],
+  "wall_thickness_m": 0.04,
+  "wall_length_m": 0.1,
+  "wall_height_m": 0.4,
+  "transport_height_above_table_m": 0.31,
+  "object_center_ceiling_above_table_m": 0.34,
+  "transfer_via_xy": [
+    [
+      0.4,
+      -0.08
+    ],
+    [
+      0.4,
+      0.18
+    ]
+  ],
+  "reference_times_s": [
+    0.0,
+    2.0,
+    3.6094988383747397,
+    5.4809522207774295,
+    6.0,
+    9.0,
+    9.5,
+    11.5,
+    14.0
+  ],
+  "reference_phases": [
+    "lift",
+    "transfer",
+    "transfer",
+    "transfer",
+    "lower",
+    "release",
+    "retreat",
+    "settle"
+  ],
+  "control_period_s": 0.1,
+  "timeout_seconds": 18.0,
+  "placement_tolerance_xy_m": 0.01,
+  "process_force_std_n": 0.0,
+  "horizon_risk_budget": 0.05,
+  "active_constraint_tolerance_m": 0.001,
+  "motion_covariance_model": "results/motion_covariance_calibration_v1/calibrated_model.json",
+  "initial_robot_wall_clearance_m": 0.01
+}

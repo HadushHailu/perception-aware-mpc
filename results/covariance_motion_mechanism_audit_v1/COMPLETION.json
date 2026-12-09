@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "date": "2026-12-09",
+  "type": "Exploratory diagnostic of existing frozen episodes",
+  "episodes_analyzed": 120,
+  "new_episodes": 0,
+  "new_optimizations": 0,
+  "unit_checks_passed": 4,
+  "independent_geometry_check_passed": true,
+  "source_archive_unchanged": true
+}

@@ -1,0 +1,267 @@
+{
+  "passed": true,
+  "counts": {
+    "robot_episodes": 12,
+    "optimizer_calls": 1680,
+    "optimizer_rejections": 0,
+    "calibration_updates": 1736,
+    "replay_physics_transitions": 86800,
+    "clearance_state_samples": 86812,
+    "fresh_evaluation_episodes": 0
+  },
+  "cases": [
+    {
+      "condition": "S0",
+      "pipeline": "D-F",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05627055076699551
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.837999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.057592566775300044
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S0",
+      "pipeline": "D-A",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05633951514755073
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.837999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.05761439275460274
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S0",
+      "pipeline": "G-F",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05626083654316809
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.837999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.057588462024739204
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S0",
+      "pipeline": "G-A",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.056324516136566985
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.837999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.05761028163710402
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S1",
+      "pipeline": "D-F",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.431999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05695607573292576
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.83399999999969,
+          "fits": true,
+          "opening_clearance_m": 0.057081288937760655
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S1",
+      "pipeline": "D-A",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05654178114513497
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.835999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.05790819279779296
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S1",
+      "pipeline": "G-F",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.431999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05695216803831052
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.83399999999969,
+          "fits": true,
+          "opening_clearance_m": 0.057077184695418975
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S1",
+      "pipeline": "G-A",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.056531762145481626
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.835999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.05791355539333959
+        }
+      ],
+      "outage_after_passage_exit": false,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S2",
+      "pipeline": "D-F",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.431999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05695607573292576
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.83399999999969,
+          "fits": true,
+          "opening_clearance_m": 0.057081288937760655
+        }
+      ],
+      "outage_after_passage_exit": true,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S2",
+      "pipeline": "D-A",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05654178114513497
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.835999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.05790819279779296
+        }
+      ],
+      "outage_after_passage_exit": true,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S2",
+      "pipeline": "G-F",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.431999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.05695216803831052
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.83399999999969,
+          "fits": true,
+          "opening_clearance_m": 0.057077184695418975
+        }
+      ],
+      "outage_after_passage_exit": true,
+      "independent_replay_passed": true
+    },
+    {
+      "condition": "S2",
+      "pipeline": "G-A",
+      "passage_crossings": [
+        {
+          "plane": "entry",
+          "time_s": 4.433999999999734,
+          "fits": true,
+          "opening_clearance_m": 0.056531762145481626
+        },
+        {
+          "plane": "exit",
+          "time_s": 4.835999999999689,
+          "fits": true,
+          "opening_clearance_m": 0.05791355539333959
+        }
+      ],
+      "outage_after_passage_exit": true,
+      "independent_replay_passed": true
+    }
+  ],
+  "maximum_independent_nees_error": 1.4210854715202004e-14,
+  "maximum_error_vector_error_m": 0.0,
+  "maximum_outage_local_covariance_error_m2": 1.0587911840678754e-20,
+  "maximum_outage_local_mean_change_m": 1.7629127324614302e-16,
+  "prior_estimator_integrity": {
+    "passed": true,
+    "checked_artifacts": 489,
+    "frozen_sha256": "43e1ab074bc469c98f61def3fb8cfdd799cf3a675499d4d32ffb7dec52c8a326",
+    "artifact_inventory_sha256": "caf5198c2d7953e28340ff166ae6932868eaae455851e61109ec4bf0f1165b03"
+  },
+  "frozen_input_integrity_verified": true,
+  "source_sha256": "df5f8d9018b8567b322ec489654fa2aabadf7e02f888af806b6de1daa1093e91",
+  "scope": "Accounting, independent posterior scores, recorded physics audits and local Q propagation; one retired seed"
+}

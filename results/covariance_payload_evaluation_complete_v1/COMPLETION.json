@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "robot_episodes": 120,
+  "independent_pairs": 30,
+  "qualified_tests": 10,
+  "source_files_verified": 3949,
+  "copied_originals": 3361,
+  "omitted_originals": 588,
+  "scientific_failures_retained": true,
+  "automatic_retries": 0,
+  "independent_audit_passed": true,
+  "video_decode_passed": true,
+  "report_sha256": "6a397dddfa9d8cfc2ffe7bcf478b2a63961359e4dfaa9d9b39c9e086a7a6ddb0",
+  "prior_preparation": {
+    "passed": true,
+    "files": 195,
+    "inventory_sha256": "7df5df69a8bd8c6562ec7b131da1af3aab27d5be51bf6a5abee4ceba086c4610"
+  }
+}

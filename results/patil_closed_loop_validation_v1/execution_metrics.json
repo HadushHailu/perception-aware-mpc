@@ -1,0 +1,33 @@
+{
+  "fixed_camera": {
+    "plan_calls": 12,
+    "accepted_plans": 12,
+    "planning_wall_min_s": 0.026036941999336705,
+    "planning_wall_max_s": 5.416835054005787,
+    "planning_wall_sum_s": 14.703358096005104,
+    "applied_horizons": [
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "rotating_camera": {
+    "plan_calls": 2,
+    "accepted_plans": 1,
+    "planning_wall_min_s": 6.792230656996253,
+    "planning_wall_max_s": 8.100660957999935,
+    "planning_wall_sum_s": 14.892891614996188,
+    "applied_horizons": [
+      12
+    ]
+  }
+}

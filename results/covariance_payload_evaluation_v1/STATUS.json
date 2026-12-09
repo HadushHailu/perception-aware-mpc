@@ -1,0 +1,10 @@
+{
+  "status": "prepared_not_executed",
+  "robot_episodes_started": 0,
+  "optimizer_calls": 0,
+  "frozen_sha256": "bffebbc3f632dba8d4ad6dc89c6a8e9727a75d7e0b96fa7d84ceb48e3027fe01",
+  "cases": 120,
+  "independent_pairs": 30,
+  "execution_runner_qualified": false,
+  "analysis_runner_qualified": false
+}

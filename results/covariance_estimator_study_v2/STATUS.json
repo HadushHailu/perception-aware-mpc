@@ -1,0 +1,7 @@
+{
+  "status": "evaluation_collected_analysis_pending",
+  "completed_streams": 900,
+  "completed_filter_evaluations": 3600,
+  "robot_episodes": 0,
+  "MPC_calls": 0
+}

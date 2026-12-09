@@ -1,0 +1,14 @@
+[
+  {
+    "scenario": "nominal",
+    "passed": true,
+    "updates": 10,
+    "rejections": 0
+  },
+  {
+    "scenario": "combined",
+    "passed": true,
+    "updates": 5,
+    "rejections": 0
+  }
+]

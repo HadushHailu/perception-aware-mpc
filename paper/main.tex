@@ -1,0 +1,538 @@
+% Full working draft; IEEE conference format. Author metadata pending.
+% Based on IEEEtran's downloaded bare_conf.tex (v1.8b), with original class unchanged.
+\documentclass[conference,letterpaper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Evaluating Online Covariance Adaptation for Robotic Manipulation under Sensing Uncertainty},pdfsubject={Full working research manuscript},pdfkeywords={covariance adaptation, robotic manipulation, chance-constrained MPC}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{00B3}{\textsuperscript{3}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\interdisplaylinepenalty=2500
+\begin{document}
+\title{Evaluating Online Covariance Adaptation for Robotic Manipulation under Sensing Uncertainty}
+\author{\IEEEauthorblockN{Author names pending}
+\IEEEauthorblockA{Affiliation and contact information pending}}
+\maketitle
+\begin{abstract}
+Camera noise and temporary observation loss can cause a robot to underestimate uncertainty in an object's position. We investigate whether adapting measurement covariance online improves uncertainty estimates and manipulation performance. Fixed and adaptive covariance scaling are compared within the same Gaussian chance-constrained model predictive controller. The study combines a theoretical analysis of how covariance affects estimation and motion with 480 paired simulation trials using a fixed-base Franka arm for passage transport, precision placement, and stacking. Under combined noise and outage conditions, adaptation reduces position-estimation error and increases the observed coverage of nominal 95\% uncertainty regions from approximately 24--30\% to nearly 100\%. The regions therefore remain conservative rather than exactly calibrated. Precision-placement success increases from 6/30 to 18/30 trials, while passage success remains unchanged and the stacking difference is inconclusive. These findings show that online covariance adaptation can reduce overconfidence under sensing faults, but its practical benefit depends on the task. Better uncertainty coverage alone does not establish better manipulation performance.
+\end{abstract}
+\begin{IEEEkeywords}
+Robotic manipulation, covariance adaptation, uncertainty calibration, model predictive control, chance constraints.
+\end{IEEEkeywords}
+
+\section{Introduction}
+A robot transporting and placing an object must account for uncertainty in the object's position. Camera observations help estimate that position, but changes in measurement noise and temporary observation loss can make uncertainty harder to assess. Gaussian chance-constrained model predictive control (MPC) uses predicted covariance to set motion margins, whose reliability depends on the underlying estimation and prediction assumptions~\cite{boyd2004convex,messerer2023dual}. If the assumed measurement noise remains fixed while sensing deteriorates, the estimator can become overconfident. Online covariance adaptation offers a way to adjust the noise model as observations arrive~\cite{sarkka2009vb,ge2019adaptive}, making it relevant to manipulation under changing sensing conditions.
+
+The practical value of adaptation requires more than a reduction in estimation error. Estimation accuracy describes how close an estimate is to the true state; calibration describes how well reported uncertainty agrees with observed errors; task performance describes whether the robot completes the required manipulation. These quantities are related, but none can substitute for the others. Larger uncertainty regions can increase coverage without providing more informative estimates, while accurate estimates can still be overconfident~\cite{kuleshov2018calibrated,levi2020calibrating}. Moreover, covariance influences motion through specific constraints and objective terms. A change in uncertainty may therefore alter a planned trajectory without changing whether an object is placed successfully. This motivates the central question of this study: when do improvements in uncertainty assessment translate into better manipulation performance?
+
+We examine this question through a controlled comparison of fixed and adaptive measurement-noise scaling within the same Gaussian chance-constrained MPC framework. A fixed-base Franka arm is evaluated in simulation on passage transport, precision placement, and stacking under nominal sensing and combined noise and outage conditions; passage also includes separate noise-only and outage-only conditions. The robot model, controller, reference motion, initial grasp distribution, and sensing model are shared between methods. Changing the noise-scaling rule can affect both the estimated position and its covariance, so the comparison evaluates the adaptive estimation--control pipeline as a whole. The uncertainty assessment concerns the held object's three-dimensional position.
+
+The study contributes a theoretical account of the links between noise adaptation, posterior uncertainty, and local motion sensitivity, together with a paired experimental evaluation across the three tasks. The evaluation uses 480 simulation episodes in 30 paired seed blocks, a protocol fixed before execution, and explicit retention of failures and incomplete estimation windows. The results show that adaptation reduces severe overconfidence under combined sensing faults, but produces conservative uncertainty regions and task-dependent outcomes. Precision placement improves under combined faults, passage shows no observed success difference, and the stacking difference remains inconclusive. These findings clarify the benefits and limits of covariance adaptation: uncertainty quality and manipulation performance must be assessed together, and improved coverage alone is insufficient evidence of improved task performance.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=\textwidth]{figures/multitask_setup.pdf}
+\caption{Task geometry from the frozen configurations: (a) passage, (b) precision placement, and (c) stacking. The common payload is 140$\times$50$\times$60 mm. Nominal initial and target centers are (375,$-180$) and (360,240) mm. Passage has a 220 mm opening; stacking uses a 60 mm high support. XY tolerances are 10, 5, and 10 mm, respectively, and are only part of the success criteria. This is a schematic, not recorded motion.}\label{fig:setup}
+\end{figure*}
+
+\section{Related Work}
+Variational Bayesian methods adapt noise covariance in linear and nonlinear filtering~\cite{sarkka2009vb,sarkka2013adaptive}; Ge et al.~\cite{ge2019adaptive} combine redundant measurements and innovation/residual information. Our camera-difference update uses common-signal cancellation to estimate a shared scalar variance multiplier, not arbitrary covariance matrices. Zarei et al.~\cite{zarei2025dualview} study correlation-aware dual-view estimation for moving-target manipulation; our held-payload simulation assumes independent camera noise. Intermittent-observation theory~\cite{sinopoli2004intermittent} addresses covariance boundedness under arrival assumptions, not empirical calibration during our scheduled outages.
+
+Consistency-aware tuning~\cite{chen2024tuning}, regression calibration~\cite{kuleshov2018calibrated,levi2020calibrating}, and learned posterior estimation~\cite{ko2026ukn} motivate reporting error, coverage, sharpness, and log score together. Adaptive conformal inference~\cite{gibbs2021aci} and conformal predictive control~\cite{chee2024conformal} use different uncertainty objects and feedback assumptions. We assess a Gaussian position posterior whose true error is unavailable online, without distribution-free coverage or certified collision-probability claims.
+
+Belief-space planning propagates uncertainty and anticipates information~\cite{platt2010belief,patil2014sensing}; perception-aware MPC optimizes visual objectives~\cite{falanga2018pampc}, and output-feedback stochastic MPC can preserve dual-control effects~\cite{messerer2023dual}. Our controller propagates covariance before each solve and freezes it during optimization. The study evaluates measurement-noise adaptation inside this common controller, rather than comparing jointly optimized belief-space control against chance-constrained MPC. Its contribution is the paired assessment of uncertainty quality and task outcomes using established filtering and planning mechanisms.
+
+\section{Estimation And Uncertainty-Aware Control}
+
+The comparison changes measurement-noise scaling within a common estimator and controller. Measurement-noise covariance, posterior estimation-error covariance, and horizon physical-state covariance are distinguished below.
+
+\subsection{Observation Model and Covariance Adaptation}
+
+While the object is held, its position is represented by an uncertain displacement \(b_k\in\mathbb R^3\) relative to the tool frame. With encoder-derived tool position \(t(q_k)\) and rotation \(T(q_k)\), the object position is
+
+\begin{equation}
+\label{eq:1}
+\begin{aligned}
+p_k&=t(q_k)+T(q_k)b_k,\\
+b_{k+1}&=b_k+w_k,\qquad \operatorname{Cov}(w_k)=Q_b\Delta t.
+\end{aligned}
+\end{equation}
+
+The estimator treats the supplied tool transform as known. Its uncertainty therefore describes localization conditional on that transform; motion uncertainty in the planning forecast is modeled separately. The random-walk model applies during attachment and does not describe post-release object dynamics.
+
+A synchronized world-position observation from camera \(i\) is transformed into the tool frame as \(z_k^{(i)}=T(q_k)^\top(y_k^{(i)}-t(q_k))\). The resulting observation model is
+
+\begin{equation}
+\label{eq:2}
+z_k^{(i)}=b_k+v_k^{(i)},\qquad
+R_k^{(i)}=s_k\bar R_k^{(i)},\quad i\in\{1,2\},
+\end{equation}
+
+where \(\bar R_k^{(i)}\) denotes the nominal geometry-dependent covariance shape and \(s_k\) is a shared variance multiplier. Thus, ``fixed covariance'' denotes a fixed noise multiplier, not a covariance matrix that is independent of camera geometry. The fixed variant uses \(\hat s_k=1\). The adaptive variant estimates one common multiplier; it does not identify arbitrary camera-specific covariance matrices or process noise.
+
+Subtracting synchronized observations eliminates the unknown displacement: \(d_k=z_k^{(1)}-z_k^{(2)}\). If the errors are conditionally zero mean, with cross-covariance \(C_k=\operatorname{Cov}(v_k^{(1)},v_k^{(2)})\), then
+
+\begin{equation}
+\label{eq:3}
+\operatorname{Cov}(d_k)
+=R_k^{(1)}+R_k^{(2)}-C_k-C_k^\top.
+\end{equation}
+
+Under independent camera errors satisfying (2), define \(S_k=\bar R_k^{(1)}+\bar R_k^{(2)}\). For known positive-definite shapes, the statistic
+
+\begin{equation}
+\label{eq:4}
+\tilde s_k=\frac{1}{3}d_k^\top S_k^{-1}d_k
+\quad\text{satisfies}\quad
+\mathbb E[\tilde s_k]=s_k.
+\end{equation}
+
+This follows from \(\mathbb E[d_k^\top S_k^{-1}d_k]=\operatorname{tr}(S_k^{-1}\mathbb E[d_kd_k^\top])=3s_k\). For Gaussian errors, \(3\tilde s_k/s_k\sim\chi_3^2\), giving \(\operatorname{Var}(\tilde s_k)=2s_k^2/3\). The use of redundant observations to estimate measurement noise has established precedents; the present estimator is a restricted scalar covariance-matching construction, rather than a new adaptive filtering formulation. See Ge et al.~\cite{ge2019adaptive}.
+
+For each available synchronized pair, the implementation updates
+
+\begin{equation}
+\label{eq:5}
+\hat s_k=\operatorname{clip}_{[1,100]}
+\big[(1-\lambda)\hat s_{k^-}+\lambda\tilde s_k\big],
+\qquad \lambda=0.2,
+\end{equation}
+
+and uses the updated multiplier for both observations in that capture. Here \(k^-\) denotes the most recent adaptation update, which need not be the preceding control tick. With fewer than two observations, the multiplier is held constant. Individual available observations can still update the state.
+
+The smoothing rule creates an explicit tracking--variability tradeoff. For the corresponding unclipped recursion, independent pair statistics, and a constant scale \(s_\star\) after a change, the expected error after \(m\) paired updates is
+
+\begin{equation}
+\label{eq:6}
+\begin{aligned}
+\mathbb E[\hat s_m]-s_\star
+&=(1-\lambda)^m\big(\mathbb E[\hat s_0]-s_\star\big),\\
+\operatorname{Var}(\hat s_\infty)
+&=\frac{\lambda}{2-\lambda}\frac{2s_\star^2}{3}.
+\end{aligned}
+\end{equation}
+
+Iterating the mean recursion and solving its stationary variance give (6). Adaptation advances with received pairs and pauses during outages. Clipping invalidates the exact unclipped characterization: the lower bound can bias nominal scaling upward, and the upper bound limits represented degradation.
+
+Nominal covariance shapes are evaluated at noisy positions and are therefore plug-in estimates. Correlation, bias, and asynchronous observations further violate the assumptions of (4); common bias can cancel in the difference but persist in the fused estimate. The learned scale alone is not a calibration certificate.
+
+\subsection{Posterior Consistency and Horizon Prediction}
+
+The held-object filter predicts \(\hat b_k^-=\hat b_{k-1}^+\) and \(P_k^-=P_{k-1}^++Q_b\Delta t\). Available observations are assimilated sequentially. For each observation, with the current prior denoted by \((\hat b^-,P^-)\), the update is
+
+\begin{equation}
+\label{eq:7}
+\begin{aligned}
+K&=P^-(P^-+\hat s_k\bar R_k^{(i)})^{-1},\\
+\hat b^+&=\hat b^-+K(z_k^{(i)}-\hat b^-),\\
+P^+&=(I-K)P^-(I-K)^\top
+      +K\hat s_k\bar R_k^{(i)}K^\top.
+\end{aligned}
+\end{equation}
+
+The Joseph covariance form is followed by numerical symmetrization and positive-semidefinite safeguarding. In the absence of observations, only prediction is performed. In world coordinates, the conditional position covariance is \(P_{k,\mathrm{cond}}^p=T(q_k)P_kT(q_k)^\top\).
+
+To distinguish reported uncertainty from actual error, let \(e^-=b-\hat b^-\) and \(e^+=b-\hat b^+\). The exact error identity is \(e^+=(I-K)e^- -Kv\). For a fixed gain and uncorrelated zero-mean prior and observation errors, the actual error covariance satisfies
+
+\begin{equation}
+\label{eq:8}
+\Sigma^+=(I-K)\Sigma^-(I-K)^\top+KR^{\mathrm{true}}K^\top.
+\end{equation}
+
+Subtracting (7) gives
+
+\begin{equation}
+\label{eq:9}
+\Sigma^+-P^+
+=(I-K)(\Sigma^--P^-)(I-K)^\top
+ +K(R^{\mathrm{true}}-\hat R)K^\top.
+\end{equation}
+
+Equation (9) separates prior inconsistency from measurement-noise mismatch; correcting one need not remove the other. Because (5) makes the gain observation dependent, the fixed-gain independence assumptions of (8) do not hold unconditionally. Reported covariance omits uncertainty in the learned scale and dependencies from reusing observations for adaptation and fusion.
+
+During an outage of duration \(\tau\), the reported grasp covariance grows as \(P(\tau)=P(0)+Q_b\tau\). Under the corresponding unbiased random-walk error model, the mismatch evolves as \(\Sigma(\tau)-P(\tau)=\Sigma(0)-P(0)+(Q_b^{\mathrm{true}}-Q_b)\tau\). Covariance growth alone thus does not establish consistency. For a correctly specified conditional Gaussian position error, the normalized squared error \(e^\top(P^p)^{-1}e\) follows \(\chi_3^2\). This supplies the reference for empirical ellipsoidal coverage and NEES, rather than an assumption imposed on the adaptive results.
+
+The MPC forecast additionally models uncertainty in robot motion. Its nominal state is \(x=(q,b)\), with kinematic prediction \(q_{j+1}=q_j+\Delta t\,u_j\) and \(b_{j+1}=b_j\). For the zero-delay evaluation, the augmented deviation state contains physical joint deviation, physical grasp deviation, and grasp-estimation error. Linearized feedback and process noise propagate its covariance as
+
+\begin{equation}
+\label{eq:10}
+\Omega_{j+1}^-=A_j\Omega_j^+A_j^\top+W_j.
+\end{equation}
+
+Predicted observations update the estimation-error component and its cross-covariances; the correction has zero physical-state rows. Receiving an observation can change the estimate, but does not instantaneously reduce physical dispersion. The physical-state block \(\Sigma_j^x\) is mapped to object-position covariance by \(\Pi_j=J_p(x_j)\Sigma_j^xJ_p(x_j)^\top\). This augmented output-feedback construction follows the mechanism used in Messerer et al.~\cite{messerer2023dual}; it is not claimed as a new belief-propagation method.
+
+Future observation information is approximated from public camera geometry and divided by the current noise multiplier. The future disturbance schedule is not available to the controller. At each control update, the covariance sequence, feedback gains, and object-position covariance projections are computed along an anchor control sequence and then held fixed within the nonlinear optimization. They are recomputed at the next control update. Thus, covariance is propagated along the horizon, but motion and future uncertainty are not jointly optimized in this comparison.
+
+\subsection{Gaussian Margins and Local Control Sensitivity}
+
+Let \(n_{\ell j}\) be a unit normal of an obstacle supporting plane, oriented toward the admissible side, and \(h_{\ell j}\) its support value. The payload is conservatively represented by a sphere of radius \(r_o\). With deterministic clearance \(d_0\), the implemented object constraint is
+
+\begin{equation}
+\label{eq:11}
+\begin{aligned}
+n_{\ell j}^\top\mu_j-h_{\ell j}
+&\ge r_o+d_0+\kappa_\ell\sqrt{n_{\ell j}^\top\Pi_jn_{\ell j}+\epsilon},\\
+\kappa_\ell&=\Phi^{-1}(1-\alpha_\ell),
+\end{aligned}
+\end{equation}
+
+where \(\epsilon>0\) is a numerical variance floor. For a fixed affine constraint and a correctly specified Gaussian position distribution, the corresponding expression without the floor is the deterministic reformulation of a scalar chance constraint; see Boyd and Vandenberghe~\cite[Sec.~4.4.2]{boyd2004convex}. The nonnegative floor enlarges the margin. The implementation allocates the object/table horizon budget uniformly across the corresponding stage constraints and uses a separate budget for input bounds. These allocations do not establish an empirical episode-level collision probability when the Gaussian forecast or geometry approximation is inaccurate.
+
+The MPC minimizes a common expected-cost approximation,
+
+\begin{equation}
+\label{eq:12}
+\begin{aligned}
+\min_U\; &\sum_{j=0}^{N-1}\Big[\ell_{\mathrm{nom}}(x_j,u_j)
++\operatorname{tr}\!\left(W_x(x_j)\bar\Sigma_j^x\right)\\
+&\hspace{5em}+w_u\operatorname{tr}(\bar\Sigma_j^u)\Big]\\
+&+\ell_f(x_N)+\operatorname{tr}\!\left(W_f(x_N)\bar\Sigma_N^x\right),
+\end{aligned}
+\end{equation}
+
+subject to nominal kinematics, joint and input bounds, payload/table constraints, and deterministic gripper-envelope separation. Bars denote frozen forecast quantities. The nominal cost penalizes object-position, tool-orientation, joint-reference, and velocity-reference errors. The state uncertainty weights are obtained from first-order task-residual Jacobians. A frozen feedback-gain regularization term, constant in \(U\), is omitted from (12). The supporting planes are also fixed during each solve, and plan acceptance uses the same gripper supporting-plane certificates as the optimizer.
+
+The statistical meaning of a margin depends on directional variance. Consider one exact affine constraint, with unbiased Gaussian position error and true projected variance \(v>0\). If the planned mean lies exactly on its tightened boundary using projected variance \(\hat v\), the actual one-sided violation probability is
+
+\begin{equation}
+\label{eq:13}
+p_{\mathrm{viol}}=1-\Phi\!\left(\kappa\sqrt{\hat v/v}\right).
+\end{equation}
+
+Here \(\hat v\) includes the variance floor. For \(\alpha<1/2\), underestimated directional variance raises violation probability; overestimation lowers it by enlarging the margin. Mean bias shifts the standardized boundary, so covariance matching is insufficient. This affine identity does not guarantee nonlinear closed-loop safety.
+
+For a fixed normal, the differential of the margin is
+
+\begin{equation}
+\label{eq:14}
+D m(\Pi)[\Delta\Pi]
+=\frac{\kappa\,n^\top\Delta\Pi n}
+ {2\sqrt{n^\top\Pi n+\epsilon}}.
+\end{equation}
+
+A positive-semidefinite covariance increase therefore cannot decrease this margin. However, reduced total covariance volume does not determine the sign or magnitude of its change along a particular normal. Estimator-wide calibration and control-relevant directional uncertainty must consequently be distinguished.
+
+The connection to the optimal motion can be expressed locally. Let \(\theta\) collect covariance parameters, \(g_{\mathcal A}\) the active constraints, and \(\mathcal L\) the Lagrangian of (12). At a smooth local solution with a fixed active set, linearly independent active gradients, strict complementarity, and a nonsingular KKT matrix, differentiation of the stationarity and active-constraint equations gives
+
+\begin{equation}
+\label{eq:15}
+\begin{bmatrix}
+\nabla_{UU}^2\mathcal L & G_{\mathcal A}^\top\\
+G_{\mathcal A} & 0
+\end{bmatrix}
+\begin{bmatrix}dU^*/d\theta\\d\nu^*/d\theta\end{bmatrix}
+=-\begin{bmatrix}
+\nabla_{U\theta}^2\mathcal L\\
+\partial_\theta g_{\mathcal A}
+\end{bmatrix}.
+\end{equation}
+
+Here \(G_{\mathcal A}=\partial_U g_{\mathcal A}\). The result is local to unchanged supporting planes and active sets. If covariance affects neither the objective gradient nor active constraints, the first-order motion response vanishes. However, the implemented task Jacobians in \(W_x(x_j)\) depend on the candidate trajectory, so covariance can influence motion even with inactive collision constraints. Changing the estimator also changes its mean; the full method comparison is not a covariance-only perturbation.
+
+Equations (4), (9), and (15) link noise adaptation, posterior uncertainty, and motion without implying improved task success. The experiments assess these outcomes separately.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.9\textwidth]{figures/combined_trajectories.pdf}
+\caption{Combined-fault payload paths: (a)--(c) passage, precision, and stacking; (d)--(f) placement zooms. Each task retains all 30 trials per method: orange fixed, blue adaptive. Crosses mark strict failures; red squares mark early stops. Dotted circles indicate XY tolerances. Full views retain distant endpoints excluded by zooms. Executed simulator-truth paths use every tenth recorded state plus phase boundaries and endpoints; XY omits height and contact. The supplementary atlas retains all 480 episodes and grasp-site paths.}\label{fig:alltrajectories}
+\end{figure*}
+
+\section{Experimental Methodology}\label{sec:methodology}
+\subsection{Robot, Tasks, and Sensing}
+The fixed-base seven-degree-of-freedom Franka (Fig.~\ref{fig:setup}) is simulated in MuJoCo 3.2.7. A 140$\times$50$\times$60 mm, 0.15 kg payload is initially attached by an ideal weld with a hidden tool-frame displacement drawn independently by seed block from a zero-mean Gaussian with standard deviations (12,12,3) mm. The controller estimates this displacement; it does not receive its realization. The experiment evaluates localization, transport, and placement, not physical grasp acquisition or slip.
+
+Passage transport uses two walls defining a 220 mm opening and a 100 mm passage length. A height constraint prevents over-wall bypass. Precision placement uses an open workspace and a 152$\times$62 mm target, requiring 5 mm center accuracy and full oriented-footprint containment. Stacking places the same payload on a free 180$\times$120$\times$60 mm, 0.4 kg base, with a 10 mm placement tolerance. It additionally checks payload--base contact and footprint, support-relative height, base displacement at most 5 mm, tilt at most $3^\circ$, and settled motion throughout the final second. The base is not welded. The controller knows its nominal support plane, not its dynamically observed pose. Precision's XY target is an evaluation criterion, not a chance-constrained terminal set.
+
+Both methods use wrist and overview synthetic pose observations with a nominal 3 mm position-noise scale modified by camera geometry. Rendered images are visualization only. Independent simulator truth generates noisy measurements and scores errors; it is not supplied as an estimator input. G-F fixes the variance multiplier to one; G-A uses (5). All other estimator and controller settings are shared.
+
+\begin{table}[t]
+\centering\caption{Frozen task and fault matrix. Each listed condition has 30 paired G-F/G-A trials. Times are simulation seconds.}\label{tab:design}
+\small\begin{tabular}{lccc}\toprule
+Task & Conditions & Noise interval & Outage interval\\\midrule
+Passage & N, V, O, C & [1.5,7.0) & [4.4,5.2)\\
+Precision & N, C & [6.0,10.5) & [7.2,8.0)\\
+Stacking & N, C & [6.0,10.5) & [7.2,8.0)\\\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize N: nominal; V: noise only; O: outage only; C: combined. Noise standard deviation is multiplied by four when enabled. Both cameras are suppressed during the scheduled outage.\end{table}
+
+Table~\ref{tab:design} defines the sensing conditions. The fault schedule is unavailable to the controller; camera delay is zero. Geometric visibility can also remove observations. When both cameras are absent, a common guard holds the preceding servo target and pauses reference progress while the estimator predicts. Reference progress resumes after three consecutive observed updates. The fault clock continues during the hold. Consequently, the comparison evaluates an adaptive pipeline with a shared loss guard, not continuous manipulation without vision.
+
+The control period and prediction interval are 100 ms, the horizon has three steps, and physics uses 2 ms steps. Separate object/table and input horizon risk budgets are 0.05; deterministic obstacle clearance is 10 mm. The common solver uses an exact Hessian, at most 400 iterations, and a 5 s CPU limit. Physics pauses during optimization. The implementation therefore provides offline closed-loop evidence, not a demonstration of 100 ms deadline compliance.
+
+\subsection{Design, Endpoints, and Missingness}
+The 30 seed blocks contain 16 cases each: eight passage cases and four each for precision and stacking, totaling 480 episodes. Task, condition, and method order rotate deterministically. Within a block, methods share initial-grasp and sensor seeds; realized observations can differ because closed-loop trajectories affect camera geometry. Seed blocks, rather than time samples, are the independent experimental units. Configuration, ordered cases, and source hashes were frozen before execution. Scientific failures were retained without retries, replacement seeds, or parameter changes. The fixed sample size was selected for estimation precision using historical variability, not to power a small success-rate difference or establish equivalence.
+
+The primary outcome for each task is absolute error in nominal 95\% held-position coverage under combined faults. Let $e_{imk}=\hat p_{imk}-p^{\mathrm{true}}_{imk}$ for block $i$, method $m$, and update $k$, and let $P^p$ include the common encoder covariance floor. Define
+\begin{equation}\label{eq:16}
+\begin{aligned}
+\eta_{imk}&=e_{imk}^{\top}(P^p_{imk})^{-1}e_{imk},\\
+\hat c_{im}(\gamma)&=T_{im}^{-1}\sum_{k\in\mathcal W}\mathbf1\{\eta_{imk}\leq\chi^2_{3,\gamma}\}.
+\end{aligned}
+\end{equation}
+For $a_{im}=|\hat c_{im}(0.95)-0.95|$, the paired contrast is
+\begin{equation}\label{eq:17}
+\hat\Delta=|\mathcal I|^{-1}\sum_{i\in\mathcal I}(a_{i,\mathrm{G-A}}-a_{i,\mathrm{G-F}}).
+\end{equation}
+Negative values favor adaptation. Passage uses $\mathcal W=[1.5,7.0)$ (55 ticks); the other tasks use $[6.0,9.0)$ (30 ticks). Both methods must contain every expected tick with the payload attached. Outage predictions remain eligible; partial windows do not replace complete ones. At least 24 complete pairs are required per primary contrast. All-30-pair missingness bounds allow each missing absolute coverage error to range over $[0,0.95]$. These are identification bounds, not sampling confidence intervals.
+
+Inference resamples entire 30-seed blocks 10,000 times with seed 892000001, preserving dependence across methods, conditions, and tasks. Complete pairs are reweighted within each resample. The three primary contrasts use approximate 98.3333\% percentile intervals with Bonferroni family protection. Secondary continuous contrasts use descriptive 95\% intervals. Per-trial RMSE is averaged equally across eligible pairs, rather than pooling all ticks. The finite-window absolute-coverage endpoint includes temporal dependence and sampling variability, even for a correctly specified estimator.
+
+Strict application success requires physical task success, zero rejected optimizer updates, nonnegative audited forbidden clearance, and the final-second stack check when applicable. This is stricter than reaching the end of an episode or placing the object. Paired binary intervals use simultaneous Clopper--Pearson bounds on the two discordant categories, retaining uncertainty even when both methods have identical outcomes. Placement-error contrasts use completed pairs and are explicitly conditional. All 30 pairs remain in success denominators. Secondary success intervals are not adjusted for scanning across tasks or conditions.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=\textwidth]{figures/calibration_reliability.pdf}
+\caption{Reliability under (a)--(c) nominal sensing and (d)--(f) combined faults; columns are passage, precision, and stacking. Orange circles: fixed; blue squares: adaptive. Points average per-trial coverage at 50, 80, 90, 95, and 99\%; shading gives descriptive pointwise 95\% block-bootstrap intervals, not simultaneous bands. Panels use 29 complete passage pairs and 30 other-task pairs. The diagonal denotes ideal marginal coverage; connecting lines are visual guides.}\label{fig:reliability}
+\end{figure*}
+
+\subsection{Verification and Evidence Provenance}
+All 480 cases match the frozen order and completion ledger. Every recording passed state reconstruction and one-step physics replay; every compressed archive's SHA256 digest was independently verified after collection. These checks establish retained-data integrity, not controller correctness or statistical calibration. Five focused inference tests check contrast direction, missing-pair handling, and nonzero uncertainty with zero discordances.
+
+Development checks remain separate from the 480-case evaluation: 18 nominal readiness episodes, four earlier precision/stacking fault recordings, and saved-state covariance-only probes. The probes changed maximum horizon height by 5.48 mm but first-step executed height by only 0.013--0.016 mm, establishing local sensitivity rather than practical efficacy. Neither these checks nor the earlier 120-episode study are pooled with the present estimates. Exposure of every independent case has not been audited; primary results use the complete-window rule without an exposed-only subgroup claim.
+
+
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.92\textwidth]{figures/paired_placement_errors.pdf}
+\caption{Final XY error under (a)--(c) nominal sensing and (d)--(f) combined faults; columns are passage, precision, and stacking. Each panel retains 30 trials per method (orange fixed, blue adaptive). Gray links join completed seed pairs; circles indicate strict success, crosses failure. Unlinked red squares show early-stop distances (two per passage panel; none elsewhere). Green lines indicate 5 mm precision or 10 mm passage/stacking tolerances, not full success criteria. The ordinate is linear up to 15 mm and logarithmic above; horizontal offsets separate seeds.}\label{fig:placementpairs}
+\end{figure*}
+
+\section{Results}
+\subsection{Posterior Accuracy, Coverage, and Sharpness}
+Figure~\ref{fig:alltrajectories} shows all recorded combined-fault payload paths, including early stops; the supplementary atlas retains every condition and all 480 episodes. The shared references produce substantial overlap; endpoint differences are quantified separately rather than inferred from visual overlap.
+
+The three primary contrasts favor adaptation (Table~\ref{tab:primary}). Passage retains 29 complete paired windows; precision and stacking retain all 30. Passage's all-30 missingness bounds are $[-67.38,-61.05]$ percentage points (pp), so even worst-case assignments to its missing pair preserve the sign of the observed sample contrast. Eight incomplete windows occur across the four passage conditions, corresponding to four incomplete pairs. None is replaced with a partial trajectory.
+
+\begin{table*}[t]\centering
+\caption{Primary combined-fault results. Absolute coverage error and paired differences are in percentage points. Adjusted intervals use 98.3333\% whole-block bootstrap confidence.}\label{tab:primary}
+\begin{tabular}{lrrrrr}\toprule
+Task & Complete pairs & G-F error & G-A error & G-A minus G-F & Adjusted interval\\\midrule
+Passage & 29 & 71.24 & 4.81 & -66.43 & [-73.17, -59.37] \\
+Precision & 30 & 64.89 & 5.00 & -59.89 & [-69.67, -49.22] \\
+Stack & 30 & 64.89 & 5.00 & -59.89 & [-69.67, -49.22] \\
+\bottomrule\end{tabular}\end{table*}
+
+
+
+
+
+Figure~\ref{fig:reliability} separates correction of undercoverage from exact calibration across five nominal levels. The nominal-condition curves also expose conservatism before the imposed noise increase. Marginal curves do not establish calibration conditional on phase, motion, or sensing state.
+
+Fixed covariance yields 23.76\% empirical 95\% coverage in passage and 30.11\% in precision and stacking under combined faults. Adaptive coverage is 99.81\%, 100\%, and 100\%, respectively. Thus adaptation corrects severe undercoverage but overshoots nominal coverage. The result is conservative uncertainty, not exact calibration. Precision and stacking have identical per-seed primary coverage errors under the shared seed design; they are correlated task results, not independent replications. Their error, NEES, and volume summaries differ slightly.
+
+\begin{table*}[t]\centering
+\caption{Combined-fault posterior diagnostics. Entries are G-F / G-A equal-seed means over complete pairs. RMSE is mean per-trial RMSE, volume refers to the 95\% position ellipsoid, and NLL is Gaussian negative log likelihood in the recorded meter coordinates.}\label{tab:diagnostics}
+\begin{tabular}{lrrrr}\toprule
+Task & RMSE (mm) & Mean NEES & Volume (mm$^3$) & NLL\\\midrule
+Passage & 5.52 / 2.28 & 22.38 / 1.82 & 160.86 / 568.73 & -6.23 / -15.33 \\
+Precision & 5.32 / 1.83 & 19.99 / 1.53 & 176.17 / 391.48 & -7.35 / -15.83 \\
+Stack & 5.32 / 1.83 & 19.99 / 1.53 & 176.09 / 391.41 & -7.35 / -15.83 \\
+\bottomrule\end{tabular}\end{table*}
+
+Table~\ref{tab:diagnostics} shows smaller errors alongside larger uncertainty regions. Descriptive paired RMSE differences are $-3.25$ mm ($[-3.62,-2.91]$) in passage and $-3.49$ mm ($[-3.92,-3.08]$) in both other tasks. Ellipsoid volume increases 3.54-fold and approximately 2.22-fold, respectively. Lower Gaussian NLL indicates a better accuracy--sharpness tradeoff, not conditional calibration.
+
+Conservatism persists below 95\% (Fig.~\ref{fig:reliability}): adaptive 50\% coverage is 73.61\% in passage and 76.44\% elsewhere. Mean NEES of 1.53--1.82 is below the reference expectation of three for unbiased, correctly specified three-dimensional Gaussian error; these diagnostics do not identify the source of conservatism.
+
+\subsection{Task Outcomes and Failures}
+\begin{table*}[t]\centering
+\caption{All-case strict success. Every cell has 30 pairs. Differences and conservative descriptive 95\% intervals are in percentage points. A-only/F-only counts identify discordant pairs.}\label{tab:success}
+\begin{tabular}{llrrrrr}\toprule
+Task & Condition & G-F & G-A & Difference & Interval & A-only / F-only\\\midrule
+Passage & nominal & 28/30 & 28/30 & 0.0 & [-13.6, 13.6] & 0 / 0 \\
+Passage & noise only & 28/30 & 28/30 & 0.0 & [-13.6, 13.6] & 0 / 0 \\
+Passage & outage only & 28/30 & 28/30 & 0.0 & [-13.6, 13.6] & 0 / 0 \\
+Passage & combined & 27/30 & 27/30 & 0.0 & [-13.6, 13.6] & 0 / 0 \\
+Precision & nominal & 25/30 & 23/30 & -6.7 & [-24.5, 13.0] & 0 / 2 \\
+Precision & combined & 6/30 & 18/30 & 40.0 & [3.9, 64.9] & 13 / 1 \\
+Stack & nominal & 29/30 & 29/30 & 0.0 & [-13.6, 13.6] & 0 / 0 \\
+Stack & combined & 24/30 & 28/30 & 13.3 & [-10.5, 33.3] & 4 / 0 \\
+\bottomrule\end{tabular}\end{table*}
+
+Precision provides the strongest application result (Table~\ref{tab:success}): combined-fault success increases from 6/30 to 18/30, with 13 adaptive-only and one fixed-only success. Its descriptive interval excludes zero, but this secondary finding is not multiplicity adjusted. Nominal precision decreases from 25/30 to 23/30, so adaptation is not uniformly beneficial.
+
+Passage has identical paired success outcomes in every condition; its combined-fault interval $[-13.6,13.6]$ pp does not establish equivalence. Stacking improves descriptively from 24/30 to 28/30, but its interval includes zero. Isolated noise/outage results in passage do not generalize to the other tasks.
+
+Among completed combined-fault pairs, placement error changes from 5.87 to 5.82 mm in passage, 8.67 to 6.73 mm in precision, and 10.24 to 8.40 mm in stacking. Paired differences and descriptive intervals are $-0.05$ ($[-0.11,0.01]$), $-1.94$ ($[-2.56,-1.36]$), and $-1.84$ ($[-2.43,-1.28]$) mm, using 29 passage and 30 other-task pairs. These conditional summaries do not override all-case outcomes.
+
+Of 480 episodes, 404 satisfy the strict protocol. The 76 failures comprise 48 precision and 10 stack placement failures, eight completed passage placement failures, eight passage optimizer stops, and two passage placements with rejected optimizer updates. Six failed stack placements pass the final-second stability check; four fail it, which does not alone identify collapse. No collisions were recorded, but early stopping and sampled clearance audits preclude a general safety guarantee.
+
+Combined-fault mean command times are 88.4/91.2 ms (G-F/G-A) in passage, 35.5/36.8 ms in precision, and 34.9/36.2 ms in stacking. Physics pauses during solves; these means do not certify deadline compliance. All eight incomplete motions terminate after consecutive optimizer rejections and remain experimental outcomes.
+
+
+
+Figure~\ref{fig:placementpairs} retains failures and nominal outcomes; XY tolerance alone does not determine strict success.
+
+\section{Discussion}
+Adaptation improves held-position estimation under the tested shared noise-scale change, but its conservative regions do not establish exact calibration. The comparison is against nominal fixed scaling, not an optimally tuned fixed covariance or an independent adaptive-filter baseline. Equation (6) predicts adaptation lag for an unclipped update; lower-bound clipping, covariance-shape assumptions, process noise, encoder floors, and reuse of observations may also affect consistency. The experiment does not isolate their contributions.
+
+During outages, no synchronized camera pair is available to update the noise scale. Combined-fault results include the estimate entering the outage, prediction during it, and subsequent observations; they do not demonstrate noise identification without measurements or characterize phasewise recovery time. Common biases, unequal camera degradation, and correlated camera errors remain untested.
+
+Equations (14)--(15) explain why improved coverage need not improve a decision: motion depends on directional covariance, active constraints, objective sensitivity, and the estimated mean. The full adaptive pipeline changes both means and covariances. Development probes establish only a local covariance-to-motion response, not a covariance-only explanation of precision-placement gains. Precision's XY target is not chance constrained, and task differences in geometry, support, and tolerances prevent attributing the outcome pattern to tolerance alone.
+
+The scope is fixed-base simulation with synthetic zero-delay sensing, ideal attachment, a common observation-loss guard, and offline optimization. The evidence establishes neither physical grasp robustness, real-camera performance, real-time feasibility, nor calibrated collision risk. Current-posterior coverage does not certify horizon-wide physical-state uncertainty. Precision and stacking share sensing and motion construction, limiting claims of broad task generalization. The 30-block design cannot resolve small success differences or rare safety events; bootstrap family protection is approximate and secondary intervals are descriptive. Without an independent published comparator, no state-of-the-art superiority claim is supported.
+
+The repository retains frozen configurations, recordings, hash receipts, case summaries, analysis code, and inference tests under \path{covariance_multitask_evaluation_v1} and \path{covariance_multitask_evaluation_analysis_v1}. Raw recordings are local artifacts, not a claimed public release. Earlier exploratory studies are excluded from the independent estimates.
+
+\section{Conclusion}
+Across 480 simulation episodes, online covariance adaptation reduces severe held-position undercoverage under combined sensing faults while remaining conservative. Precision placement improves as a secondary finding; passage shows no observed success difference and stacking remains inconclusive. Benefits concern the complete adaptive estimation--control pipeline and depend on the task. Improved uncertainty coverage alone does not establish improved manipulation performance.
+
+\FloatBarrier
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{#1}
+\csname url@samestyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\BIBentrySTDinterwordspacing}{\spaceskip=0pt\relax}
+\providecommand{\BIBentryALTinterwordstretchfactor}{4}
+\providecommand{\BIBentryALTinterwordspacing}{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand{\BIBforeignlanguage}[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+\providecommand{\BIBdecl}{\relax}
+\BIBdecl
+
+\bibitem{boyd2004convex}
+\BIBentryALTinterwordspacing
+S.~Boyd and L.~Vandenberghe, \emph{Convex Optimization}.\hskip 1em plus 0.5em
+  minus 0.4em\relax Cambridge University Press, 2004. [Online]. Available:
+  \url{https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{messerer2023dual}
+\BIBentryALTinterwordspacing
+F.~Messerer, K.~Baumg{\"a}rtner, and M.~Diehl, ``A dual-control effect
+  preserving formulation for nonlinear output-feedback stochastic model
+  predictive control with constraints,'' \emph{IEEE Control Systems Letters},
+  vol.~7, 2023. [Online]. Available:
+  \url{https://doi.org/10.1109/LCSYS.2022.3230552}
+\BIBentrySTDinterwordspacing
+
+\bibitem{sarkka2009vb}
+\BIBentryALTinterwordspacing
+S.~S{\"a}rkk{\"a} and A.~Nummenmaa, ``Recursive noise adaptive {Kalman}
+  filtering by variational {Bayesian} approximations,'' \emph{IEEE Transactions
+  on Automatic Control}, vol.~54, no.~3, pp. 596--600, 2009. [Online].
+  Available: \url{https://doi.org/10.1109/TAC.2008.2008348}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ge2019adaptive}
+\BIBentryALTinterwordspacing
+B.~Ge, H.~Zhang, L.~Jiang, Z.~Li, and M.~M. Butt, ``Adaptive unscented {Kalman}
+  filter for target tracking with unknown time-varying noise covariance,''
+  \emph{Sensors}, vol.~19, no.~6, p. 1371, 2019. [Online]. Available:
+  \url{https://doi.org/10.3390/s19061371}
+\BIBentrySTDinterwordspacing
+
+\bibitem{kuleshov2018calibrated}
+\BIBentryALTinterwordspacing
+V.~Kuleshov, N.~Fenner, and S.~Ermon, ``Accurate uncertainties for deep
+  learning using calibrated regression,'' in \emph{Proceedings of the 35th
+  International Conference on Machine Learning}, ser. Proceedings of Machine
+  Learning Research, vol.~80, 2018, pp. 2796--2804. [Online]. Available:
+  \url{https://proceedings.mlr.press/v80/kuleshov18a.html}
+\BIBentrySTDinterwordspacing
+
+\bibitem{levi2020calibrating}
+\BIBentryALTinterwordspacing
+D.~Levi, L.~Gispan, N.~Giladi, and E.~Fetaya, ``Evaluating and calibrating
+  uncertainty prediction in regression tasks,'' 2020, arXiv:1905.11659, version
+  3. [Online]. Available: \url{https://arxiv.org/abs/1905.11659v3}
+\BIBentrySTDinterwordspacing
+
+\bibitem{sinopoli2004intermittent}
+\BIBentryALTinterwordspacing
+B.~Sinopoli, L.~Schenato, M.~Franceschetti, K.~Poolla, M.~I. Jordan, and S.~S.
+  Sastry, ``Kalman filtering with intermittent observations,'' \emph{IEEE
+  Transactions on Automatic Control}, vol.~49, no.~9, pp. 1453--1464, 2004.
+  [Online]. Available: \url{https://doi.org/10.1109/TAC.2004.834121}
+\BIBentrySTDinterwordspacing
+
+\bibitem{sarkka2013adaptive}
+\BIBentryALTinterwordspacing
+S.~S{\"a}rkk{\"a} and J.~Hartikainen, ``Variational {Bayesian} adaptation of
+  noise covariances in non-linear {Kalman} filtering,'' 2013, arXiv preprint
+  arXiv:1302.0681. [Online]. Available: \url{https://arxiv.org/abs/1302.0681}
+\BIBentrySTDinterwordspacing
+
+\bibitem{zarei2025dualview}
+\BIBentryALTinterwordspacing
+M.~Zarei, R.~Chhabra, and F.~Janabi-Sharifi, ``Correlation-aware dual-view pose
+  and velocity estimation for dynamic robotic manipulation,'' 2025, arXiv
+  preprint arXiv:2510.05536. [Online]. Available:
+  \url{https://arxiv.org/abs/2510.05536}
+\BIBentrySTDinterwordspacing
+
+\bibitem{chen2024tuning}
+\BIBentryALTinterwordspacing
+Z.~Chen, H.~Biggie, N.~Ahmed, S.~Julier, and C.~Heckman, ``Kalman filter
+  auto-tuning with consistent and robust {Bayesian} optimization,'' \emph{IEEE
+  Transactions on Aerospace and Electronic Systems}, 2024. [Online]. Available:
+  \url{https://doi.org/10.1109/TAES.2024.3350587}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ko2026ukn}
+\BIBentryALTinterwordspacing
+M.~Ko and A.~Shafieezadeh, ``Unscented {KalmanNet}: Structure-preserving deep
+  learning with calibrated posterior uncertainty under incomplete physics and
+  unknown noise,'' 2026, arXiv:2608.04201, version 2. [Online]. Available:
+  \url{https://arxiv.org/abs/2608.04201v2}
+\BIBentrySTDinterwordspacing
+
+\bibitem{gibbs2021aci}
+\BIBentryALTinterwordspacing
+I.~Gibbs and E.~J. Cand{\`e}s, ``Adaptive conformal inference under
+  distribution shift,'' in \emph{Advances in Neural Information Processing
+  Systems}, 2021. [Online]. Available:
+  \url{https://proceedings.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{chee2024conformal}
+\BIBentryALTinterwordspacing
+K.~Y. Chee, T.~C. Silva, M.~A. Hsieh, and G.~J. Pappas, ``Uncertainty
+  quantification and robustification of model-based controllers using conformal
+  prediction,'' in \emph{Proceedings of the 6th Annual Learning for Dynamics \&
+  Control Conference}, ser. Proceedings of Machine Learning Research, vol. 242,
+  2024, pp. 528--540. [Online]. Available:
+  \url{https://proceedings.mlr.press/v242/chee24a.html}
+\BIBentrySTDinterwordspacing
+
+\bibitem{platt2010belief}
+\BIBentryALTinterwordspacing
+R.~Platt, Jr., R.~Tedrake, L.~Kaelbling, and T.~Lozano-Perez, ``Belief space
+  planning assuming maximum likelihood observations,'' in \emph{Robotics:
+  Science and Systems}, 2010. [Online]. Available:
+  \url{https://www.roboticsproceedings.org/rss06/p37.html}
+\BIBentrySTDinterwordspacing
+
+\bibitem{patil2014sensing}
+\BIBentryALTinterwordspacing
+S.~Patil, Y.~Duan, J.~Schulman, K.~Goldberg, and P.~Abbeel, ``Gaussian belief
+  space planning with discontinuities in sensing domains,'' in \emph{IEEE
+  International Conference on Robotics and Automation}, 2014. [Online].
+  Available: \url{https://rll.berkeley.edu/~sachin/papers/Patil-ICRA2014.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{falanga2018pampc}
+\BIBentryALTinterwordspacing
+D.~Falanga, P.~Foehn, P.~Lu, and D.~Scaramuzza, ``{PAMPC}: Perception-aware model
+  predictive control for quadrotors,'' in \emph{IEEE/RSJ International
+  Conference on Intelligent Robots and Systems}, 2018. [Online]. Available:
+  \url{https://arxiv.org/abs/1804.04811}
+\BIBentrySTDinterwordspacing
+
+\end{thebibliography}
+
+
+\end{document}

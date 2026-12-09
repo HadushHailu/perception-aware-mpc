@@ -1,0 +1,20 @@
+[
+  {
+    "case": "nominal",
+    "applied_jobs": 140,
+    "timestamp_ordering_passed": true,
+    "application_misses": 0
+  },
+  {
+    "case": "combined",
+    "applied_jobs": 140,
+    "timestamp_ordering_passed": true,
+    "application_misses": 0
+  },
+  {
+    "case": "injected_overrun",
+    "applied_jobs": 0,
+    "timestamp_ordering_passed": true,
+    "application_misses": 0
+  }
+]

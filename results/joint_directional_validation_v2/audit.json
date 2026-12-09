@@ -1,0 +1,51 @@
+{
+  "scope": "Retired-seed engineering validation; not a held-out performance or SOTA comparison",
+  "snapshot_hashes_match": true,
+  "current_source_matches_snapshot": true,
+  "replays": [
+    {
+      "case": "gate/nominal",
+      "records": 10,
+      "maximum_numpy_covariance_error": 1.3552527156068805e-20,
+      "maximum_object_projection_error": 1.0164395367051604e-20,
+      "maximum_task_space_gain_error": 5.5067062021407764e-14,
+      "maximum_margin_error": 6.071532165918825e-18,
+      "minimum_augmented_eigenvalue": 0.0,
+      "minimum_replayed_state_input_slack": 0.09137856716584997,
+      "maximum_gain_change_from_initial_seed": 28.213519676611057
+    },
+    {
+      "case": "nominal/grasp_901/belief-grasp-joint-directional",
+      "records": 30,
+      "maximum_numpy_covariance_error": 1.4399560103323106e-20,
+      "maximum_object_projection_error": 3.049318610115481e-20,
+      "maximum_task_space_gain_error": 5.5067062021407764e-14,
+      "maximum_margin_error": 8.673617379884035e-18,
+      "minimum_augmented_eigenvalue": 0.0,
+      "minimum_replayed_state_input_slack": 2.979658176010397e-11,
+      "maximum_gain_change_from_initial_seed": 28.213519676611057
+    },
+    {
+      "case": "gate/combined",
+      "records": 5,
+      "maximum_numpy_covariance_error": 1.0164395367051604e-20,
+      "maximum_object_projection_error": 1.0164395367051604e-20,
+      "maximum_task_space_gain_error": 4.973799150320701e-14,
+      "maximum_margin_error": 6.938893903907228e-18,
+      "minimum_augmented_eigenvalue": -4.7119913225508565e-21,
+      "minimum_replayed_state_input_slack": 0.09187504383074747,
+      "maximum_gain_change_from_initial_seed": 27.706351615638315
+    },
+    {
+      "case": "combined/grasp_901/belief-grasp-joint-directional",
+      "records": 30,
+      "maximum_numpy_covariance_error": 1.5246593050577406e-20,
+      "maximum_object_projection_error": 1.1011428314305904e-20,
+      "maximum_task_space_gain_error": 4.973799150320701e-14,
+      "maximum_margin_error": 6.938893903907228e-18,
+      "minimum_augmented_eigenvalue": -4.813955832673739e-21,
+      "minimum_replayed_state_input_slack": -0.0003560676939370483,
+      "maximum_gain_change_from_initial_seed": 27.706351615638315
+    }
+  ]
+}

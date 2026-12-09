@@ -19,7 +19,12 @@ htmlcov/
 /models/*
 !/models/.gitkeep
 MUJOCO_LOG.TXT
+/franka_of_jit*
+/franka_hessian_jit*
+/tmp_casadi_compiler_shell*
 *.log
+!/results/recording_validation_v*/**/*.log
+!/results/deadline_admission_v*/**/*.log
 
 # Local editor settings and credentials
 .vscode/
@@ -30,3 +35,5 @@ MUJOCO_LOG.TXT
 !.env.example
 *.pem
 *.key
+
+/joint_directional_jit*

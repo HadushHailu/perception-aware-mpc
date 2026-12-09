@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "recordings": [
+    "outputs/covariance_multitask_readiness_v1/episodes/p00_precision_G-F/recording",
+    "outputs/covariance_multitask_fault_validation_v1/episodes/stack_G-A/recording"
+  ]
+}

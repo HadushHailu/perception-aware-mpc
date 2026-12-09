@@ -1,0 +1,4366 @@
+{
+  "study_id": "covariance_multitask_evaluation_v1",
+  "design_status": "frozen_conditional_not_started",
+  "independent_seed_pairs": 30,
+  "grasp_seed_base": 792000000,
+  "sensor_seed_base": 792000100,
+  "task_conditions": {
+    "passage": [
+      "nominal",
+      "noise_only",
+      "outage_only",
+      "combined"
+    ],
+    "precision": [
+      "nominal",
+      "combined"
+    ],
+    "stack": [
+      "nominal",
+      "combined"
+    ]
+  },
+  "methods": [
+    "G-F",
+    "G-A"
+  ],
+  "maximum_robot_episodes": 480,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 892000001,
+  "primary_confidence": 0.9833333333333333,
+  "minimum_complete_pairs": 24,
+  "minimum_free_reserve_bytes": 8000000000,
+  "launch_requires": [
+    "nominal_readiness_pass",
+    "validated_scoring_and_runner",
+    "verified_lossless_archival_capacity",
+    "execution_source_and_case_freeze"
+  ],
+  "retry_or_replace_seed": false,
+  "increase_sample_size_after_inspection": false,
+  "protocol": "docs/COVARIANCE_MULTITASK_EVALUATION_V1.md",
+  "historical_planning_sd": 0.17990344982425488,
+  "approximate_primary_half_width_n30": 0.08345797256617554,
+  "cases": [
+    {
+      "case_id": "p00_passage_nominal_G-F",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_passage_nominal_G-A",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_passage_noise_only_G-A",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_passage_noise_only_G-F",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_passage_outage_only_G-F",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_passage_outage_only_G-A",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_passage_combined_G-A",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_passage_combined_G-F",
+      "pair_index": 0,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_precision_nominal_G-A",
+      "pair_index": 0,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_precision_nominal_G-F",
+      "pair_index": 0,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_precision_combined_G-F",
+      "pair_index": 0,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_precision_combined_G-A",
+      "pair_index": 0,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_stack_nominal_G-F",
+      "pair_index": 0,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_stack_nominal_G-A",
+      "pair_index": 0,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_stack_combined_G-A",
+      "pair_index": 0,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p00_stack_combined_G-F",
+      "pair_index": 0,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000000,
+      "sensor_seed": 792000100
+    },
+    {
+      "case_id": "p01_precision_combined_G-A",
+      "pair_index": 1,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_precision_combined_G-F",
+      "pair_index": 1,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_precision_nominal_G-F",
+      "pair_index": 1,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_precision_nominal_G-A",
+      "pair_index": 1,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_stack_combined_G-F",
+      "pair_index": 1,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_stack_combined_G-A",
+      "pair_index": 1,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_stack_nominal_G-A",
+      "pair_index": 1,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_stack_nominal_G-F",
+      "pair_index": 1,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_noise_only_G-F",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_noise_only_G-A",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_outage_only_G-A",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_outage_only_G-F",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_combined_G-F",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_combined_G-A",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_nominal_G-A",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p01_passage_nominal_G-F",
+      "pair_index": 1,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000001,
+      "sensor_seed": 792000101
+    },
+    {
+      "case_id": "p02_stack_nominal_G-F",
+      "pair_index": 2,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_stack_nominal_G-A",
+      "pair_index": 2,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_stack_combined_G-A",
+      "pair_index": 2,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_stack_combined_G-F",
+      "pair_index": 2,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_outage_only_G-F",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_outage_only_G-A",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_combined_G-A",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_combined_G-F",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_nominal_G-F",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_nominal_G-A",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_noise_only_G-A",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_passage_noise_only_G-F",
+      "pair_index": 2,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_precision_nominal_G-A",
+      "pair_index": 2,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_precision_nominal_G-F",
+      "pair_index": 2,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_precision_combined_G-F",
+      "pair_index": 2,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p02_precision_combined_G-A",
+      "pair_index": 2,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000002,
+      "sensor_seed": 792000102
+    },
+    {
+      "case_id": "p03_passage_combined_G-F",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_passage_combined_G-A",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_passage_nominal_G-A",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_passage_nominal_G-F",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_passage_noise_only_G-F",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_passage_noise_only_G-A",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_passage_outage_only_G-A",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_passage_outage_only_G-F",
+      "pair_index": 3,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_precision_combined_G-A",
+      "pair_index": 3,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_precision_combined_G-F",
+      "pair_index": 3,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_precision_nominal_G-F",
+      "pair_index": 3,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_precision_nominal_G-A",
+      "pair_index": 3,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_stack_combined_G-F",
+      "pair_index": 3,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_stack_combined_G-A",
+      "pair_index": 3,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_stack_nominal_G-A",
+      "pair_index": 3,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p03_stack_nominal_G-F",
+      "pair_index": 3,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000003,
+      "sensor_seed": 792000103
+    },
+    {
+      "case_id": "p04_precision_nominal_G-A",
+      "pair_index": 4,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_precision_nominal_G-F",
+      "pair_index": 4,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_precision_combined_G-F",
+      "pair_index": 4,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_precision_combined_G-A",
+      "pair_index": 4,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_stack_nominal_G-F",
+      "pair_index": 4,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_stack_nominal_G-A",
+      "pair_index": 4,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_stack_combined_G-A",
+      "pair_index": 4,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_stack_combined_G-F",
+      "pair_index": 4,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_nominal_G-F",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_nominal_G-A",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_noise_only_G-A",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_noise_only_G-F",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_outage_only_G-F",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_outage_only_G-A",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_combined_G-A",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p04_passage_combined_G-F",
+      "pair_index": 4,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000004,
+      "sensor_seed": 792000104
+    },
+    {
+      "case_id": "p05_stack_combined_G-F",
+      "pair_index": 5,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_stack_combined_G-A",
+      "pair_index": 5,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_stack_nominal_G-A",
+      "pair_index": 5,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_stack_nominal_G-F",
+      "pair_index": 5,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_noise_only_G-F",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_noise_only_G-A",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_outage_only_G-A",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_outage_only_G-F",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_combined_G-F",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_combined_G-A",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_nominal_G-A",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_passage_nominal_G-F",
+      "pair_index": 5,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_precision_combined_G-A",
+      "pair_index": 5,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_precision_combined_G-F",
+      "pair_index": 5,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_precision_nominal_G-F",
+      "pair_index": 5,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p05_precision_nominal_G-A",
+      "pair_index": 5,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000005,
+      "sensor_seed": 792000105
+    },
+    {
+      "case_id": "p06_passage_outage_only_G-F",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_passage_outage_only_G-A",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_passage_combined_G-A",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_passage_combined_G-F",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_passage_nominal_G-F",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_passage_nominal_G-A",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_passage_noise_only_G-A",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_passage_noise_only_G-F",
+      "pair_index": 6,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_precision_nominal_G-A",
+      "pair_index": 6,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_precision_nominal_G-F",
+      "pair_index": 6,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_precision_combined_G-F",
+      "pair_index": 6,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_precision_combined_G-A",
+      "pair_index": 6,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_stack_nominal_G-F",
+      "pair_index": 6,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_stack_nominal_G-A",
+      "pair_index": 6,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_stack_combined_G-A",
+      "pair_index": 6,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p06_stack_combined_G-F",
+      "pair_index": 6,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000006,
+      "sensor_seed": 792000106
+    },
+    {
+      "case_id": "p07_precision_combined_G-A",
+      "pair_index": 7,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_precision_combined_G-F",
+      "pair_index": 7,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_precision_nominal_G-F",
+      "pair_index": 7,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_precision_nominal_G-A",
+      "pair_index": 7,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_stack_combined_G-F",
+      "pair_index": 7,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_stack_combined_G-A",
+      "pair_index": 7,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_stack_nominal_G-A",
+      "pair_index": 7,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_stack_nominal_G-F",
+      "pair_index": 7,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_combined_G-F",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_combined_G-A",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_nominal_G-A",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_nominal_G-F",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_noise_only_G-F",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_noise_only_G-A",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_outage_only_G-A",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p07_passage_outage_only_G-F",
+      "pair_index": 7,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000007,
+      "sensor_seed": 792000107
+    },
+    {
+      "case_id": "p08_stack_nominal_G-F",
+      "pair_index": 8,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_stack_nominal_G-A",
+      "pair_index": 8,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_stack_combined_G-A",
+      "pair_index": 8,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_stack_combined_G-F",
+      "pair_index": 8,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_nominal_G-F",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_nominal_G-A",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_noise_only_G-A",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_noise_only_G-F",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_outage_only_G-F",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_outage_only_G-A",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_combined_G-A",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_passage_combined_G-F",
+      "pair_index": 8,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_precision_nominal_G-A",
+      "pair_index": 8,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_precision_nominal_G-F",
+      "pair_index": 8,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_precision_combined_G-F",
+      "pair_index": 8,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p08_precision_combined_G-A",
+      "pair_index": 8,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000008,
+      "sensor_seed": 792000108
+    },
+    {
+      "case_id": "p09_passage_noise_only_G-F",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_passage_noise_only_G-A",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_passage_outage_only_G-A",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_passage_outage_only_G-F",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_passage_combined_G-F",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_passage_combined_G-A",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_passage_nominal_G-A",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_passage_nominal_G-F",
+      "pair_index": 9,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_precision_combined_G-A",
+      "pair_index": 9,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_precision_combined_G-F",
+      "pair_index": 9,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_precision_nominal_G-F",
+      "pair_index": 9,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_precision_nominal_G-A",
+      "pair_index": 9,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_stack_combined_G-F",
+      "pair_index": 9,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_stack_combined_G-A",
+      "pair_index": 9,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_stack_nominal_G-A",
+      "pair_index": 9,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p09_stack_nominal_G-F",
+      "pair_index": 9,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000009,
+      "sensor_seed": 792000109
+    },
+    {
+      "case_id": "p10_precision_nominal_G-A",
+      "pair_index": 10,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_precision_nominal_G-F",
+      "pair_index": 10,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_precision_combined_G-F",
+      "pair_index": 10,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_precision_combined_G-A",
+      "pair_index": 10,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_stack_nominal_G-F",
+      "pair_index": 10,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_stack_nominal_G-A",
+      "pair_index": 10,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_stack_combined_G-A",
+      "pair_index": 10,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_stack_combined_G-F",
+      "pair_index": 10,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_outage_only_G-F",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_outage_only_G-A",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_combined_G-A",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_combined_G-F",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_nominal_G-F",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_nominal_G-A",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_noise_only_G-A",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p10_passage_noise_only_G-F",
+      "pair_index": 10,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000010,
+      "sensor_seed": 792000110
+    },
+    {
+      "case_id": "p11_stack_combined_G-F",
+      "pair_index": 11,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_stack_combined_G-A",
+      "pair_index": 11,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_stack_nominal_G-A",
+      "pair_index": 11,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_stack_nominal_G-F",
+      "pair_index": 11,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_combined_G-F",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_combined_G-A",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_nominal_G-A",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_nominal_G-F",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_noise_only_G-F",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_noise_only_G-A",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_outage_only_G-A",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_passage_outage_only_G-F",
+      "pair_index": 11,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_precision_combined_G-A",
+      "pair_index": 11,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_precision_combined_G-F",
+      "pair_index": 11,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_precision_nominal_G-F",
+      "pair_index": 11,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p11_precision_nominal_G-A",
+      "pair_index": 11,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000011,
+      "sensor_seed": 792000111
+    },
+    {
+      "case_id": "p12_passage_nominal_G-F",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_passage_nominal_G-A",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_passage_noise_only_G-A",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_passage_noise_only_G-F",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_passage_outage_only_G-F",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_passage_outage_only_G-A",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_passage_combined_G-A",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_passage_combined_G-F",
+      "pair_index": 12,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_precision_nominal_G-A",
+      "pair_index": 12,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_precision_nominal_G-F",
+      "pair_index": 12,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_precision_combined_G-F",
+      "pair_index": 12,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_precision_combined_G-A",
+      "pair_index": 12,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_stack_nominal_G-F",
+      "pair_index": 12,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_stack_nominal_G-A",
+      "pair_index": 12,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_stack_combined_G-A",
+      "pair_index": 12,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p12_stack_combined_G-F",
+      "pair_index": 12,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000012,
+      "sensor_seed": 792000112
+    },
+    {
+      "case_id": "p13_precision_combined_G-A",
+      "pair_index": 13,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_precision_combined_G-F",
+      "pair_index": 13,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_precision_nominal_G-F",
+      "pair_index": 13,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_precision_nominal_G-A",
+      "pair_index": 13,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_stack_combined_G-F",
+      "pair_index": 13,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_stack_combined_G-A",
+      "pair_index": 13,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_stack_nominal_G-A",
+      "pair_index": 13,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_stack_nominal_G-F",
+      "pair_index": 13,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_noise_only_G-F",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_noise_only_G-A",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_outage_only_G-A",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_outage_only_G-F",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_combined_G-F",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_combined_G-A",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_nominal_G-A",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p13_passage_nominal_G-F",
+      "pair_index": 13,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000013,
+      "sensor_seed": 792000113
+    },
+    {
+      "case_id": "p14_stack_nominal_G-F",
+      "pair_index": 14,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_stack_nominal_G-A",
+      "pair_index": 14,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_stack_combined_G-A",
+      "pair_index": 14,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_stack_combined_G-F",
+      "pair_index": 14,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_outage_only_G-F",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_outage_only_G-A",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_combined_G-A",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_combined_G-F",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_nominal_G-F",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_nominal_G-A",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_noise_only_G-A",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_passage_noise_only_G-F",
+      "pair_index": 14,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_precision_nominal_G-A",
+      "pair_index": 14,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_precision_nominal_G-F",
+      "pair_index": 14,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_precision_combined_G-F",
+      "pair_index": 14,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p14_precision_combined_G-A",
+      "pair_index": 14,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000014,
+      "sensor_seed": 792000114
+    },
+    {
+      "case_id": "p15_passage_combined_G-F",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_passage_combined_G-A",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_passage_nominal_G-A",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_passage_nominal_G-F",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_passage_noise_only_G-F",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_passage_noise_only_G-A",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_passage_outage_only_G-A",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_passage_outage_only_G-F",
+      "pair_index": 15,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_precision_combined_G-A",
+      "pair_index": 15,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_precision_combined_G-F",
+      "pair_index": 15,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_precision_nominal_G-F",
+      "pair_index": 15,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_precision_nominal_G-A",
+      "pair_index": 15,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_stack_combined_G-F",
+      "pair_index": 15,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_stack_combined_G-A",
+      "pair_index": 15,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_stack_nominal_G-A",
+      "pair_index": 15,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p15_stack_nominal_G-F",
+      "pair_index": 15,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000015,
+      "sensor_seed": 792000115
+    },
+    {
+      "case_id": "p16_precision_nominal_G-A",
+      "pair_index": 16,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_precision_nominal_G-F",
+      "pair_index": 16,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_precision_combined_G-F",
+      "pair_index": 16,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_precision_combined_G-A",
+      "pair_index": 16,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_stack_nominal_G-F",
+      "pair_index": 16,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_stack_nominal_G-A",
+      "pair_index": 16,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_stack_combined_G-A",
+      "pair_index": 16,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_stack_combined_G-F",
+      "pair_index": 16,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_nominal_G-F",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_nominal_G-A",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_noise_only_G-A",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_noise_only_G-F",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_outage_only_G-F",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_outage_only_G-A",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_combined_G-A",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p16_passage_combined_G-F",
+      "pair_index": 16,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000016,
+      "sensor_seed": 792000116
+    },
+    {
+      "case_id": "p17_stack_combined_G-F",
+      "pair_index": 17,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_stack_combined_G-A",
+      "pair_index": 17,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_stack_nominal_G-A",
+      "pair_index": 17,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_stack_nominal_G-F",
+      "pair_index": 17,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_noise_only_G-F",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_noise_only_G-A",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_outage_only_G-A",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_outage_only_G-F",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_combined_G-F",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_combined_G-A",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_nominal_G-A",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_passage_nominal_G-F",
+      "pair_index": 17,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_precision_combined_G-A",
+      "pair_index": 17,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_precision_combined_G-F",
+      "pair_index": 17,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_precision_nominal_G-F",
+      "pair_index": 17,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p17_precision_nominal_G-A",
+      "pair_index": 17,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000017,
+      "sensor_seed": 792000117
+    },
+    {
+      "case_id": "p18_passage_outage_only_G-F",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_passage_outage_only_G-A",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_passage_combined_G-A",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_passage_combined_G-F",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_passage_nominal_G-F",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_passage_nominal_G-A",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_passage_noise_only_G-A",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_passage_noise_only_G-F",
+      "pair_index": 18,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_precision_nominal_G-A",
+      "pair_index": 18,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_precision_nominal_G-F",
+      "pair_index": 18,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_precision_combined_G-F",
+      "pair_index": 18,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_precision_combined_G-A",
+      "pair_index": 18,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_stack_nominal_G-F",
+      "pair_index": 18,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_stack_nominal_G-A",
+      "pair_index": 18,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_stack_combined_G-A",
+      "pair_index": 18,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p18_stack_combined_G-F",
+      "pair_index": 18,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000018,
+      "sensor_seed": 792000118
+    },
+    {
+      "case_id": "p19_precision_combined_G-A",
+      "pair_index": 19,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_precision_combined_G-F",
+      "pair_index": 19,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_precision_nominal_G-F",
+      "pair_index": 19,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_precision_nominal_G-A",
+      "pair_index": 19,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_stack_combined_G-F",
+      "pair_index": 19,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_stack_combined_G-A",
+      "pair_index": 19,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_stack_nominal_G-A",
+      "pair_index": 19,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_stack_nominal_G-F",
+      "pair_index": 19,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_combined_G-F",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_combined_G-A",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_nominal_G-A",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_nominal_G-F",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_noise_only_G-F",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_noise_only_G-A",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_outage_only_G-A",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p19_passage_outage_only_G-F",
+      "pair_index": 19,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000019,
+      "sensor_seed": 792000119
+    },
+    {
+      "case_id": "p20_stack_nominal_G-F",
+      "pair_index": 20,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_stack_nominal_G-A",
+      "pair_index": 20,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_stack_combined_G-A",
+      "pair_index": 20,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_stack_combined_G-F",
+      "pair_index": 20,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_nominal_G-F",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_nominal_G-A",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_noise_only_G-A",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_noise_only_G-F",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_outage_only_G-F",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_outage_only_G-A",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_combined_G-A",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_passage_combined_G-F",
+      "pair_index": 20,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_precision_nominal_G-A",
+      "pair_index": 20,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_precision_nominal_G-F",
+      "pair_index": 20,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_precision_combined_G-F",
+      "pair_index": 20,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p20_precision_combined_G-A",
+      "pair_index": 20,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000020,
+      "sensor_seed": 792000120
+    },
+    {
+      "case_id": "p21_passage_noise_only_G-F",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_passage_noise_only_G-A",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_passage_outage_only_G-A",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_passage_outage_only_G-F",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_passage_combined_G-F",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_passage_combined_G-A",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_passage_nominal_G-A",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_passage_nominal_G-F",
+      "pair_index": 21,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_precision_combined_G-A",
+      "pair_index": 21,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_precision_combined_G-F",
+      "pair_index": 21,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_precision_nominal_G-F",
+      "pair_index": 21,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_precision_nominal_G-A",
+      "pair_index": 21,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_stack_combined_G-F",
+      "pair_index": 21,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_stack_combined_G-A",
+      "pair_index": 21,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_stack_nominal_G-A",
+      "pair_index": 21,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p21_stack_nominal_G-F",
+      "pair_index": 21,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000021,
+      "sensor_seed": 792000121
+    },
+    {
+      "case_id": "p22_precision_nominal_G-A",
+      "pair_index": 22,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_precision_nominal_G-F",
+      "pair_index": 22,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_precision_combined_G-F",
+      "pair_index": 22,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_precision_combined_G-A",
+      "pair_index": 22,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_stack_nominal_G-F",
+      "pair_index": 22,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_stack_nominal_G-A",
+      "pair_index": 22,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_stack_combined_G-A",
+      "pair_index": 22,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_stack_combined_G-F",
+      "pair_index": 22,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_outage_only_G-F",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_outage_only_G-A",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_combined_G-A",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_combined_G-F",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_nominal_G-F",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_nominal_G-A",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_noise_only_G-A",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p22_passage_noise_only_G-F",
+      "pair_index": 22,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000022,
+      "sensor_seed": 792000122
+    },
+    {
+      "case_id": "p23_stack_combined_G-F",
+      "pair_index": 23,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_stack_combined_G-A",
+      "pair_index": 23,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_stack_nominal_G-A",
+      "pair_index": 23,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_stack_nominal_G-F",
+      "pair_index": 23,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_combined_G-F",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_combined_G-A",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_nominal_G-A",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_nominal_G-F",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_noise_only_G-F",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_noise_only_G-A",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_outage_only_G-A",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_passage_outage_only_G-F",
+      "pair_index": 23,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_precision_combined_G-A",
+      "pair_index": 23,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_precision_combined_G-F",
+      "pair_index": 23,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_precision_nominal_G-F",
+      "pair_index": 23,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p23_precision_nominal_G-A",
+      "pair_index": 23,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000023,
+      "sensor_seed": 792000123
+    },
+    {
+      "case_id": "p24_passage_nominal_G-F",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_passage_nominal_G-A",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_passage_noise_only_G-A",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_passage_noise_only_G-F",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_passage_outage_only_G-F",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_passage_outage_only_G-A",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_passage_combined_G-A",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_passage_combined_G-F",
+      "pair_index": 24,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_precision_nominal_G-A",
+      "pair_index": 24,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_precision_nominal_G-F",
+      "pair_index": 24,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_precision_combined_G-F",
+      "pair_index": 24,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_precision_combined_G-A",
+      "pair_index": 24,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_stack_nominal_G-F",
+      "pair_index": 24,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_stack_nominal_G-A",
+      "pair_index": 24,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_stack_combined_G-A",
+      "pair_index": 24,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p24_stack_combined_G-F",
+      "pair_index": 24,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000024,
+      "sensor_seed": 792000124
+    },
+    {
+      "case_id": "p25_precision_combined_G-A",
+      "pair_index": 25,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_precision_combined_G-F",
+      "pair_index": 25,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_precision_nominal_G-F",
+      "pair_index": 25,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_precision_nominal_G-A",
+      "pair_index": 25,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_stack_combined_G-F",
+      "pair_index": 25,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_stack_combined_G-A",
+      "pair_index": 25,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_stack_nominal_G-A",
+      "pair_index": 25,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_stack_nominal_G-F",
+      "pair_index": 25,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_noise_only_G-F",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_noise_only_G-A",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_outage_only_G-A",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_outage_only_G-F",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_combined_G-F",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_combined_G-A",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_nominal_G-A",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p25_passage_nominal_G-F",
+      "pair_index": 25,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000025,
+      "sensor_seed": 792000125
+    },
+    {
+      "case_id": "p26_stack_nominal_G-F",
+      "pair_index": 26,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_stack_nominal_G-A",
+      "pair_index": 26,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_stack_combined_G-A",
+      "pair_index": 26,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_stack_combined_G-F",
+      "pair_index": 26,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_outage_only_G-F",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_outage_only_G-A",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_combined_G-A",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_combined_G-F",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_nominal_G-F",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_nominal_G-A",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_noise_only_G-A",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_passage_noise_only_G-F",
+      "pair_index": 26,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_precision_nominal_G-A",
+      "pair_index": 26,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_precision_nominal_G-F",
+      "pair_index": 26,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_precision_combined_G-F",
+      "pair_index": 26,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p26_precision_combined_G-A",
+      "pair_index": 26,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000026,
+      "sensor_seed": 792000126
+    },
+    {
+      "case_id": "p27_passage_combined_G-F",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_passage_combined_G-A",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_passage_nominal_G-A",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_passage_nominal_G-F",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_passage_noise_only_G-F",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_passage_noise_only_G-A",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_passage_outage_only_G-A",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_passage_outage_only_G-F",
+      "pair_index": 27,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_precision_combined_G-A",
+      "pair_index": 27,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_precision_combined_G-F",
+      "pair_index": 27,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_precision_nominal_G-F",
+      "pair_index": 27,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_precision_nominal_G-A",
+      "pair_index": 27,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_stack_combined_G-F",
+      "pair_index": 27,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_stack_combined_G-A",
+      "pair_index": 27,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_stack_nominal_G-A",
+      "pair_index": 27,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p27_stack_nominal_G-F",
+      "pair_index": 27,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000027,
+      "sensor_seed": 792000127
+    },
+    {
+      "case_id": "p28_precision_nominal_G-A",
+      "pair_index": 28,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_precision_nominal_G-F",
+      "pair_index": 28,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_precision_combined_G-F",
+      "pair_index": 28,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_precision_combined_G-A",
+      "pair_index": 28,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_stack_nominal_G-F",
+      "pair_index": 28,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_stack_nominal_G-A",
+      "pair_index": 28,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_stack_combined_G-A",
+      "pair_index": 28,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_stack_combined_G-F",
+      "pair_index": 28,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_nominal_G-F",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_nominal_G-A",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_noise_only_G-A",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_noise_only_G-F",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_outage_only_G-F",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_outage_only_G-A",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_combined_G-A",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p28_passage_combined_G-F",
+      "pair_index": 28,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000028,
+      "sensor_seed": 792000128
+    },
+    {
+      "case_id": "p29_stack_combined_G-F",
+      "pair_index": 29,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_stack_combined_G-A",
+      "pair_index": 29,
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_stack_nominal_G-A",
+      "pair_index": 29,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_stack_nominal_G-F",
+      "pair_index": 29,
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_noise_only_G-F",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_noise_only_G-A",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_outage_only_G-A",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_outage_only_G-F",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_combined_G-F",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_combined_G-A",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_nominal_G-A",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_passage_nominal_G-F",
+      "pair_index": 29,
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_precision_combined_G-A",
+      "pair_index": 29,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_precision_combined_G-F",
+      "pair_index": 29,
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_precision_nominal_G-F",
+      "pair_index": 29,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    },
+    {
+      "case_id": "p29_precision_nominal_G-A",
+      "pair_index": 29,
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "grasp_seed": 792000029,
+      "sensor_seed": 792000129
+    }
+  ]
+}

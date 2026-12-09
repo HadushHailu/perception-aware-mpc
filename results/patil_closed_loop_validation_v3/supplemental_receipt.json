@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-12-08T22:52:14.296211+00:00",
+  "captured_after_numerical_execution": true,
+  "purpose": "offline_stop_inspection_written_report_and_updated_registries",
+  "source_sha256": {
+    "perception_mpc/analysis/inspect_patil_plan_stops.py": "d00d32ba604d49dbc1b295989a9ed9fb55a50262d6fce8535c048a7e21f04882",
+    "docs/PATIL_CLOSED_LOOP_V3_RESULTS.md": "dc0002c9160f9b55a025379e1987c1009b255c60bc8c5e2972c9a231be27c42f",
+    "configs/patil_2014_admission.json": "b9de1b3e44d1f0d10f2e7c3ae47d22f9816989665a6b751077c170a64103f2fe",
+    "configs/independent_comparator_admission.json": "559b32706d5e876a56d6742c9e9227f03e2e24b5138e7b4b441cc37d9641ee1d"
+  }
+}

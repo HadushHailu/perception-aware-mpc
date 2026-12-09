@@ -1,0 +1,89 @@
+{
+  "study_status": "interrupted_setup_diagnostic",
+  "recorded_utc": "2026-12-08T05:59:25.686155+00:00",
+  "reason": "Reference solves reached 400-iteration cap; one logged solve took 392.488 s. Stopped manually before complete paired episodes. No SOTA outcome comparison is valid.",
+  "planned_cases": 12,
+  "completed_cases": 2,
+  "cases": [
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1601,
+      "controller": "belief-grasp-directional",
+      "status": "completed"
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1601,
+      "controller": "belief-grasp-author-of",
+      "status": "interrupted"
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1602,
+      "controller": "belief-grasp-directional",
+      "status": "not_attempted"
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1602,
+      "controller": "belief-grasp-author-of",
+      "status": "interrupted"
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1603,
+      "controller": "belief-grasp-directional",
+      "status": "completed"
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1603,
+      "controller": "belief-grasp-author-of",
+      "status": "interrupted"
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1601,
+      "controller": "belief-grasp-directional",
+      "status": "not_attempted"
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1601,
+      "controller": "belief-grasp-author-of",
+      "status": "not_attempted"
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1602,
+      "controller": "belief-grasp-directional",
+      "status": "not_attempted"
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1602,
+      "controller": "belief-grasp-author-of",
+      "status": "not_attempted"
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1603,
+      "controller": "belief-grasp-directional",
+      "status": "not_attempted"
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1603,
+      "controller": "belief-grasp-author-of",
+      "status": "not_attempted"
+    }
+  ],
+  "source_hashes_match": true,
+  "limitations": [
+    "Incomplete reference episodes have no task/collision outcome.",
+    "Unattempted cases are not controller failures.",
+    "Completed directional cases are a partial nominal subset, not a paired comparison.",
+    "A brief gdb attach to one worker perturbed timing; no useful symbolic stack obtained."
+  ],
+  "workers_verified_exited": true
+}

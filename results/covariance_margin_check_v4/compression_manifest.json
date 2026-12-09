@@ -1,0 +1,62 @@
+[
+  {
+    "original_path": "episodes/S2_G-A/belief.json",
+    "archive_path": "episodes/S2_G-A/belief.json.gz",
+    "original_sha256": "64c3e9cda157671ea1c684b8be5c67136b1cf00bc381fa5516588ec30885f5bb",
+    "compressed_sha256": "1058eddb7f7833fafbfe74d0f0a6bf2078292613003db0cb3c9466307e234dc6"
+  },
+  {
+    "original_path": "episodes/S2_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "4e26e59d9c53f6fc752592b6dff6de770fed2846a409209dd9846c52bd5c8cf3",
+    "compressed_sha256": "2c9e60c3629f8bf5c2b1a33a4db11179f2fc6d7ce95e28ccd3f8eb1d4a81ad1b"
+  },
+  {
+    "original_path": "episodes/S2_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_G-A/joint_policy.json.gz",
+    "original_sha256": "9f9d7fdb11d8ebab11eb61ac77b1cf6a3c89d8e93ada5da6bea72330fdab9725",
+    "compressed_sha256": "8a0e226e0639c1258c3aa96b0623226b39dc81e728b196a25c747f8d595e72fa"
+  },
+  {
+    "original_path": "episodes/S2_G-A/recording/model.mjb",
+    "archive_path": "episodes/S2_G-A/recording/model.mjb.gz",
+    "original_sha256": "09f689da9ddcc4a930cce9b7303ef5726cc6f8af676427fe03ca2c4c19923358",
+    "compressed_sha256": "7f4140c0e35cab0e5f0ca989bac62a3ac7ead9d205a084c744610051a422c8b5"
+  },
+  {
+    "original_path": "episodes/S2_G-A/recording/updates.json",
+    "archive_path": "episodes/S2_G-A/recording/updates.json.gz",
+    "original_sha256": "894e8e4d4400f75045aaafaa32f9cae66de11ebe6b2a5327a46868f82246f658",
+    "compressed_sha256": "6581db19280ab9345ad3e12ed0080601fe97e5a0812e38b2b06e99fd434abf48"
+  },
+  {
+    "original_path": "episodes/S2_G-F/belief.json",
+    "archive_path": "episodes/S2_G-F/belief.json.gz",
+    "original_sha256": "ceecc87b4a8b08e97a71c6b86e1a3b447b5aa12438be93190051a5fb0e7263d8",
+    "compressed_sha256": "d6a5162ad9905dde84ffc48350c8e80def87c5799783ae9eb669625448dc6134"
+  },
+  {
+    "original_path": "episodes/S2_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "f2740b94c54f8f5041ac7232c554383d3eb0dbfc62032a95b3e08be49746d251",
+    "compressed_sha256": "8005257cccc60dcd9d0e9c08cae21e8da75fca6ea28e8888f129355bf572b247"
+  },
+  {
+    "original_path": "episodes/S2_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_G-F/joint_policy.json.gz",
+    "original_sha256": "efd26f060418731534128983c850a0fa7efe00077476e6ee83bb011a376b8a7c",
+    "compressed_sha256": "fb34d9aa030261eb591e6f4687ff4b9f93505c00e33a43544c3099de93628669"
+  },
+  {
+    "original_path": "episodes/S2_G-F/recording/model.mjb",
+    "archive_path": "episodes/S2_G-F/recording/model.mjb.gz",
+    "original_sha256": "09f689da9ddcc4a930cce9b7303ef5726cc6f8af676427fe03ca2c4c19923358",
+    "compressed_sha256": "7f4140c0e35cab0e5f0ca989bac62a3ac7ead9d205a084c744610051a422c8b5"
+  },
+  {
+    "original_path": "episodes/S2_G-F/recording/updates.json",
+    "archive_path": "episodes/S2_G-F/recording/updates.json.gz",
+    "original_sha256": "03b1a15ce579cda1fbed22a142c6c92c2ba0be8504f4de83769bb36f6b3f53b0",
+    "compressed_sha256": "98175dacaff51b510a67e26a911f593677d26a4688d5c77b9326cb948ba318fe"
+  }
+]

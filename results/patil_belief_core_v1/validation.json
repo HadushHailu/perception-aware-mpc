@@ -1,0 +1,42 @@
+{
+  "reference_id": "patil_2014",
+  "date": "2026-12-08",
+  "status": "passed",
+  "validation_kind": "independent_numerical_component_checks",
+  "tests_run": 14,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "simulation_episodes": 0,
+  "complete_controller": false,
+  "native_behavior_validated": false,
+  "author_code_equivalence_established": false,
+  "common_task_comparison_admitted": false,
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "command": "env -u PYTHONPATH OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv-franka-benchmark/bin/python -m unittest discover -s tests -p 'test_patil_belief.py' -v",
+  "parameter_provenance": "All numeric test values are synthetic mathematical fixtures, not native arm settings.",
+  "oracles": [
+    "information_form_gaussian_conditioning",
+    "independent_observation_row_deletion",
+    "finite_difference_jacobians",
+    "numerical_quadrature_of_truncated_density",
+    "analytic_correlated_halfspace_moments"
+  ],
+  "source_sha256": {
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "tests/test_patil_belief.py": "450a58f01cca03a5ad06778e2e4a3f7c72b4b54afc05a73c98e57198fa0d1677",
+    "configs/patil_2014_admission.json": "69d919e0a4150b32ae0dea9fe16aad8329f6031130dfb31aae1b4555b77cade5"
+  },
+  "test_log_sha256": "8df208be7f323fe36bcaab76ace5bbd8492c0ada5494f8530a38e8c55693e54f",
+  "limitations": [
+    "SQP/homotopy and native visibility geometry are not implemented.",
+    "Original numeric arm settings remain unrecovered.",
+    "Correlated binary partial-noise semantics require review before execution.",
+    "These checks establish no robot performance or safety conclusion."
+  ],
+  "source_snapshot_directory": "sources"
+}

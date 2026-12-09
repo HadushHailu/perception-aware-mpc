@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "robot_episodes": 2,
+  "fault_episodes": 0,
+  "margin_intervention_solves": 0,
+  "physics_transitions": 3550,
+  "posterior_updates": 73,
+  "versions": [
+    {
+      "version": 1,
+      "status": "nominal_gate_failed",
+      "completed": false,
+      "duration_s": 2.7999999999999132,
+      "optimizer_calls": 29,
+      "optimizer_rejections": 3,
+      "minimum_partial_clearance_mm": 20.895012283904205,
+      "active_object_planning_updates": 0,
+      "raw_recording_metadata_sha256": "26299137b3f63523415a7fb924af3c4c7a1fa2aa5a290577a77a01fe135bb725",
+      "raw_model_sha256": "daa9938fa15f14b451710e3d75f21f48c87feb7ef1e50c985aaa7593056a2ed4",
+      "raw_states_sha256": "58a06e60a79674867d12770b3222502e1ebc169ca55f70bf00c7c624aad15c39",
+      "all_recording_checksums_passed": true,
+      "raw_large_model_local_only": "/home/hadush/Desktop/Diagnosing_RL_Simulator_Faults/perception_mpc/outputs/covariance_safety_setup_v1/episodes/S0_G-F/recording/model.mjb"
+    },
+    {
+      "version": 2,
+      "status": "numerical_or_nominal_gate_failed",
+      "completed": false,
+      "duration_s": 4.2999999999997485,
+      "optimizer_calls": 44,
+      "optimizer_rejections": 8,
+      "minimum_partial_clearance_mm": 20.113822753042978,
+      "active_object_planning_updates": 0,
+      "raw_recording_metadata_sha256": "485f6f791f1ab64b201afa37cc2d29eec9e80249196c5f0f58d2f48ecdcf151e",
+      "raw_model_sha256": "daa9938fa15f14b451710e3d75f21f48c87feb7ef1e50c985aaa7593056a2ed4",
+      "raw_states_sha256": "75d2ca52f0acead19158ccf99308227d1d539497c3b9e7e33235087ad497b7d1",
+      "all_recording_checksums_passed": true,
+      "raw_large_model_local_only": "/home/hadush/Desktop/Diagnosing_RL_Simulator_Faults/perception_mpc/outputs/covariance_safety_setup_v2/episodes/S0_G-F/recording/model.mjb"
+    }
+  ],
+  "completed_240_case_archive_unchanged": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "new_tests_passed": 8,
+  "scope": "Recording hash/receipt and source checks; every physics transition already replayed by per-case analysis. No new controller or plant calls."
+}

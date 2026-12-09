@@ -1,0 +1,2001 @@
+{
+  "status": "admission_passed",
+  "maximum_robot_episodes": 12,
+  "runs": [
+    {
+      "condition": "S0",
+      "pipeline": "D-F",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 3.77537882327491,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.75967523732757,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 15.040733364003245,
+        "median_ms": 15.870973998971749,
+        "p95_ms": 21.25651160022243,
+        "p99_ms": 26.202009168046033,
+        "max_ms": 29.201668003224768
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 15.364337892034591,
+        "median_ms": 16.192303992283996,
+        "p95_ms": 21.624764650186982,
+        "p99_ms": 26.569644949922775,
+        "max_ms": 29.588837001938373
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4105079462391876,
+          "mean_nees": 1.3420722978765405,
+          "mean_95_volume_mm3": 157.22370626572243
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.7666666666666667,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4285649307781536,
+          "mean_nees": 1.4896861370017505,
+          "mean_95_volume_mm3": 145.96794655563133
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.5018794075208106,
+          "mean_nees": 1.6548876382725473,
+          "mean_95_volume_mm3": 145.20962274387264
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.2054283968955446,
+          "mean_nees": 1.0504190057674587,
+          "mean_95_volume_mm3": 148.833464504728
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.022093284126006543,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.005549198308290934,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 0.0018583713129552148,
+          "active_values": 0
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011532873810121913,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 0.0,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "211e0880fee86779a9b02f3ff71da29aec7e34880d7e8fdd46500eebd679074b"
+        },
+        "minimum_position_covariance_eigenvalue": 1.342992170979915e-06,
+        "maximum_standard_noise_draw_error": 2.842170943040401e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": true,
+      "wall_s": 17.98046662499837
+    },
+    {
+      "condition": "S0",
+      "pipeline": "D-A",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 3.7538874293607694,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.760988207358603,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 15.725235778622196,
+        "median_ms": 16.455197001050692,
+        "p95_ms": 21.34585659150616,
+        "p99_ms": 25.81090125953778,
+        "max_ms": 28.92462399904616
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 16.010486986488104,
+        "median_ms": 16.817526004160754,
+        "p95_ms": 21.66595975504606,
+        "p99_ms": 26.10978221302502,
+        "max_ms": 29.225509002571926
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.439890319894889,
+          "mean_nees": 1.381196129465292,
+          "mean_95_volume_mm3": 163.88420939740433
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.8,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.3752619046692378,
+          "mean_nees": 1.3466387620481217,
+          "mean_95_volume_mm3": 151.21058361573665
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.9166666666666666,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4110310948313924,
+          "mean_nees": 1.4156115607751734,
+          "mean_95_volume_mm3": 151.71309173071788
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.2022854176529258,
+          "mean_nees": 1.026039544073249,
+          "mean_95_volume_mm3": 153.30110911821777
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.022083326728577615,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.005612583807788016,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 0.00187152118938963,
+          "active_values": 0
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011532556309613806,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 0.0,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "4a4ef35277e895d8e79f7eadda0be519ee2f101b2bec65d5002256e8ec1e97fd"
+        },
+        "minimum_position_covariance_eigenvalue": 1.372743633713991e-06,
+        "maximum_standard_noise_draw_error": 2.7533531010703882e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": true,
+      "wall_s": 18.1401172800106
+    },
+    {
+      "condition": "S0",
+      "pipeline": "G-F",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 4.842495012681704,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.772387409106134,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 18.55475146408675,
+        "median_ms": 19.539912995242048,
+        "p95_ms": 32.51956904859979,
+        "p99_ms": 36.45356986889964,
+        "max_ms": 42.30262200871948
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 18.842014979184437,
+        "median_ms": 19.85167850216385,
+        "p95_ms": 32.991978595237,
+        "p99_ms": 36.8179943881114,
+        "max_ms": 42.64071099169087
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.410391257651944,
+          "mean_nees": 1.3418551164408015,
+          "mean_95_volume_mm3": 157.223864402707
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.7666666666666667,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4285550349083849,
+          "mean_nees": 1.4896656660742396,
+          "mean_95_volume_mm3": 145.96801514113977
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.501847296265022,
+          "mean_nees": 1.6548190615698737,
+          "mean_95_volume_mm3": 145.20964832447308
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.2043603401481215,
+          "mean_nees": 1.0485651781301986,
+          "mean_95_volume_mm3": 148.8338940928831
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.016783226284454267,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.005528908697850896,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 1.9477258347833093e-12,
+          "active_values": 16
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011531722089854535,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 9.165062707404992,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "fcc893bde41762e42ea2c70a51dc87eab98a62352caada5b5dc5d6ab4b4d4d8f"
+        },
+        "minimum_position_covariance_eigenvalue": 1.34299519639949e-06,
+        "maximum_standard_noise_draw_error": 2.731148640577885e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": true,
+      "wall_s": 18.660172603995306
+    },
+    {
+      "condition": "S0",
+      "pipeline": "G-A",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 4.834412456428951,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.772025882521021,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 19.895961206930224,
+        "median_ms": 21.423124497232493,
+        "p95_ms": 31.940485992527087,
+        "p99_ms": 37.62227766070276,
+        "max_ms": 39.97277200687677
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 20.19587571339798,
+        "median_ms": 21.769490995211527,
+        "p95_ms": 32.302744406479164,
+        "p99_ms": 37.984958854212834,
+        "max_ms": 40.32126801030245
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.439666864231303,
+          "mean_nees": 1.3807577924553516,
+          "mean_95_volume_mm3": 163.88430171186482
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.8,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.3753414291110826,
+          "mean_nees": 1.3467945170468194,
+          "mean_95_volume_mm3": 151.2104461118634
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.9166666666666666,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4111499220241326,
+          "mean_nees": 1.4158525587739523,
+          "mean_95_volume_mm3": 151.71291183212907
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.2022008477100672,
+          "mean_nees": 1.0258980875389045,
+          "mean_95_volume_mm3": 153.3013787749542
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.01675756073343811,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.0055923110761232995,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 1.9351499569442154e-12,
+          "active_values": 16
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011531404370481724,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 9.165062707404992,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "720d3087c816ad4f60de65130989fa2d6cfd1fae828095dedd215541c5fd925e"
+        },
+        "minimum_position_covariance_eigenvalue": 1.3727438215853233e-06,
+        "maximum_standard_noise_draw_error": 2.7533531010703882e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": true,
+      "wall_s": 19.23126370999671
+    },
+    {
+      "condition": "S1",
+      "pipeline": "D-F",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 4.003778713583575,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.791704763043365,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 15.11659172756481,
+        "median_ms": 15.774596504343208,
+        "p95_ms": 20.905678744020406,
+        "p99_ms": 26.992563416424645,
+        "max_ms": 35.06449199630879
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 15.413443300661,
+        "median_ms": 16.092985002615023,
+        "p95_ms": 21.229817411949625,
+        "p99_ms": 27.30651208170454,
+        "max_ms": 35.416364000411704
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 60
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4105079462391876,
+          "mean_nees": 1.3420722978765405,
+          "mean_95_volume_mm3": 157.22370626572243
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.03333333333333333,
+            "0.8": 0.03333333333333333,
+            "0.9": 0.03333333333333333,
+            "0.95": 0.1,
+            "0.99": 0.2
+          },
+          "rmse_mm": 6.622781736452695,
+          "mean_nees": 31.90372996491891,
+          "mean_95_volume_mm3": 146.86381301631081
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.0,
+            "0.9": 0.0,
+            "0.95": 0.0,
+            "0.99": 0.0
+          },
+          "rmse_mm": 7.104917505210995,
+          "mean_nees": 37.28179230057415,
+          "mean_95_volume_mm3": 143.97252753395347
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.4,
+            "0.9": 0.4666666666666667,
+            "0.95": 0.7333333333333333,
+            "0.99": 0.8
+          },
+          "rmse_mm": 3.271688424644107,
+          "mean_nees": 7.658222137150349,
+          "mean_95_volume_mm3": 150.36347017134784
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.022064800966732648,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.006549676328914353,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 0.0018473303449080547,
+          "active_values": 0
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011532873810121913,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 0.0,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "f94f4dd65c51cad1b2f9a10b44123132518f8838cb161183f1275b6d0f10fdab"
+        },
+        "minimum_position_covariance_eigenvalue": 1.3010101198541532e-06,
+        "maximum_standard_noise_draw_error": 2.842170943040401e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 9.086795215000166
+    },
+    {
+      "condition": "S1",
+      "pipeline": "D-A",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 4.082924518789342,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.759247999510558,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 15.705445693518932,
+        "median_ms": 16.40666550520109,
+        "p95_ms": 21.979164545336964,
+        "p99_ms": 26.23842743661953,
+        "max_ms": 29.494542002794333
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 16.00122077278294,
+        "median_ms": 16.70686699799262,
+        "p95_ms": 22.312965196761063,
+        "p99_ms": 26.577917747636093,
+        "max_ms": 29.84847000334412
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 60
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.439890319894889,
+          "mean_nees": 1.381196129465292,
+          "mean_95_volume_mm3": 163.88420939740433
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.7376820851663015,
+          "mean_nees": 1.0797915911195621,
+          "mean_95_volume_mm3": 376.7751582948404
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.7746556319307605,
+          "mean_nees": 1.1804053885305503,
+          "mean_95_volume_mm3": 394.4902601040437
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.8666666666666667,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.8335107385388265,
+          "mean_nees": 1.2767970728559561,
+          "mean_95_volume_mm3": 441.93099819573183
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.022053922583657695,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.0057590037964303595,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 0.0018837590523961556,
+          "active_values": 0
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011532556309613806,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 0.0,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "3c27f5fcfcc4610026801f4d4090960e5b5f5deaf06225710431827138363ed5"
+        },
+        "minimum_position_covariance_eigenvalue": 1.372743633713991e-06,
+        "maximum_standard_noise_draw_error": 2.7533531010703882e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 8.88884000699909
+    },
+    {
+      "condition": "S1",
+      "pipeline": "G-F",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 5.043304835287809,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.765201721999684,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 19.29634085764909,
+        "median_ms": 20.699896500445902,
+        "p95_ms": 31.953447245905362,
+        "p99_ms": 37.73641891864826,
+        "max_ms": 47.42302300292067
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 19.599198606322588,
+        "median_ms": 21.04508950287709,
+        "p95_ms": 32.30007884558286,
+        "p99_ms": 38.12409819875028,
+        "max_ms": 47.74198299855925
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 60
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.410391257651944,
+          "mean_nees": 1.3418551164408015,
+          "mean_95_volume_mm3": 157.223864402707
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.03333333333333333,
+            "0.8": 0.03333333333333333,
+            "0.9": 0.03333333333333333,
+            "0.95": 0.1,
+            "0.99": 0.2
+          },
+          "rmse_mm": 6.6228669762062475,
+          "mean_nees": 31.904445694298186,
+          "mean_95_volume_mm3": 146.86411410061052
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.0,
+            "0.9": 0.0,
+            "0.95": 0.0,
+            "0.99": 0.0
+          },
+          "rmse_mm": 7.10513270037181,
+          "mean_nees": 37.28393525311264,
+          "mean_95_volume_mm3": 143.97286822735916
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.4,
+            "0.9": 0.4666666666666667,
+            "0.95": 0.7333333333333333,
+            "0.99": 0.8
+          },
+          "rmse_mm": 3.272239826906123,
+          "mean_nees": 7.660766829527145,
+          "mean_95_volume_mm3": 150.36318158844543
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.016713641370797915,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.006540775943578167,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 1.9744275658872823e-12,
+          "active_values": 16
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011531722089854535,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 9.165062707404992,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "b34f6fafd66a79f277b8e6435c9f5e6d6fa85991127dd2f284833521559a8811"
+        },
+        "minimum_position_covariance_eigenvalue": 1.3010099858460392e-06,
+        "maximum_standard_noise_draw_error": 2.731148640577885e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 9.458446022996213
+    },
+    {
+      "condition": "S1",
+      "pipeline": "G-A",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 5.2319383543894675,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.774141756726975,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 19.84404567088599,
+        "median_ms": 21.431010507512838,
+        "p95_ms": 30.788630351889864,
+        "p99_ms": 34.93572730483716,
+        "max_ms": 40.54080900095869
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 20.14322760753982,
+        "median_ms": 21.76075349416351,
+        "p95_ms": 31.108741892967362,
+        "p99_ms": 35.24741805973458,
+        "max_ms": 40.971391994389705
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 60
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.439666864231303,
+          "mean_nees": 1.3807577924553516,
+          "mean_95_volume_mm3": 163.88430171186482
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.7379078954620124,
+          "mean_nees": 1.0801186507296976,
+          "mean_95_volume_mm3": 376.7742747441033
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.7753209379242771,
+          "mean_nees": 1.181247739652748,
+          "mean_95_volume_mm3": 394.48867169906447
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.8666666666666667,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.8340916788069856,
+          "mean_nees": 1.277477808257931,
+          "mean_95_volume_mm3": 441.9316536709392
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.016515358588083534,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.005738394880471185,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 1.8664635809129138e-12,
+          "active_values": 17
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011531404370481724,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 9.165062707404992,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "bd3f331c3f32a2ec9a99683ab4495e04f6794fa1a5a5d829e02734c5a7ac849e"
+        },
+        "minimum_position_covariance_eigenvalue": 1.3727438215853233e-06,
+        "maximum_standard_noise_draw_error": 2.7533531010703882e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 9.761139680005726
+    },
+    {
+      "condition": "S2",
+      "pipeline": "D-F",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 5.203317697401345,
+      "duration_s": 15.400000000001812,
+      "minimum_forbidden_clearance_mm": 11.777643211193677,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 14.939606149710016,
+        "median_ms": 15.807986994332168,
+        "p95_ms": 21.154965745517984,
+        "p99_ms": 25.633194597758116,
+        "max_ms": 28.126491990406066
+      },
+      "update_timing": {
+        "count": 154,
+        "mean_ms": 13.988603434019705,
+        "median_ms": 16.01689350354718,
+        "p95_ms": 21.438295847474365,
+        "p99_ms": 25.90083057555603,
+        "max_ms": 28.44758500577882
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 14,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 284,
+        "empty_delivery_updates": 12,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 15.3,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 24,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4105079462391876,
+          "mean_nees": 1.3420722978765405,
+          "mean_95_volume_mm3": 157.22370626572243
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.03333333333333333,
+            "0.8": 0.2,
+            "0.9": 0.4,
+            "0.95": 0.5,
+            "0.99": 0.6333333333333333
+          },
+          "rmse_mm": 4.722890681241437,
+          "mean_nees": 12.638601452445942,
+          "mean_95_volume_mm3": 218.36769586867402
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.4166666666666667,
+            "0.9": 0.9166666666666666,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 3.0978815566495976,
+          "mean_nees": 4.931589005409891,
+          "mean_95_volume_mm3": 262.9894716483448
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.5333333333333333,
+            "0.9": 0.7333333333333333,
+            "0.95": 0.8,
+            "0.99": 1.0
+          },
+          "rmse_mm": 2.794937614315977,
+          "mean_nees": 5.262727706133149,
+          "mean_95_volume_mm3": 161.67816141381869
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.022064800966732648,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.006549676328914353,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 0.0018675747886106875,
+          "active_values": 0
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011532873810121913,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 0.0,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7855,
+          "physics_transitions": 7700,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "359602a4c6a2866cdb99763412f15d71a92fbc8781a45acac579071bca6d9699"
+        },
+        "minimum_position_covariance_eigenvalue": 1.3353286474500009e-06,
+        "maximum_standard_noise_draw_error": 2.842170943040401e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 154,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 154
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 9.843053680000594
+    },
+    {
+      "condition": "S2",
+      "pipeline": "D-A",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 5.322491030082151,
+      "duration_s": 15.400000000001812,
+      "minimum_forbidden_clearance_mm": 11.759870073150381,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 15.736397850144256,
+        "median_ms": 16.482641498441808,
+        "p95_ms": 21.274230450217146,
+        "p99_ms": 26.406278997019392,
+        "max_ms": 28.283590989303775
+      },
+      "update_timing": {
+        "count": 154,
+        "mean_ms": 14.769909980135377,
+        "median_ms": 16.617400498944335,
+        "p95_ms": 21.57152609943296,
+        "p99_ms": 26.64305565311224,
+        "max_ms": 28.601198995602317
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 14,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 284,
+        "empty_delivery_updates": 12,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 15.3,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 24,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.439890319894889,
+          "mean_nees": 1.381196129465292,
+          "mean_95_volume_mm3": 163.88420939740433
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.1886047987023654,
+          "mean_nees": 0.49987360055958874,
+          "mean_95_volume_mm3": 411.022550729286
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 0.9511472237011211,
+          "mean_nees": 0.32420044423224487,
+          "mean_95_volume_mm3": 438.6140882290488
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.8666666666666667,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.6167249677474254,
+          "mean_nees": 1.057662625734569,
+          "mean_95_volume_mm3": 454.13876543273915
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.022053922583657695,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.0057590037964303595,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 0.0018839010497589126,
+          "active_values": 0
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011532556309613806,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 0.0,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7855,
+          "physics_transitions": 7700,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "2d432902059e235c6628cae01d192e39c692a9eaa49c656b7f38b8765225f21e"
+        },
+        "minimum_position_covariance_eigenvalue": 1.372743633713991e-06,
+        "maximum_standard_noise_draw_error": 2.7533531010703882e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 154,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 154
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 9.863049424995552
+    },
+    {
+      "condition": "S2",
+      "pipeline": "G-F",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 6.246771833879954,
+      "duration_s": 15.400000000001812,
+      "minimum_forbidden_clearance_mm": 11.752228430095823,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 18.84270046409386,
+        "median_ms": 20.53590300056385,
+        "p95_ms": 30.383450396766413,
+        "p99_ms": 35.92445642745584,
+        "max_ms": 37.80270699644461
+      },
+      "update_timing": {
+        "count": 154,
+        "mean_ms": 17.54234962279881,
+        "median_ms": 20.594222500221804,
+        "p95_ms": 30.672387757658726,
+        "p99_ms": 35.813148352463024,
+        "max_ms": 38.22455299086869
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 14,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 284,
+        "empty_delivery_updates": 12,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 15.3,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 24,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.410391257651944,
+          "mean_nees": 1.3418551164408015,
+          "mean_95_volume_mm3": 157.223864402707
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.03333333333333333,
+            "0.8": 0.2,
+            "0.9": 0.4,
+            "0.95": 0.5,
+            "0.99": 0.6333333333333333
+          },
+          "rmse_mm": 4.723113365806835,
+          "mean_nees": 12.639724945340054,
+          "mean_95_volume_mm3": 218.36803359357341
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.4166666666666667,
+            "0.9": 0.9166666666666666,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 3.097918050452559,
+          "mean_nees": 4.9317042481586,
+          "mean_95_volume_mm3": 262.9894612073351
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.0,
+            "0.8": 0.5333333333333333,
+            "0.9": 0.7333333333333333,
+            "0.95": 0.8,
+            "0.99": 1.0
+          },
+          "rmse_mm": 2.79487426324558,
+          "mean_nees": 5.262489042536047,
+          "mean_95_volume_mm3": 161.6789079277419
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.016713641370797915,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.006540775943578167,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 1.9103026452360616e-12,
+          "active_values": 16
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011531722089854535,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 9.165062707404992,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7855,
+          "physics_transitions": 7700,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "f957cf60700efb6daaaa12ec88d8ac26814a0e8c4247c43770df46a255dcf1e3"
+        },
+        "minimum_position_covariance_eigenvalue": 1.3353287648339138e-06,
+        "maximum_standard_noise_draw_error": 2.731148640577885e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 154,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 154
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 10.464194492000388
+    },
+    {
+      "condition": "S2",
+      "pipeline": "G-A",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 6.3820084712385015,
+      "duration_s": 15.400000000001812,
+      "minimum_forbidden_clearance_mm": 11.7657246668591,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 20.239609736641533,
+        "median_ms": 20.881791002466343,
+        "p95_ms": 32.77985129534498,
+        "p99_ms": 40.596817871119114,
+        "max_ms": 48.87304200383369
+      },
+      "update_timing": {
+        "count": 154,
+        "mean_ms": 18.880578467502204,
+        "median_ms": 20.81619949603919,
+        "p95_ms": 32.69956905496656,
+        "p99_ms": 40.879017069528345,
+        "max_ms": 49.171227001352236
+      },
+      "offline_compute_budget_success": true,
+      "observation_hold_updates": 14,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 284,
+        "empty_delivery_updates": 12,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 15.3,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 24,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.8333333333333334,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.439666864231303,
+          "mean_nees": 1.3807577924553516,
+          "mean_95_volume_mm3": 163.88430171186482
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.188941471931988,
+          "mean_nees": 0.5001585963069323,
+          "mean_95_volume_mm3": 411.02139384748955
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 1.0,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 0.9515158000904393,
+          "mean_nees": 0.3244525508323499,
+          "mean_95_volume_mm3": 438.61267167936194
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.8666666666666667,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.617500500457896,
+          "mean_nees": 1.0586442111917138,
+          "mean_95_volume_mm3": 454.1393398492653
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 0.016515358588083534,
+          "active_values": 0
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": 0.005738394880471185,
+          "active_values": 0
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 1.9001623191572392e-12,
+          "active_values": 16
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.011531404370481724,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 9.165062707404992,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7855,
+          "physics_transitions": 7700,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "37dfd4a23800c51da0e4c3e2b1080d112e57dee46b38860960972cb804929d74"
+        },
+        "minimum_position_covariance_eigenvalue": 1.3727438215853233e-06,
+        "maximum_standard_noise_draw_error": 2.7533531010703882e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 154,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 154
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "nominal_admission_passed": null,
+      "wall_s": 10.637370133001241
+    }
+  ],
+  "fresh_evaluation_started": false,
+  "solver_or_geometry_changes": 0,
+  "estimator_parameter_searches": 0,
+  "finished_at_utc": "2026-12-09T02:12:14.700112+00:00",
+  "wall_s": 152.0815089069947,
+  "robot_episodes_started": 12,
+  "robot_episodes_completed": 12,
+  "cases_not_started": 0,
+  "prior_estimator_integrity": {
+    "passed": true,
+    "checked_artifacts": 489,
+    "frozen_sha256": "43e1ab074bc469c98f61def3fb8cfdd799cf3a675499d4d32ffb7dec52c8a326",
+    "artifact_inventory_sha256": "caf5198c2d7953e28340ff166ae6932868eaae455851e61109ec4bf0f1165b03"
+  },
+  "frozen_input_integrity_verified": true
+}

@@ -1,0 +1,9 @@
+test_frozen_and_joint_match_at_anchor_with_spatial_map_and_latency (tests.test_information_choice.InformationChoiceChecks.test_frozen_and_joint_match_at_anchor_with_spatial_map_and_latency) ... ok
+test_future_information_changes_under_lane_and_arrives_inside_extended_horizon (tests.test_information_choice.InformationChoiceChecks.test_future_information_changes_under_lane_and_arrives_inside_extended_horizon) ... ok
+test_public_lane_numeric_symbolic_parity_and_finite_derivatives (tests.test_information_choice.InformationChoiceChecks.test_public_lane_numeric_symbolic_parity_and_finite_derivatives) ... ok
+test_realized_sensor_noise_and_public_R_use_same_variance_map (tests.test_information_choice.InformationChoiceChecks.test_realized_sensor_noise_and_public_R_use_same_variance_map) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.308s
+
+OK

@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-12-08T22:12:15.172084+00:00",
+  "before_numerical_validation": true,
+  "source_sha256": {
+    "configs/patil_nonsmooth_validation_v2.json": "7d901e732c65404a7e8e8d8d4697dfb18be57f440cc1fed7f10ca73d894c3cbe",
+    "configs/patil_2014_reconstruction_v1.json": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+    "results/patil_closed_loop_validation_v1/rotating_camera/step_01.json": "77f7e651bc9665ae31123b7b4924d364fc9af444ac4061aeae8670a0a6fcef87",
+    "results/patil_solver_safeguards_v1/planning_replay.json": "877a00113680cac306b2b08efa9a19c2d2d6d6b082a4d4ff3511c707a01028ee",
+    "perception_mpc/benchmarks/patil_mpc.py": "84536ba3d7d0299fc45d855ef03a1246a611498ba5983af7f68d56d01fd395be",
+    "perception_mpc/benchmarks/patil_nonsmooth.py": "e9ac82fd4c976a992fa3658a90a9e498eddf287c9c33ee74b7440b7fe7b5e902",
+    "perception_mpc/benchmarks/patil_geometry.py": "642eb1a9aee20809d003100cf3d507d87502d1a0bdcffb5f36900834099e5c94",
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "perception_mpc/experiments/validate_patil_nonsmooth.py": "63f5207c5960eb563446a38e7fd03948b4339f1740fa5b0dde8377d966979264",
+    "perception_mpc/experiments/validate_patil_reconstruction.py": "7ae1247d0e8eb735ff074aae4eae8d9c2f6c4fea0a28bb16dc5fed7e64506e04",
+    "perception_mpc/experiments/validate_patil_nondetection.py": "c6d705d44b97b0d2b24d4bfe0e4086fdbd014a4e4901ad8fbe91a5205f097b61",
+    "perception_mpc/analysis/audit_patil_closed_loop.py": "02a08bf734a6e1091182714cb9eda04eac1b31e6749cce82c458fa55981094c2",
+    "configs/patil_mechanism_diagnostic_v1.json": "4c158e758ae58bccf89a6b67f31c79d1cecb64cf5072a3bb34ed245110172e7d",
+    "tests/test_patil_belief.py": "450a58f01cca03a5ad06778e2e4a3f7c72b4b54afc05a73c98e57198fa0d1677",
+    "tests/test_patil_reconstruction.py": "b5657d09d79231e886ecc5e18843ed0391c30f1b5ec5996daacf338eef768754",
+    "tests/test_patil_closed_loop_audit.py": "a09c729260189de77a735bd2a3878bb19e7e644671ef3bedb2662df1951460ec",
+    "tests/test_patil_nondetection.py": "9125aa5a4f461467f2a299cb289f97d6eb897c25ae5900fcd26e154964932f2a",
+    "tests/test_patil_solver_safeguards.py": "26777954cc8df85fd62b4959a5b0359c20b30c60771875af8ec6c58b5acef9c0",
+    "tests/test_patil_nonsmooth.py": "668deb692414a58aa88bfa9edf739c518b5a3c3c60c8818f12ef3383264d7e6c",
+    "tests/fixtures/patil_fixed_failed_qp.npz": "e3e07cc5575e1de12270e40f108e4a29017914b2e4e4b582a618727f76b5af7c",
+    "tests/fixtures/patil_closed_loop_prefix.json": "980e3a5d9cad342d8f0f2a9428395480c3e1021bfbde4ec2b4565dffe0d093d8",
+    "tests/fixtures/patil_branch_representative.json": "3906955b030c7976451ea77cc38ca9bff15f398a87fbaa5a1e980037bd30a317"
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "casadi": "3.7.2"
+  }
+}

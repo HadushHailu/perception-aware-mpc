@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "tests": 146,
+  "recordings_audited": 18,
+  "paired_interface_blocks": 4,
+  "controller_comparison": "offline only",
+  "full_task_trials": 12,
+  "seed_scope": "development, reused seeds"
+}

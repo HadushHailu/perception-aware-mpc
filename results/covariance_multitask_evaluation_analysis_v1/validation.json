@@ -1,0 +1,8 @@
+{
+  "inference_unit_tests": 5,
+  "passed": 5,
+  "archive_hash_checks": 480,
+  "archive_hash_checks_passed": 480,
+  "figure_visually_inspected": true,
+  "new_episodes_run": 0
+}

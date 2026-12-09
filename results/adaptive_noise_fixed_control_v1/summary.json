@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "frozen_gaussian",
+    "trials": 4,
+    "physical_successes": 4,
+    "reliable_successes": 4,
+    "offline_budget_successes": 4,
+    "mean_xy_error_mm": 4.161426196120728,
+    "minimum_clearance_mm": 11.756417979826184,
+    "episode_weighted_optimizer_mean_ms": 19.27434872147517,
+    "worst_episode_optimizer_p95_ms": 34.40282985320664,
+    "optimizer_rejections": 0
+  }
+]

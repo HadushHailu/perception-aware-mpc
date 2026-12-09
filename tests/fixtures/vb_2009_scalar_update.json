@@ -1,0 +1,13 @@
+{
+  "source": "https://users.aalto.fi/~ssarkka/pub/vb-akf-ieee.pdf",
+  "anchors": "equation_7_and_Algorithm_1",
+  "fixture_provenance": "independent_hand_derived_rational_scalar_case_not_author_output",
+  "mean": [0.0],
+  "covariance": [[1.0]],
+  "design": [[1.0]],
+  "observed": [2.0],
+  "alpha_prior": [2.0],
+  "beta_prior": [2.0],
+  "one_iteration": {"mean": "10/9", "covariance": "4/9", "alpha": "5/2", "beta": "212/81", "used_variance": "4/5"},
+  "two_iterations": {"mean": "810/829", "covariance": "424/829", "alpha": "5/2", "beta": "1909782/687241", "used_variance": "424/405"}
+}

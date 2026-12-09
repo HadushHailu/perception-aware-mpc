@@ -1,0 +1,1 @@
+Original execution protocol described seeds 1201/1202 as fresh. The subsequent audit found prior feasibility-development use. This archive is development evidence; no original protocol, raw log or source snapshot was rewritten. Separate unused-seed evidence is in common_model_fresh_pilot_v1.

@@ -1,0 +1,110 @@
+[
+  {
+    "episode": "combined/grasp_73011/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73011/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "5b9b29c6e569b31d3eaf58f356cbf44f409125f4be34f811127cea5bde8d5ddd"
+  },
+  {
+    "episode": "combined/grasp_73011/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73011/frozen_gaussian/recording/states.npz",
+    "bytes": 6933279,
+    "sha256": "b2c0840f0809aa254b6161bb775ec277519d75e59d7731bfee792be7a226d646"
+  },
+  {
+    "episode": "combined/grasp_73011/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73011/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 7096975,
+    "sha256": "6c00f7525435484e64e9e8b68e9e59b17c14d11074959568d3dded78e7a52a78"
+  },
+  {
+    "episode": "combined/grasp_73012/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73012/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "9ca4d1609ad573a37c7c82a63212282497d565b4742bc9ff9c5b3b40a3fdacb1"
+  },
+  {
+    "episode": "combined/grasp_73012/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73012/frozen_gaussian/recording/states.npz",
+    "bytes": 6874223,
+    "sha256": "03fbd6c349f5708d277b2fc754d51344c4b99f9e9742a811face46e6a97d7da6"
+  },
+  {
+    "episode": "combined/grasp_73012/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/combined/grasp_73012/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 7089687,
+    "sha256": "6c398b622505157683356b971694eed2e353bf5416daabdca3ea2e88bb70dea1"
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/gate/combined/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/gate/combined/frozen_gaussian/recording/states.npz",
+    "bytes": 470498,
+    "sha256": "ae6bef9331355e1c789e839d00fe005fd0d4be0197118c65283a89c67b302228"
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/gate/combined/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 456458,
+    "sha256": "63f031ee40d47ae9e59da583b7add368fd83197df2d267b5961b1f7d71ca4430"
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/gate/nominal/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/gate/nominal/frozen_gaussian/recording/states.npz",
+    "bytes": 470032,
+    "sha256": "c17be1587b99e095380e0449ecf4c0f051f10274860953e84efc82d155fd8f55"
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/gate/nominal/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 467006,
+    "sha256": "fd90eb4fb02064dc54a0a225fab98d6740ad2027ccf0c7b86437dfd315596369"
+  },
+  {
+    "episode": "nominal/grasp_73011/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73011/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "5b9b29c6e569b31d3eaf58f356cbf44f409125f4be34f811127cea5bde8d5ddd"
+  },
+  {
+    "episode": "nominal/grasp_73011/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73011/frozen_gaussian/recording/states.npz",
+    "bytes": 6106398,
+    "sha256": "3c3f6efaaace7a6eed0333dbafd1964fd524f124dd29d335145f826801df6f2e"
+  },
+  {
+    "episode": "nominal/grasp_73011/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73011/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 6305876,
+    "sha256": "3dfc241dd1fa3602aa405d3d03e2c894c47a84cead3924cae7eb8ef93011763d"
+  },
+  {
+    "episode": "nominal/grasp_73012/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73012/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "9ca4d1609ad573a37c7c82a63212282497d565b4742bc9ff9c5b3b40a3fdacb1"
+  },
+  {
+    "episode": "nominal/grasp_73012/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73012/frozen_gaussian/recording/states.npz",
+    "bytes": 6044919,
+    "sha256": "8ddeab7d325a52b382772fcfec7611cffcdb252514136f5831b85c7f289c2477"
+  },
+  {
+    "episode": "nominal/grasp_73012/frozen_gaussian",
+    "path": "outputs/runs/adaptive_noise_fixed_control_v1/nominal/grasp_73012/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 6295039,
+    "sha256": "a193567f2e639404bff481e25e2c35039800b1c1007722c87313b08657bb6a0c"
+  }
+]

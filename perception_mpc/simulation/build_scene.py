@@ -4,14 +4,17 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 from perception_mpc.paths import ROOT, CONFIG_DIR
+from perception_mpc.simulation.placement_support import support_height
 
 
 def vec(values):
     return " ".join(f"{x:.8g}" for x in values)
 
 
-def build(config_path=None):
-    c = json.loads(Path(config_path or CONFIG_DIR/"scene_config.json").read_text())
+def build(config_path=None, *, config=None):
+    if config_path is not None and config is not None:
+        raise ValueError("Provide a scene path or scene dictionary, not both")
+    c = json.loads(json.dumps(config)) if config is not None else json.loads(Path(config_path or CONFIG_DIR/"scene_config.json").read_text())
     root = ET.parse(ROOT / "vendor/franka_emika_panda/panda.xml").getroot()
     root.set("model", "perception_aware_manipulation")
     root.find("compiler").set("meshdir", "../vendor/franka_emika_panda/assets")
@@ -65,13 +68,23 @@ def build(config_path=None):
         body = ET.SubElement(world, "body", name=obstacle["name"], pos=vec([*obstacle["position_xy"], z+obstacle["size"][2]/2]), mocap="true")
         ET.SubElement(body, "geom", name=obstacle["name"]+"_geom", type="box",
                       size=vec([s/2 for s in obstacle["size"]]), rgba="0.39 0.47 0.58 1")
+    support_qpos = []
+    if c.get("placement_support"):
+        support = c["placement_support"]
+        support_qpos = [*support["position_xy"], z+support["size"][2]/2, 1, 0, 0, 0]
+        base = ET.SubElement(world, "body", name="placement_support", pos=vec(support_qpos[:3]))
+        ET.SubElement(base, "freejoint", name="placement_support_free")
+        ET.SubElement(base, "geom", name="placement_support_geom", type="box",
+                      size=vec([v/2 for v in support["size"]]), mass=str(support["mass"]),
+                      rgba="0.2 0.45 0.8 1", friction="1 0.005 0.0001", condim="4")
+    target_z = support_height(c)
     target = c["target"]
-    ET.SubElement(world, "geom", name="target_region", type="box", pos=vec([*target["position_xy"], z+.0005]),
+    ET.SubElement(world, "geom", name="target_region", type="box", pos=vec([*target["position_xy"], target_z+.0005]),
                   size=vec([s/2 for s in target["size_xy"]]+[.0005]), rgba="0.18 0.72 0.38 0.5", contype="0", conaffinity="0")
-    ET.SubElement(world, "site", name="target_center", pos=vec([*target["position_xy"], z+obj["size"][2]/2]),
+    ET.SubElement(world, "site", name="target_center", pos=vec([*target["position_xy"], target_z+obj["size"][2]/2]),
                   size="0.008", rgba="0.1 0.9 0.3 1", group="4")
     key = root.find("keyframe/key")
-    key.set("qpos", vec(c["home_joints"]+[.04,.04]+obj["position_xy"]+[object_z,1,0,0,0]))
+    key.set("qpos", vec(c["home_joints"]+[.04,.04]+obj["position_xy"]+[object_z,1,0,0,0]+support_qpos))
     key.set("ctrl", vec(c["home_joints"]+[255]))
     path = ROOT / "models/scene.xml"
     path.parent.mkdir(exist_ok=True)

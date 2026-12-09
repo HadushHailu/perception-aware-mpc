@@ -1,0 +1,2672 @@
+{
+  "status": "trust_region_stalled",
+  "accepted": false,
+  "controls": [
+    [
+      0.42094973316401985,
+      -0.09506791712180424,
+      -0.029118156747547502,
+      3.2137141242686976e-12
+    ],
+    [
+      0.22008736184079358,
+      -0.17777822828777917,
+      -0.031054113802273905,
+      1.2623058598504288e-12
+    ],
+    [
+      0.1094439197871061,
+      -0.2238233701376371,
+      -0.0323816693560129,
+      2.0178971055529023e-12
+    ],
+    [
+      0.09690179641849712,
+      -0.22578468665996387,
+      -0.03238015361709746,
+      2.4156829915375237e-12
+    ],
+    [
+      0.087357328352057,
+      -0.22724875422313182,
+      -0.03237936868925262,
+      9.680130460614043e-13
+    ],
+    [
+      0.0690248919502977,
+      -0.23250291795028025,
+      -0.03239746123743879,
+      4.912324664003082e-13
+    ],
+    [
+      0.021866510322688725,
+      -0.2512272711407479,
+      -0.032577404359917114,
+      -6.527544257645396e-14
+    ],
+    [
+      -0.013626005634462318,
+      -0.2648524010638074,
+      -0.03264409014058219,
+      8.511458413541062e-14
+    ],
+    [
+      -0.041458931268297146,
+      -0.2790838090223313,
+      -0.038625573422296264,
+      7.416283271555989e-14
+    ],
+    [
+      -0.06087532736306084,
+      -0.2896761884646424,
+      -0.04348352278615408,
+      -3.010639627779855e-14
+    ],
+    [
+      -0.07280409586036374,
+      -0.2966068708638484,
+      -0.04687463946660817,
+      2.3703671422139673e-14
+    ]
+  ],
+  "stages": [
+    {
+      "stage": 0,
+      "optimized_alpha": 1.0,
+      "inner_status": "trust_region_stalled",
+      "sqp_iterations": [
+        {
+          "iteration": 0,
+          "loss": 0.4818966527752081,
+          "violation": 0.04093763177308386,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 2.1925689090893137,
+          "step_norm_inf": 0.19028651272142255,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.022659987973696453,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 2.1925689090893137,
+              "actual_reduction": 1.5495909061002076,
+              "ratio": 0.7067467296815004,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "visibility_linearization_max_error_m": 0.05762240109403914
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 1.5495909061002076,
+          "ratio": 0.7067467296815004,
+          "step_fraction": 1.0,
+          "accepted_predicted_reduction": 2.1925689090893137,
+          "accepted_step_norm_inf": 0.19028651272142255,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 1,
+          "loss": 0.4679508765806051,
+          "violation": 0.024113418990055993,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 4.270420226274093,
+          "step_norm_inf": 0.19142828434272363,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.014178406926270273,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 4.270420226274093,
+              "actual_reduction": 4.26481180998083,
+              "ratio": 0.9986866828096315,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                11
+              ],
+              "visibility_linearization_max_error_m": 0.08373293908874055
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 4.26481180998083,
+          "ratio": 0.9986866828096315,
+          "step_fraction": 1.0,
+          "accepted_predicted_reduction": 4.270420226274093,
+          "accepted_step_norm_inf": 0.19142828434272363,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 2,
+          "loss": 0.46886768078474483,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.006467528317474949,
+          "step_norm_inf": 0.24799441433406283,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.01894422903362164,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.006467528317474949,
+              "actual_reduction": -9.670654397320178e-05,
+              "ratio": -0.014952627839588327,
+              "visibility_feature_changes": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "visibility_linearization_max_error_m": 0.08049904199069734
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 0.004762647432645259,
+              "actual_reduction": 0.0038614291419692415,
+              "ratio": 0.8107736708582132,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.017000985208985228
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 0.0038614291419692415,
+          "ratio": 0.8107736708582132,
+          "step_fraction": 0.5,
+          "accepted_predicted_reduction": 0.004762647432645259,
+          "accepted_step_norm_inf": 0.12399720716703141,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 3,
+          "loss": 0.4650062516427756,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0009081151698257463,
+          "step_norm_inf": 0.09204988206172302,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.012820585153678916,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.0009081151698257463,
+              "actual_reduction": -0.001449077164940582,
+              "ratio": -1.5956975646807423,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.029735427817927373
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 0.0006359956722278505,
+              "actual_reduction": -3.368593069025261e-05,
+              "ratio": -0.0529656602414495,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.01244879606706107
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 0.0003634823579426079,
+              "actual_reduction": 0.00024281965915629034,
+              "ratio": 0.6680369868037183,
+              "visibility_feature_changes": [
+                2
+              ],
+              "visibility_linearization_max_error_m": 0.003809443468555957
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 0.00024281965915629034,
+          "ratio": 0.6680369868037183,
+          "step_fraction": 0.25,
+          "accepted_predicted_reduction": 0.0003634823579426079,
+          "accepted_step_norm_inf": 0.023012470515430754,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 4,
+          "loss": 0.4647634319836193,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0002734673873387908,
+          "step_norm_inf": 0.049305467944682706,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.012580868331633917,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.0002734673873387908,
+              "actual_reduction": 0.00012679579993096768,
+              "ratio": 0.4636596749793936,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0045272541802559
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 0.00012679579993096768,
+          "ratio": 0.4636596749793936,
+          "step_fraction": 1.0,
+          "accepted_predicted_reduction": 0.0002734673873387908,
+          "accepted_step_norm_inf": 0.049305467944682706,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 5,
+          "loss": 0.46463663618368833,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00038448561547602995,
+          "step_norm_inf": 0.061054407521484555,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.013035292116598684,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.00038448561547602995,
+              "actual_reduction": -0.0005933904859832251,
+              "ratio": -1.5433359847508232,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4
+              ],
+              "visibility_linearization_max_error_m": 0.019124889468061946
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 0.0002883358907056441,
+              "actual_reduction": -5.3131140849149716e-05,
+              "ratio": -0.1842682182891694,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4
+              ],
+              "visibility_linearization_max_error_m": 0.00729679626819275
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 0.00016819121609437985,
+              "actual_reduction": 0.00012586843009171345,
+              "ratio": 0.7483650633757405,
+              "visibility_feature_changes": [
+                2
+              ],
+              "visibility_linearization_max_error_m": 0.0013842027011759842
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 0.00012586843009171345,
+          "ratio": 0.7483650633757405,
+          "step_fraction": 0.25,
+          "accepted_predicted_reduction": 0.00016819121609437985,
+          "accepted_step_norm_inf": 0.015263601880371139,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 6,
+          "loss": 0.4645107677535966,
+          "violation": 0.0,
+          "trust_radius": 0.5,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00021552218990973074,
+          "step_norm_inf": 0.04430351718199047,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.013383729401496574,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.00021552218990973074,
+              "actual_reduction": -0.0008271018640736427,
+              "ratio": -3.8376645319911877,
+              "visibility_feature_changes": [
+                2,
+                5,
+                6
+              ],
+              "visibility_linearization_max_error_m": 0.024176662078491663
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 0.00016162103209553603,
+              "actual_reduction": -0.00030453764515225856,
+              "ratio": -1.8842698948503367,
+              "visibility_feature_changes": [
+                2,
+                5,
+                6
+              ],
+              "visibility_linearization_max_error_m": 0.011590617681425256
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 9.427550033253587e-05,
+              "actual_reduction": -8.173561699043042e-05,
+              "ratio": -0.8669868279895221,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.005291539024974691
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 5.0503996237459905e-05,
+              "actual_reduction": -6.9124398409114995e-06,
+              "ratio": -0.13686916592521828,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0021404721130549678
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 7,
+          "loss": 0.4645107677535966,
+          "violation": 0.0,
+          "trust_radius": 0.125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00021552218990973074,
+          "step_norm_inf": 0.04430351718199047,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.013383729401496574,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.00021552218990973074,
+              "actual_reduction": -0.0008271018640736427,
+              "ratio": -3.8376645319911877,
+              "visibility_feature_changes": [
+                2,
+                5,
+                6
+              ],
+              "visibility_linearization_max_error_m": 0.024176662078491663
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 0.00016162103209553603,
+              "actual_reduction": -0.00030453764515225856,
+              "ratio": -1.8842698948503367,
+              "visibility_feature_changes": [
+                2,
+                5,
+                6
+              ],
+              "visibility_linearization_max_error_m": 0.011590617681425256
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 9.427550033253587e-05,
+              "actual_reduction": -8.173561699043042e-05,
+              "ratio": -0.8669868279895221,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.005291539024974691
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 5.0503996237459905e-05,
+              "actual_reduction": -6.9124398409114995e-06,
+              "ratio": -0.13686916592521828,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0021404721130549678
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 8,
+          "loss": 0.4645107677535966,
+          "violation": 0.0,
+          "trust_radius": 0.03125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00020563521447194833,
+          "step_norm_inf": 0.03125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.013383729401496574,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.00020563521447194833,
+              "actual_reduction": -0.0006349374424929333,
+              "ratio": -3.0876882839517164,
+              "visibility_feature_changes": [
+                2,
+                5,
+                6
+              ],
+              "visibility_linearization_max_error_m": 0.02133477856932179
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 0.00014215912012051251,
+              "actual_reduction": -0.00021994450290485634,
+              "ratio": -1.5471712452806605,
+              "visibility_feature_changes": [
+                2,
+                5,
+                6
+              ],
+              "visibility_linearization_max_error_m": 0.01016768474079838
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 8.091493828139085e-05,
+              "actual_reduction": -4.929336973291676e-05,
+              "ratio": -0.6091998681565262,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0045795694069265275
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 4.291631369597907e-05,
+              "actual_reduction": 8.585161081542392e-06,
+              "ratio": 0.20004423358352783,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0017843608511647633
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 8.585161081542392e-06,
+          "ratio": 0.20004423358352783,
+          "step_fraction": 0.125,
+          "accepted_predicted_reduction": 4.291631369597907e-05,
+          "accepted_step_norm_inf": 0.00390625,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 9,
+          "loss": 0.4645021825925151,
+          "violation": 0.0,
+          "trust_radius": 0.03125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.0003314231989435017,
+          "step_norm_inf": 0.03125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.012108760554238731,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.0003314231989435017,
+              "actual_reduction": -0.0009708425483985761,
+              "ratio": -2.929313794246725,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.014538292174933345
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 0.00019976588004658408,
+              "actual_reduction": -0.0003753322311738083,
+              "ratio": -1.8788605495907675,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.007103056236135781
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 0.00010839651016694275,
+              "actual_reduction": -9.953650983529627e-05,
+              "ratio": -0.9182630481553227,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.00343811246144703
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 5.632664761938405e-05,
+              "actual_reduction": -1.8307677044915316e-06,
+              "ratio": -0.03250269245318086,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0016050496091089637
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 10,
+          "loss": 0.4645021825925151,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 0.00011747550520966005,
+          "step_norm_inf": 0.0078125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.012108760554238731,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 0.00011747550520966005,
+              "actual_reduction": -0.00022440442467308586,
+              "ratio": -1.9102231079797307,
+              "visibility_feature_changes": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0059707893979108004
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 6.356037042364305e-05,
+              "actual_reduction": -2.8291145004577523e-05,
+              "ratio": -0.44510667285308714,
+              "visibility_feature_changes": [
+                2,
+                4,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.002093775451335632
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 3.298583966649547e-05,
+              "actual_reduction": 7.43355040749849e-06,
+              "ratio": 0.22535580366168245,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0006883183568492423
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 7.43355040749849e-06,
+          "ratio": 0.22535580366168245,
+          "step_fraction": 0.25,
+          "accepted_predicted_reduction": 3.298583966649547e-05,
+          "accepted_step_norm_inf": 0.001953125,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 11,
+          "loss": 0.4644947490421076,
+          "violation": 0.0,
+          "trust_radius": 0.0078125,
+          "penalty": 100.0,
+          "predicted_reduction": 9.99922554710162e-05,
+          "step_norm_inf": 0.0078125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.013365541551120578,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 9.99922554710162e-05,
+              "actual_reduction": -0.0001592662988855187,
+              "ratio": -1.5927863426551438,
+              "visibility_feature_changes": [
+                2,
+                5,
+                6
+              ],
+              "visibility_linearization_max_error_m": 0.008641983019285699
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 5.665922856482823e-05,
+              "actual_reduction": -4.518410495096825e-05,
+              "ratio": -0.7974712345274804,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.004244182270884492
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 2.999538948974415e-05,
+              "actual_reduction": -8.366624257072353e-06,
+              "ratio": -0.27893034227586944,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.002044766393089341
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 1.5414138546704584e-05,
+              "actual_reduction": 1.20110806661744e-06,
+              "ratio": 0.07792249063923375,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0009449292510898815
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 12,
+          "loss": 0.4644947490421076,
+          "violation": 0.0,
+          "trust_radius": 0.001953125,
+          "penalty": 100.0,
+          "predicted_reduction": 3.0299964719999248e-05,
+          "step_norm_inf": 0.001953125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.013365541551120578,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 3.0299964719999248e-05,
+              "actual_reduction": -8.16258046670848e-06,
+              "ratio": -0.2693924082796319,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.002053074822690682
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 1.562565834700028e-05,
+              "actual_reduction": 1.3610238194794455e-06,
+              "ratio": 0.08710185447902914,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0009490834658907323
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 7.93174817024641e-06,
+              "actual_reduction": 1.9482780606594474e-06,
+              "ratio": 0.24563034766633568,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.000397055445860925
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 1.9482780606594474e-06,
+          "ratio": 0.24563034766633568,
+          "step_fraction": 0.25,
+          "accepted_predicted_reduction": 7.93174817024641e-06,
+          "accepted_step_norm_inf": 0.00048828125,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 13,
+          "loss": 0.4644928007640469,
+          "violation": 0.0,
+          "trust_radius": 0.001953125,
+          "penalty": 100.0,
+          "predicted_reduction": 9.142300088739734e-06,
+          "step_norm_inf": 0.001953125,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.01232191493091414,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 9.142300088739734e-06,
+              "actual_reduction": -6.9340530803874145e-06,
+              "ratio": -0.7584582668564835,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.00045882894399835897
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 4.864019916291983e-06,
+              "actual_reduction": 4.922844569099638e-06,
+              "ratio": 1.012093834692293,
+              "visibility_feature_changes": [],
+              "visibility_linearization_max_error_m": 1.2701317977079941e-08
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 4.922844569099638e-06,
+          "ratio": 1.012093834692293,
+          "step_fraction": 0.5,
+          "accepted_predicted_reduction": 4.864019916291983e-06,
+          "accepted_step_norm_inf": 0.0009765625,
+          "curvature_update": "damped_bfgs"
+        },
+        {
+          "iteration": 14,
+          "loss": 0.4644878779194778,
+          "violation": 0.0,
+          "trust_radius": 0.001953125,
+          "penalty": 100.0,
+          "predicted_reduction": 8.073336132386463e-06,
+          "step_norm_inf": 0.001953125000000001,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.012034356848203464,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 8.073336132386463e-06,
+              "actual_reduction": -1.9165710658575197e-05,
+              "ratio": -2.373951777096372,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0015068976552092856
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 4.699883693300589e-06,
+              "actual_reduction": -8.012166681392596e-06,
+              "ratio": -1.7047585013249316,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0006654160306377458
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 2.5157457534144496e-06,
+              "actual_reduction": -2.614855536486882e-06,
+              "ratio": -1.0393957866918457,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.00024466690721200516
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 1.2993238533982637e-06,
+              "actual_reduction": 3.8933238633021006e-08,
+              "ratio": 0.029964229880945117,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 3.4290309689447364e-05
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 15,
+          "loss": 0.4644878779194778,
+          "violation": 0.0,
+          "trust_radius": 0.00048828125,
+          "penalty": 100.0,
+          "predicted_reduction": 3.4746007641157762e-06,
+          "step_norm_inf": 0.0004882812500000009,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.012034356848203464,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 3.4746007641157762e-06,
+              "actual_reduction": -5.122998605333606e-06,
+              "ratio": -1.4744135954385877,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.00037555267933128846
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 1.975583824231476e-06,
+              "actual_reduction": -1.2060167978722447e-06,
+              "ratio": -0.6104609599855367,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 9.973955052625184e-05
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 1.0473627726554292e-06,
+              "actual_reduction": 1.57165820025007e-07,
+              "ratio": 0.1500586273718102,
+              "visibility_feature_changes": [],
+              "visibility_linearization_max_error_m": 2.770295637116835e-05
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 1.57165820025007e-07,
+          "ratio": 0.1500586273718102,
+          "step_fraction": 0.25,
+          "accepted_predicted_reduction": 1.0473627726554292e-06,
+          "accepted_step_norm_inf": 0.00012207031250000022,
+          "curvature_update": "damped_bfgs"
+        },
+        {
+          "iteration": 16,
+          "loss": 0.4644877207536578,
+          "violation": 0.0,
+          "trust_radius": 0.00048828125,
+          "penalty": 100.0,
+          "predicted_reduction": 1.4964417267054655e-06,
+          "step_norm_inf": 0.0004882812500000009,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.012287958906564159,
+            "physical_active_rows": 0,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 1.4964417267054655e-06,
+              "actual_reduction": -2.7248705783966543e-06,
+              "ratio": -1.8208998919026882,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.0002789433699522009
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 7.641481254081493e-07,
+              "actual_reduction": -1.0571265825487508e-06,
+              "ratio": -1.383405320773528,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.00012038523379582526
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 3.860558782144877e-07,
+              "actual_reduction": -2.3576722929519178e-07,
+              "ratio": -0.610707523443543,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 4.1106649778859105e-05
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 1.9402339298484712e-07,
+              "actual_reduction": 1.717842775805778e-07,
+              "ratio": 0.8853792057640897,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 1.4674790284351743e-06
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 1.717842775805778e-07,
+          "ratio": 0.8853792057640897,
+          "step_fraction": 0.125,
+          "accepted_predicted_reduction": 1.9402339298484712e-07,
+          "accepted_step_norm_inf": 6.103515625000011e-05,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 17,
+          "loss": 0.4644875489693802,
+          "violation": 0.0,
+          "trust_radius": 0.00048828125,
+          "penalty": 100.0,
+          "predicted_reduction": 2.431560858353751e-06,
+          "step_norm_inf": 0.0004882812500000002,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.004496405092236163,
+            "physical_active_rows": 1,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 2.431560858353751e-06,
+              "actual_reduction": -1.1318630335210855e-06,
+              "ratio": -0.465488260198182,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.000254951842005188
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 1.3111667246959803e-06,
+              "actual_reduction": -5.324817707319518e-07,
+              "ratio": -0.4061129379678379,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 0.00012674292325691298
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 6.794299362256487e-07,
+              "actual_reduction": -2.495560468829261e-07,
+              "ratio": -0.36730210662964496,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 6.263787513594639e-05
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 3.45676611582239e-07,
+              "actual_reduction": -1.1228435475851839e-07,
+              "ratio": -0.32482485362422364,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 3.058520387662665e-05
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 18,
+          "loss": 0.4644875489693802,
+          "violation": 0.0,
+          "trust_radius": 0.0001220703125,
+          "penalty": 100.0,
+          "predicted_reduction": 8.532598664423672e-07,
+          "step_norm_inf": 0.00012207031250000043,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.004496405092236163,
+            "physical_active_rows": 1,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": false,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 8.532598664423672e-07,
+              "actual_reduction": -1.1331604032882581e-07,
+              "ratio": -0.13280366836107327,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 8.178770445900344e-05
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 4.961815901040812e-07,
+              "actual_reduction": -4.357637384266866e-08,
+              "ratio": -0.08782343946603881,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 4.0160194442160474e-05
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 2.654787092720027e-07,
+              "actual_reduction": -1.0195309818605836e-08,
+              "ratio": -0.03840349324645835,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 1.9346345704992005e-05
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 1.3708633319099185e-07,
+              "actual_reduction": 6.123031415228297e-09,
+              "ratio": 0.04466551313103946,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 8.93939790318019e-06
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 19,
+          "loss": 0.4644875489693802,
+          "violation": 0.0,
+          "trust_radius": 3.0517578125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 3.135748598673154e-07,
+          "step_norm_inf": 3.0517578125000434e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.004496405092236163,
+            "physical_active_rows": 1,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 3.135748598673154e-07,
+              "actual_reduction": 1.9793879091345445e-08,
+              "ratio": 0.06312329725578426,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 2.137893410988393e-05
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 1.6431261294431957e-07,
+              "actual_reduction": 2.1138072736626157e-08,
+              "ratio": 0.1286454664547827,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 9.955694834290669e-06
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 2.1138072736626157e-08,
+          "ratio": 0.1286454664547827,
+          "step_fraction": 0.5,
+          "accepted_predicted_reduction": 1.6431261294431957e-07,
+          "accepted_step_norm_inf": 1.5258789062500217e-05,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 20,
+          "loss": 0.4644875278313075,
+          "violation": 0.0,
+          "trust_radius": 3.0517578125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 1.286966195990838e-07,
+          "step_norm_inf": 3.05175781250013e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.0008233615831782664,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 1.286966195990838e-07,
+              "actual_reduction": 1.5225212079972295e-07,
+              "ratio": 1.1830312348064722,
+              "visibility_feature_changes": [],
+              "visibility_linearization_max_error_m": 2.3628111467239557e-10
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 1.5225212079972295e-07,
+          "ratio": 1.1830312348064722,
+          "step_fraction": 1.0,
+          "accepted_predicted_reduction": 1.286966195990838e-07,
+          "accepted_step_norm_inf": 3.05175781250013e-05,
+          "curvature_update": "damped_bfgs"
+        },
+        {
+          "iteration": 21,
+          "loss": 0.4644873755791867,
+          "violation": 0.0,
+          "trust_radius": 4.57763671875e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 2.0533690810987938e-07,
+          "step_norm_inf": 4.577636718750434e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.0008221939491418646,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 2.0533690810987938e-07,
+              "actual_reduction": 1.7435912924579355e-07,
+              "ratio": 0.8491368203152787,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 2.838767189454259e-06
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 1.7435912924579355e-07,
+          "ratio": 0.8491368203152787,
+          "step_fraction": 1.0,
+          "accepted_predicted_reduction": 2.0533690810987938e-07,
+          "accepted_step_norm_inf": 4.577636718750434e-05,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 22,
+          "loss": 0.46448720122005743,
+          "violation": 0.0,
+          "trust_radius": 6.866455078125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 8.602308943227076e-07,
+          "step_norm_inf": 6.866455078125033e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.0016896505973572062,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 8.602308943227076e-07,
+              "actual_reduction": -6.728884806017632e-07,
+              "ratio": -0.7822184544203726,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 5.9971553974004296e-05
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 4.3754130403791987e-07,
+              "actual_reduction": -8.878824858671308e-08,
+              "ratio": -0.20292541016657523,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 2.8566444850250987e-05
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 2.2062711623689312e-07,
+              "actual_reduction": 2.7785368228450125e-08,
+              "ratio": 0.12593813807825982,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 1.2863850272675244e-05
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 2.7785368228450125e-08,
+          "ratio": 0.12593813807825982,
+          "step_fraction": 0.25,
+          "accepted_predicted_reduction": 2.2062711623689312e-07,
+          "accepted_step_norm_inf": 1.716613769531258e-05,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 23,
+          "loss": 0.4644871734346892,
+          "violation": 0.0,
+          "trust_radius": 6.866455078125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 2.3830960623773406e-07,
+          "step_norm_inf": 6.866455078125e-05,
+          "qp": {
+            "backend": "slsqp_qp",
+            "qrqp_status": "Failed to calculate search direction",
+            "success": true,
+            "slsqp_status": "Optimization terminated successfully",
+            "primal_violation": 1.9241217179905218e-13,
+            "stationarity_residual": 4.263256414560601e-14,
+            "complementarity": 1.6665982883563923e-14,
+            "polish_iterations": 5
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.000720847215198848,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 2.3830960623773406e-07,
+              "actual_reduction": -1.89583350240774e-07,
+              "ratio": -0.7955338151650022,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 2.6749630820757552e-05
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 1.1964216871023218e-07,
+              "actual_reduction": 3.14264336775949e-08,
+              "ratio": 0.2626702108159563,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 5.061769785642772e-06
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 3.14264336775949e-08,
+          "ratio": 0.2626702108159563,
+          "step_fraction": 0.5,
+          "accepted_predicted_reduction": 1.1964216871023218e-07,
+          "accepted_step_norm_inf": 3.4332275390625e-05,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 24,
+          "loss": 0.4644871420082555,
+          "violation": 0.0,
+          "trust_radius": 6.866455078125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 8.177305392333812e-07,
+          "step_norm_inf": 6.866455078125022e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.0010682792360061175,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 8.177305392333812e-07,
+              "actual_reduction": -9.758802138049028e-07,
+              "ratio": -1.193400719410316,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 6.728023661900069e-05
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 4.162852667424583e-07,
+              "actual_reduction": -3.9188966560743665e-07,
+              "ratio": -0.941396914366142,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 3.110927317018012e-05
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 2.0999763265243815e-07,
+              "actual_reduction": -1.0039214737300739e-07,
+              "ratio": -0.47806323388018346,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 1.3023751429321344e-05
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 1.0546256614652132e-07,
+              "actual_reduction": 4.52321733401817e-08,
+              "ratio": 0.428893160795459,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 3.980980554477994e-06
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 4.52321733401817e-08,
+          "ratio": 0.428893160795459,
+          "step_fraction": 0.125,
+          "accepted_predicted_reduction": 1.0546256614652132e-07,
+          "accepted_step_norm_inf": 8.583068847656277e-06,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 25,
+          "loss": 0.4644870967760822,
+          "violation": 0.0,
+          "trust_radius": 6.866455078125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 5.784385257136347e-07,
+          "step_norm_inf": 6.866455078125043e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.001720661937509506,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 5.784385257136347e-07,
+              "actual_reduction": -1.005550618327078e-06,
+              "ratio": -1.7383880457936371,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 6.58433239100219e-05
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 2.962804047213753e-07,
+              "actual_reduction": -4.5506894841285117e-07,
+              "ratio": -1.5359400796039888,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 3.058703462560758e-05
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 1.4990548782429131e-07,
+              "actual_reduction": -1.8024290587836944e-07,
+              "ratio": -1.2023769676106688,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 1.2958775432725918e-05
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 7.539406527804658e-08,
+              "actual_reduction": -4.293358296658667e-08,
+              "ratio": -0.5694557364462501,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 4.1446172040357366e-06
+            }
+          ],
+          "accepted": false
+        },
+        {
+          "iteration": 26,
+          "loss": 0.4644870967760822,
+          "violation": 0.0,
+          "trust_radius": 1.71661376953125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 1.500222466312542e-07,
+          "step_norm_inf": 1.716613769531597e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.001720661937509506,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 1.500222466312542e-07,
+              "actual_reduction": -1.798950541864741e-07,
+              "ratio": -1.199122518333201,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 1.2944633160761253e-05
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 7.546669729500085e-08,
+              "actual_reduction": -4.274970688555868e-08,
+              "ratio": -0.5664711510886612,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 4.13754562254866e-06
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 3.7847242140852956e-08,
+              "actual_reduction": 2.5789579416457542e-08,
+              "ratio": 0.68141238192412,
+              "visibility_feature_changes": [
+                2,
+                5
+              ],
+              "visibility_linearization_max_error_m": 4.7501652665713814e-07
+            }
+          ],
+          "accepted": true,
+          "actual_reduction": 2.5789579416457542e-08,
+          "ratio": 0.68141238192412,
+          "step_fraction": 0.25,
+          "accepted_predicted_reduction": 3.7847242140852956e-08,
+          "accepted_step_norm_inf": 4.291534423828992e-06,
+          "curvature_update": "skipped_visibility_feature_change"
+        },
+        {
+          "iteration": 27,
+          "loss": 0.46448707098650277,
+          "violation": 0.0,
+          "trust_radius": 1.71661376953125e-05,
+          "penalty": 100.0,
+          "predicted_reduction": 6.617588228473663e-08,
+          "step_norm_inf": 1.7166137695312934e-05,
+          "qp": {
+            "backend": "qrqp",
+            "qrqp_status": "success",
+            "success": true
+          },
+          "physical_stationarity": {
+            "residual_inf": 0.0006718717544434254,
+            "physical_active_rows": 2,
+            "excludes_trust_bounds": true
+          },
+          "small_model_step": true,
+          "stationary": false,
+          "line_search": [
+            {
+              "fraction": 1.0,
+              "predicted_reduction": 6.617588228473663e-08,
+              "actual_reduction": -5.366127947548094e-08,
+              "ratio": -0.8108887652542539,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 4.396684912917213e-06
+            },
+            {
+              "fraction": 0.5,
+              "predicted_reduction": 3.3213570533641163e-08,
+              "actual_reduction": -2.539748344965176e-08,
+              "ratio": -0.7646718808484414,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 2.1065987169365744e-06
+            },
+            {
+              "fraction": 0.25,
+              "predicted_reduction": 1.663819260654235e-08,
+              "actual_reduction": -1.1299940261277897e-08,
+              "ratio": -0.6791567166276592,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 9.615555193731275e-07
+            },
+            {
+              "fraction": 0.125,
+              "predicted_reduction": 8.326948138201617e-09,
+              "actual_reduction": -4.2597574356761925e-09,
+              "ratio": -0.5115628637259867,
+              "visibility_feature_changes": [
+                5
+              ],
+              "visibility_linearization_max_error_m": 3.8903389552811925e-07
+            }
+          ],
+          "accepted": false
+        }
+      ],
+      "violation": 0.0
+    }
+  ],
+  "wall_s": 2.6678348749992438,
+  "remaining_intervals": 11,
+  "final_alpha": 1.0,
+  "prediction": {
+    "loss": 0.46448707098650277,
+    "constraints": [
+      4.399684324983905,
+      1.6002651320756491,
+      3.7829059408780754,
+      1.1826131572818503,
+      1.2003156750160946,
+      3.9997348679243503,
+      1.8170940591219242,
+      1.2173868427181496,
+      4.454706165444104,
+      1.5558205750037044,
+      3.775142412427507,
+      1.1826131572821659,
+      1.1452938345558963,
+      4.044179424996296,
+      1.8248575875724926,
+      1.217386842717834,
+      4.48206714539088,
+      1.499864732469295,
+      3.7670469950885037,
+      1.1826131572826704,
+      1.1179328546091198,
+      4.100135267530705,
+      1.832953004911496,
+      1.2173868427173296,
+      4.506292594495504,
+      1.4434185608043042,
+      3.7589519566842293,
+      1.1826131572832743,
+      1.0937074055044955,
+      4.156581439195696,
+      1.8410480433157703,
+      1.2173868427167256,
+      4.5281319265835185,
+      1.3866063722485213,
+      3.7508571145119163,
+      1.1826131572835163,
+      1.0718680734164812,
+      4.213393627751478,
+      1.8491428854880834,
+      1.2173868427164836,
+      4.545388149571092,
+      1.3284806427609512,
+      3.7427577492025565,
+      1.1826131572836391,
+      1.0546118504289068,
+      4.271519357239049,
+      1.857242250797443,
+      1.2173868427163608,
+      4.550854777151765,
+      1.2656738249757642,
+      3.734613398112577,
+      1.182613157283623,
+      1.0491452228482345,
+      4.334326175024236,
+      1.8653866018874226,
+      1.217386842716377,
+      4.547448275743149,
+      1.1994607247098124,
+      3.7264523755774315,
+      1.182613157283644,
+      1.05255172425685,
+      4.400539275290187,
+      1.873547624422568,
+      1.2173868427163559,
+      4.537083542926075,
+      1.1296897724542294,
+      3.7167959822218575,
+      1.1826131572836627,
+      1.0629164570739245,
+      4.47031022754577,
+      1.8832040177781422,
+      1.2173868427163372,
+      4.5218647110853105,
+      1.0572707253380689,
+      3.705925101525319,
+      1.1826131572836551,
+      1.0781352889146896,
+      4.542729274661931,
+      1.8940748984746807,
+      1.2173868427163448,
+      4.503663687120219,
+      0.9831190076221068,
+      3.6942064416586673,
+      1.1826131572836611,
+      1.0963363128797805,
+      4.616880992377893,
+      1.9057935583413326,
+      1.2173868427163388,
+      1.467423821344127e-10,
+      1.292590340318256e-10,
+      0.029999999853257617,
+      0.029999999870740965
+    ],
+    "states": [
+      [
+        1.4944468916929003,
+        -1.1759678886438996,
+        0.9901854800649624,
+        -0.017386842718953032,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.5996843249839052,
+        -1.1997348679243507,
+        0.9829059408780756,
+        -0.017386842718149602,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.6547061654441035,
+        -1.2441794249962954,
+        0.9751424124275071,
+        -0.017386842717834024,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.68206714539088,
+        -1.3001352675307047,
+        0.9670469950885039,
+        -0.01738684271732955,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.7062925944955043,
+        -1.3565814391956956,
+        0.9589519566842295,
+        -0.01738684271672563,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.7281319265835187,
+        -1.4133936277514785,
+        0.9508571145119163,
+        -0.017386842716483625,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.745388149571093,
+        -1.4715193572390486,
+        0.9427577492025566,
+        -0.017386842716360817,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.7508547771517653,
+        -1.5343261750242356,
+        0.9346133981125774,
+        -0.017386842716377138,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.7474482757431498,
+        -1.6005392752901875,
+        0.9264523755774319,
+        -0.01738684271635586,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.7370835429260754,
+        -1.6703102275457704,
+        0.9167959822218578,
+        -0.01738684271633732,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.7218647110853103,
+        -1.742729274661931,
+        0.9059251015253192,
+        -0.017386842716344844,
+        0.45069905835113616,
+        0.5674878605439798
+      ],
+      [
+        1.7036636871202193,
+        -1.816880992377893,
+        0.8942064416586673,
+        -0.01738684271633892,
+        0.45069905835113616,
+        0.5674878605439798
+      ]
+    ],
+    "covariances": [
+      [
+        [
+          7.005988023952098e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.005988023952098e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          7.005988023952098e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          7.005988023952098e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00038918918918918674,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00038918918918918674
+        ]
+      ],
+      [
+        [
+          4.41527605925827e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.41527605925827e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.41527605925827e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          4.41527605925827e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0003061260756778582,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0003061260756778582
+        ]
+      ],
+      [
+        [
+          3.470571499130844e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.470571499130844e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.470571499130844e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          3.470571499130844e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0002512135508921785,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0002512135508921785
+        ]
+      ],
+      [
+        [
+          3.041334507396024e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.041334507396024e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.041334507396024e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          3.041334507396024e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00021297117453971645,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00021297117453971645
+        ]
+      ],
+      [
+        [
+          2.8270855313780077e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.8270855313780077e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.8270855313780077e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.8270855313780077e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00018481044546675595,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00018481044546675595
+        ]
+      ],
+      [
+        [
+          2.7151324458920744e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.7151324458920744e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.7151324458920744e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.7151324458920744e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0001632102856960987,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0001632102856960987
+        ]
+      ],
+      [
+        [
+          2.6552311997396864e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.6552311997396864e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.6552311997396864e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.6552311997396864e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00014618637152126013,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00014618637152126013
+        ]
+      ],
+      [
+        [
+          2.6227742982413764e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.6227742982413764e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.6227742982413764e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.6227742982413764e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00013252576351256327,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00013252576351256327
+        ]
+      ],
+      [
+        [
+          2.605067732809465e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.605067732809465e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.605067732809465e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.605067732809465e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00012140000635675572,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00012140000635675572
+        ]
+      ],
+      [
+        [
+          2.5953721981669057e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.5953721981669057e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.5953721981669057e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.5953721981669057e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00011228775900471026,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00011228775900471026
+        ]
+      ],
+      [
+        [
+          2.590052461570261e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.590052461570261e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.590052461570261e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.590052461570261e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00010474694168813383,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00010474694168813383
+        ]
+      ],
+      [
+        [
+          2.5871303847872613e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.5871303847872613e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.5871303847872613e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.5871303847872613e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.844561179982938e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.844561179982938e-05
+        ]
+      ]
+    ],
+    "signed_distances": [
+      -0.045350513100363365,
+      -0.11245700889324191,
+      -0.13795402201087673,
+      -0.13907446918282673,
+      -0.1401030296187866,
+      -0.14105982299474346,
+      -0.1371554093707213,
+      -0.12448767465535263,
+      -0.10384872242648557,
+      -0.06839162122662713,
+      -0.02564163540568742,
+      0.022406470704897253
+    ],
+    "visibility_features": [
+      [
+        [
+          "shadow",
+          0,
+          12
+        ]
+      ],
+      [
+        [
+          "shadow",
+          0,
+          12
+        ]
+      ],
+      [
+        [
+          "shadow",
+          0,
+          12
+        ]
+      ],
+      [
+        [
+          "shadow",
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          "shadow",
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          "shadow",
+          0,
+          12
+        ]
+      ],
+      [
+        [
+          "shadow",
+          0,
+          12
+        ]
+      ],
+      [
+        [
+          "shadow",
+          0,
+          12
+        ]
+      ],
+      [
+        [
+          "surface",
+          9
+        ]
+      ],
+      [
+        [
+          "surface",
+          9
+        ]
+      ],
+      [
+        [
+          "surface",
+          9
+        ]
+      ],
+      [
+        [
+          "surface",
+          9
+        ]
+      ]
+    ]
+  }
+}

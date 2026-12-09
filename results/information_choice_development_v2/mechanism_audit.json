@@ -1,0 +1,32 @@
+[
+  {
+    "episode": "delay/grasp_74001/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "delay/grasp_74001/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "delay/grasp_74001/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  },
+  {
+    "episode": "gate/delay/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/delay/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/delay/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  }
+]

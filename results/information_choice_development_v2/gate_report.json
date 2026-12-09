@@ -1,0 +1,134 @@
+[
+  {
+    "mode": "deterministic",
+    "scenario": "delay",
+    "passed": true,
+    "metrics": {
+      "mode": "deterministic",
+      "scenario": "delay",
+      "grasp_seed": 901,
+      "sensor_seed": 1001,
+      "physical_task_success": false,
+      "optimizer_reliability_success": false,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 5,
+      "placement_error_xy_mm": 404.53341657366303,
+      "duration_s": 1.0000000000000007,
+      "minimum_clearance_mm": 79.41267791740859,
+      "optimizer_mean_ms": 43.19811559980735,
+      "optimizer_p95_ms": 48.542495402216446,
+      "failure_reasons": [
+        "incomplete_or_timeout",
+        "placement_not_achieved",
+        "invalid_passage"
+      ],
+      "fault_exposure": {
+        "delivered_frames": 14,
+        "empty_delivery_updates": 3,
+        "maximum_delivered_age_s": 0.30000000000000004,
+        "last_arrival_time_s": 0.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 9.956257705001917,
+      "wall_s": 10.79968999200355
+    }
+  },
+  {
+    "mode": "frozen_gaussian",
+    "scenario": "delay",
+    "passed": true,
+    "metrics": {
+      "mode": "frozen_gaussian",
+      "scenario": "delay",
+      "grasp_seed": 901,
+      "sensor_seed": 1001,
+      "physical_task_success": false,
+      "optimizer_reliability_success": false,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 5,
+      "placement_error_xy_mm": 404.5349082789624,
+      "duration_s": 1.0000000000000007,
+      "minimum_clearance_mm": 79.41267791740859,
+      "optimizer_mean_ms": 74.01612899993779,
+      "optimizer_p95_ms": 89.17273080296582,
+      "failure_reasons": [
+        "incomplete_or_timeout",
+        "placement_not_achieved",
+        "invalid_passage"
+      ],
+      "fault_exposure": {
+        "delivered_frames": 14,
+        "empty_delivery_updates": 3,
+        "maximum_delivered_age_s": 0.30000000000000004,
+        "last_arrival_time_s": 0.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 12.259754694001458,
+      "wall_s": 13.2090517789984
+    }
+  },
+  {
+    "mode": "joint",
+    "scenario": "delay",
+    "passed": true,
+    "metrics": {
+      "mode": "joint",
+      "scenario": "delay",
+      "grasp_seed": 901,
+      "sensor_seed": 1001,
+      "physical_task_success": false,
+      "optimizer_reliability_success": false,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 5,
+      "placement_error_xy_mm": 404.53461850586615,
+      "duration_s": 1.0000000000000007,
+      "minimum_clearance_mm": 79.41267791740859,
+      "optimizer_mean_ms": 4581.345212399901,
+      "optimizer_p95_ms": 4774.565230999724,
+      "failure_reasons": [
+        "incomplete_or_timeout",
+        "placement_not_achieved",
+        "invalid_passage"
+      ],
+      "fault_exposure": {
+        "delivered_frames": 14,
+        "empty_delivery_updates": 3,
+        "maximum_delivered_age_s": 0.30000000000000004,
+        "last_arrival_time_s": 0.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 27.954896777999238,
+      "wall_s": 51.43697413899645
+    }
+  }
+]

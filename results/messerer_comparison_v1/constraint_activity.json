@@ -1,0 +1,14 @@
+{
+  "of_project_spectral_xy": {
+    "nodes": 3630,
+    "minimum_slack_m": -9.16969228326181e-09,
+    "active_nodes_at_1mm": 3035,
+    "active_fraction_at_1mm": 0.8360881542699724
+  },
+  "of_project_directional": {
+    "nodes": 3810,
+    "minimum_slack_m": 0.004528574891475609,
+    "active_nodes_at_1mm": 0,
+    "active_fraction_at_1mm": 0.0
+  }
+}

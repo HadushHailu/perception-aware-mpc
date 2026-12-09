@@ -1,0 +1,32 @@
+{
+  "gain_regularization": 0.0001,
+  "projection_variance_floor": 1e-08,
+  "input_variance_floor": 1e-08,
+  "input_risk_budget": 0.05,
+  "future_information_scale": 1.0,
+  "process_speed_weight": 0.5,
+  "fov_transition_width": 0.1,
+  "near_transition_m": 0.01,
+  "joint_process_floor_rad": 1e-06,
+  "jacobian_regularization": 0.0001,
+  "max_delay_steps": 6,
+  "max_iterations": 400,
+  "solver_tolerance": 1e-06,
+  "max_cpu_time_s": 20.0,
+  "gain_variable_scale": 100.0,
+  "hessian_approximation": "exact",
+  "ad_batch_size": 1,
+  "jit": true,
+  "jit_flags": [
+    "-O0"
+  ],
+  "progress_every": 5,
+  "feedback_parameterization": "task_space",
+  "task_space_gain_limit_s_inv": 20.0,
+  "max_consecutive_rejections": 3,
+  "hessian_jit_flags": [
+    "-O1",
+    "-fno-inline"
+  ],
+  "obstacle_representation": "separating_planes"
+}

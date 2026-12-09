@@ -1,0 +1,13 @@
+[
+  {
+    "mechanism": "detached subprocess",
+    "status": "did_not_start_supervisor_or_episode",
+    "receipt": "launch.json"
+  },
+  {
+    "mechanism": "persistent execution session",
+    "session_id": 88623,
+    "status": "running",
+    "receipt": "supervisor_started.json"
+  }
+]

@@ -1,0 +1,5 @@
+# Isolated optional Python 3.12 literature benchmark environment.
+numpy==1.26.4
+scipy==1.13.1
+casadi==3.7.2
+matplotlib==3.8.4

@@ -1,0 +1,31 @@
+{
+  "provenance": "saved_estimated_state_from_failed_numerical_full_replay_no_new_robot_episode",
+  "source": "results/patil_nonsmooth_validation_v1/full_replay.json",
+  "source_sha256": "81df1bfc31ccc7f243e6024d180718cbc9808ea641f479b0d6538a092f9e1e64",
+  "state_index": 5,
+  "state": [
+    1.7280021751796624,
+    -1.4130849473655187,
+    0.9505506916768428,
+    -0.017386842117058092,
+    0.45069905835113616,
+    0.5674878605439798
+  ],
+  "radius_rad": 1e-07,
+  "expected_features": [
+    [
+      [
+        "shadow",
+        0,
+        4
+      ]
+    ],
+    [
+      [
+        "shadow",
+        0,
+        12
+      ]
+    ]
+  ]
+}

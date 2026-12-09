@@ -1,0 +1,75 @@
+{
+  "study_id": "patil_closed_loop_validation_v2",
+  "frozen_sources_passed": true,
+  "source_errors": [],
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "status": "planner_qp_failure",
+      "trace_checks_passed": true,
+      "errors": [],
+      "applied_steps": 0,
+      "complete": false,
+      "reached_object": false,
+      "closed_loop_case_passed": false,
+      "final_true_tip_error_m": 0.18125361808540727,
+      "minimum_covariance_eigenvalue": 0.000225,
+      "maximum_plan_constraint_violation": 0.0,
+      "detection_frames": 0,
+      "nondetection_frames": 0,
+      "informative_negative_updates": 0,
+      "maximum_residuals": {
+        "prior_mean": 0.0,
+        "prior_covariance": 0.0,
+        "final_error_scoring": 0.0
+      },
+      "series": [
+        {
+          "time_s": 0.0,
+          "object_covariance_trace_m2": 0.0288,
+          "object_estimation_error_m": 0.09848857801796103,
+          "tip_error_m": 0.18125361808540727
+        }
+      ],
+      "accepted_plan_audits": [],
+      "accepted_plan_certificates_passed": true
+    },
+    {
+      "case_id": "rotating_camera",
+      "status": "planner_qp_failure",
+      "trace_checks_passed": true,
+      "errors": [],
+      "applied_steps": 0,
+      "complete": false,
+      "reached_object": false,
+      "closed_loop_case_passed": false,
+      "final_true_tip_error_m": 0.18125361808540727,
+      "minimum_covariance_eigenvalue": 0.000225,
+      "maximum_plan_constraint_violation": 0.0,
+      "detection_frames": 0,
+      "nondetection_frames": 0,
+      "informative_negative_updates": 0,
+      "maximum_residuals": {
+        "prior_mean": 0.0,
+        "prior_covariance": 0.0,
+        "final_error_scoring": 0.0
+      },
+      "series": [
+        {
+          "time_s": 0.0,
+          "object_covariance_trace_m2": 0.0288,
+          "object_estimation_error_m": 0.09848857801796103,
+          "tip_error_m": 0.18125361808540727
+        }
+      ],
+      "accepted_plan_audits": [],
+      "accepted_plan_certificates_passed": true
+    }
+  ],
+  "both_closed_loop_cases_passed": false,
+  "informative_nondetection_exercised": false,
+  "independent_published_comparator_admitted": false,
+  "exact_author_reproduction_established": false,
+  "additional_episodes": 0,
+  "rendering_or_replay_steps_are_new_trials": false
+}

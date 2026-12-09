@@ -1,0 +1,54 @@
+{
+  "reconstruction_id": "patil_planar_arm_reconstruction_v1",
+  "study_id": "patil_closed_loop_validation_v3",
+  "cases": [
+    {
+      "case": {
+        "id": "fixed_camera",
+        "rotating_camera": false,
+        "seed": 330001
+      },
+      "status": "planner_inner_iteration_limit",
+      "steps_applied": 0,
+      "steps_planned": 12,
+      "complete": false,
+      "final_reach_error_m": 0.18125361808540727,
+      "reached_object": false,
+      "object_detection_frames": 0,
+      "negative_observation_updates": 0,
+      "final_object_covariance_trace_m2": 0.0288,
+      "wall_s": 15.07181457799743,
+      "classification": "declared_planar_kinematic_reconstruction_not_exact_author_experiment",
+      "physical_grasp_simulated": false,
+      "performance_comparison": false
+    },
+    {
+      "case": {
+        "id": "rotating_camera",
+        "rotating_camera": true,
+        "seed": 330002
+      },
+      "status": "planner_inner_iteration_limit",
+      "steps_applied": 0,
+      "steps_planned": 12,
+      "complete": false,
+      "final_reach_error_m": 0.18125361808540727,
+      "reached_object": false,
+      "object_detection_frames": 0,
+      "negative_observation_updates": 0,
+      "final_object_covariance_trace_m2": 0.0288,
+      "wall_s": 21.036404615006177,
+      "classification": "declared_planar_kinematic_reconstruction_not_exact_author_experiment",
+      "physical_grasp_simulated": false,
+      "performance_comparison": false
+    }
+  ],
+  "wall_s": 36.264274949004175,
+  "simulation_episodes_started": 2,
+  "complete_cases": 0,
+  "reach_cases": 0,
+  "exact_author_reproduction_established": false,
+  "published_comparator_admitted": false,
+  "common_task_comparison_admitted": false,
+  "note": "Bounded engineering evidence only; no comparative conclusion or real-time claim."
+}

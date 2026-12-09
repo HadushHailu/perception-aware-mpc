@@ -1,0 +1,10 @@
+{
+  "study": "feasibility_recovery_v1",
+  "grasp_seeds": [1201,1202,1203],
+  "sensor_seeds": [1301,1302,1303],
+  "scenarios": ["nominal","combined"],
+  "methods": ["belief-grasp-directional","belief-grasp-feasible-solver","belief-grasp-feasible"],
+  "width_m": 0.14,
+  "passage_config": "configs/passage_study_config.json",
+  "feasibility_config": "configs/feasibility_config.json"
+}

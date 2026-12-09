@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-12-08T23:29:58.926496+00:00",
+  "before_value_evaluations": true,
+  "source_sha256": {
+    "configs/patil_directional_audit_v1.json": "bfbe422c55b0ac30a9a907dd75846973488a945dd3a576066befe78f9fc561c7",
+    "configs/patil_2014_reconstruction_v1.json": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+    "perception_mpc/analysis/audit_patil_directional.py": "a4868186c7bbb0939e6874af498c5cee28712a43c96dee64ba12999e2904da29",
+    "perception_mpc/analysis/audit_patil_nonsmooth.py": "bd001321af550f224d446b3d815c6ea593eaede11382d92967dea4e4bd2e06a1",
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "perception_mpc/benchmarks/patil_geometry.py": "642eb1a9aee20809d003100cf3d507d87502d1a0bdcffb5f36900834099e5c94",
+    "perception_mpc/benchmarks/patil_mpc.py": "bc839d3eebaf5099827a1e8623c44b1eaeab8acf254c2c41978b29925abe8478",
+    "perception_mpc/benchmarks/patil_nonsmooth.py": "cd8a3c034b12e07af4f525c5e1571bf620d731c5489ba372a3d14eda746bbca8",
+    "perception_mpc/benchmarks/patil_qp_certificate.py": "74972b6516e5d43d4defe5eddb3b92213991a0d57ba9c2618940ba2371e16a2f",
+    "perception_mpc/experiments/validate_patil_reconstruction.py": "ef898a3e763eaca8fcbbb7b250aec234157a9b29f5cb5f3265dab133d7dabfa5",
+    "results/patil_closed_loop_validation_v3/fixed_camera/step_00.json": "5c258fd024e4b055c61088fa7e0d9e4e92cedc48725198e8ebee1b4b40227284",
+    "results/patil_closed_loop_validation_v3/rotating_camera/step_00.json": "fa82696310674470b453e95fcf14ffe169642c322691af587bccdbbbc3ec42ca"
+  }
+}

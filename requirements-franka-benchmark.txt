@@ -1,0 +1,3 @@
+# Optional shared MuJoCo/CasADi runtime; no inherited ROS packages required.
+-r requirements-lock.txt
+casadi==3.7.2

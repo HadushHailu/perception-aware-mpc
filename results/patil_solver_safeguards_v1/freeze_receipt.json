@@ -1,0 +1,30 @@
+{
+  "timestamp_utc": "2026-12-08T21:50:51.006207+00:00",
+  "before_optimizer_replay": true,
+  "source_sha256": {
+    "configs/patil_2014_reconstruction_v1.json": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+    "results/patil_closed_loop_validation_v1/rotating_camera/step_01.json": "77f7e651bc9665ae31123b7b4924d364fc9af444ac4061aeae8670a0a6fcef87",
+    "configs/patil_solver_safeguards_v1.json": "be0b1c355eec1e3b6befe7c07c6d50b4ba48735241de3250b9eabba99d8dfab2",
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "perception_mpc/benchmarks/patil_geometry.py": "642eb1a9aee20809d003100cf3d507d87502d1a0bdcffb5f36900834099e5c94",
+    "perception_mpc/benchmarks/patil_mpc.py": "8228fa02525f1b3dc0a7a2dfbbdc48b0ffc602544fa9427f468d61e1f6bee000",
+    "perception_mpc/experiments/validate_patil_reconstruction.py": "6fc8a960bc45614a3b6609b2fb0c7e3b38efdc01f8779fb966f214b713a9324a",
+    "perception_mpc/experiments/validate_patil_solver_safeguards.py": "d13387572f538937afcec46b64d603050f107a6c827b936daa8eef918a37a280",
+    "tests/test_patil_belief.py": "450a58f01cca03a5ad06778e2e4a3f7c72b4b54afc05a73c98e57198fa0d1677",
+    "tests/test_patil_reconstruction.py": "b5657d09d79231e886ecc5e18843ed0391c30f1b5ec5996daacf338eef768754",
+    "tests/test_patil_closed_loop_audit.py": "a09c729260189de77a735bd2a3878bb19e7e644671ef3bedb2662df1951460ec",
+    "tests/test_patil_nondetection.py": "9125aa5a4f461467f2a299cb289f97d6eb897c25ae5900fcd26e154964932f2a",
+    "tests/test_patil_solver_safeguards.py": "26777954cc8df85fd62b4959a5b0359c20b30c60771875af8ec6c58b5acef9c0",
+    "tests/fixtures/patil_fixed_failed_qp.npz": "e3e07cc5575e1de12270e40f108e4a29017914b2e4e4b582a618727f76b5af7c",
+    "tests/fixtures/patil_closed_loop_prefix.json": "980e3a5d9cad342d8f0f2a9428395480c3e1021bfbde4ec2b4565dffe0d093d8",
+    "perception_mpc/experiments/validate_patil_nondetection.py": "c6d705d44b97b0d2b24d4bfe0e4086fdbd014a4e4901ad8fbe91a5205f097b61",
+    "perception_mpc/analysis/audit_patil_closed_loop.py": "02a08bf734a6e1091182714cb9eda04eac1b31e6749cce82c458fa55981094c2",
+    "configs/patil_mechanism_diagnostic_v1.json": "4c158e758ae58bccf89a6b67f31c79d1cecb64cf5072a3bb34ed245110172e7d"
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "casadi": "3.7.2"
+  }
+}

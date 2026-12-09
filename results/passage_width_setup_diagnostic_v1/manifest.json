@@ -1,0 +1,611 @@
+{
+  "settings": {
+    "study": "passage_width_v1",
+    "grasp_seeds": [
+      901,
+      902,
+      903
+    ],
+    "sensor_seeds": [
+      1001,
+      1002,
+      1003
+    ],
+    "widths_m": [
+      0.22,
+      0.18,
+      0.14
+    ],
+    "scenarios": [
+      "nominal",
+      "combined"
+    ],
+    "methods": [
+      "belief-grasp-calibrated",
+      "belief-grasp-directional"
+    ],
+    "center_xy_m": [
+      0.27,
+      0.06
+    ],
+    "wall_thickness_m": 0.04,
+    "wall_length_m": 0.1,
+    "wall_height_m": 0.4,
+    "transport_height_above_table_m": 0.31,
+    "object_center_ceiling_above_table_m": 0.34,
+    "transfer_via_xy": [
+      [
+        0.27,
+        -0.08
+      ],
+      [
+        0.27,
+        0.2
+      ]
+    ],
+    "reference_times_s": [
+      0.0,
+      2.0,
+      2.8,
+      5.2,
+      6.0,
+      9.0,
+      9.5,
+      11.5,
+      14.0
+    ],
+    "reference_phases": [
+      "lift",
+      "transfer",
+      "transfer",
+      "transfer",
+      "lower",
+      "release",
+      "retreat",
+      "settle"
+    ],
+    "control_period_s": 0.1,
+    "timeout_seconds": 18.0,
+    "placement_tolerance_xy_m": 0.01,
+    "process_force_std_n": 0.0,
+    "horizon_risk_budget": 0.05,
+    "active_constraint_tolerance_m": 0.001,
+    "motion_covariance_model": "results/motion_covariance_calibration_v1/calibrated_model.json"
+  },
+  "task": {
+    "name": "passage_width_v1",
+    "control_period": 0.1,
+    "timeout_seconds": 18.0,
+    "start_object_height_above_table": 0.14,
+    "clearance_above_obstacles": 0.1,
+    "placement_tolerance_xy_m": 0.01,
+    "placement_tolerance_z_m": 0.008,
+    "settled_linear_speed_m_s": 0.03,
+    "settled_angular_speed_rad_s": 0.15,
+    "collision_penetration_tolerance_m": 0.0005,
+    "object_mass_scale": 1.0,
+    "transport_height_above_table": 0.31,
+    "transfer_via_xy": [
+      [
+        0.27,
+        -0.08
+      ],
+      [
+        0.27,
+        0.2
+      ]
+    ],
+    "reference_times_s": [
+      0.0,
+      2.0,
+      2.8,
+      5.2,
+      6.0,
+      9.0,
+      9.5,
+      11.5,
+      14.0
+    ],
+    "reference_phases": [
+      "lift",
+      "transfer",
+      "transfer",
+      "transfer",
+      "lower",
+      "release",
+      "retreat",
+      "settle"
+    ]
+  },
+  "scenes": {
+    "0.22": {
+      "timestep": 0.002,
+      "table": {
+        "center_xy": [
+          0.2,
+          0.0
+        ],
+        "size_xy": [
+          1.6,
+          1.1
+        ],
+        "height": 0.76,
+        "thickness": 0.06
+      },
+      "robot_base_xy": [
+        -0.36,
+        0.0
+      ],
+      "home_joints": [
+        0.0,
+        -0.4,
+        0.0,
+        -2.0,
+        0.0,
+        1.6,
+        0.785398
+      ],
+      "object": {
+        "position_xy": [
+          0.18,
+          -0.12
+        ],
+        "size": [
+          0.05,
+          0.05,
+          0.06
+        ],
+        "mass": 0.15
+      },
+      "obstacles": [
+        {
+          "name": "wall_left",
+          "position_xy": [
+            0.14,
+            0.06
+          ],
+          "size": [
+            0.04,
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "name": "wall_right",
+          "position_xy": [
+            0.4,
+            0.06
+          ],
+          "size": [
+            0.04,
+            0.1,
+            0.4
+          ]
+        }
+      ],
+      "target": {
+        "position_xy": [
+          0.36,
+          0.24
+        ],
+        "size_xy": [
+          0.14,
+          0.14
+        ]
+      },
+      "lighting": {
+        "key_diffuse": [
+          0.85,
+          0.82,
+          0.78
+        ],
+        "fill_diffuse": [
+          0.4,
+          0.45,
+          0.55
+        ]
+      },
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovy": 65,
+        "near": 0.01,
+        "far": 5.0
+      },
+      "workspace": {
+        "object_center_max_z_m": 1.1
+      },
+      "passage": {
+        "center_x_m": 0.27,
+        "width_m": 0.22,
+        "entry_y_m": 0.009999999999999995,
+        "exit_y_m": 0.11,
+        "wall_top_z_m": 1.1600000000000001
+      }
+    },
+    "0.18": {
+      "timestep": 0.002,
+      "table": {
+        "center_xy": [
+          0.2,
+          0.0
+        ],
+        "size_xy": [
+          1.6,
+          1.1
+        ],
+        "height": 0.76,
+        "thickness": 0.06
+      },
+      "robot_base_xy": [
+        -0.36,
+        0.0
+      ],
+      "home_joints": [
+        0.0,
+        -0.4,
+        0.0,
+        -2.0,
+        0.0,
+        1.6,
+        0.785398
+      ],
+      "object": {
+        "position_xy": [
+          0.18,
+          -0.12
+        ],
+        "size": [
+          0.05,
+          0.05,
+          0.06
+        ],
+        "mass": 0.15
+      },
+      "obstacles": [
+        {
+          "name": "wall_left",
+          "position_xy": [
+            0.16000000000000003,
+            0.06
+          ],
+          "size": [
+            0.04,
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "name": "wall_right",
+          "position_xy": [
+            0.38,
+            0.06
+          ],
+          "size": [
+            0.04,
+            0.1,
+            0.4
+          ]
+        }
+      ],
+      "target": {
+        "position_xy": [
+          0.36,
+          0.24
+        ],
+        "size_xy": [
+          0.14,
+          0.14
+        ]
+      },
+      "lighting": {
+        "key_diffuse": [
+          0.85,
+          0.82,
+          0.78
+        ],
+        "fill_diffuse": [
+          0.4,
+          0.45,
+          0.55
+        ]
+      },
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovy": 65,
+        "near": 0.01,
+        "far": 5.0
+      },
+      "workspace": {
+        "object_center_max_z_m": 1.1
+      },
+      "passage": {
+        "center_x_m": 0.27,
+        "width_m": 0.18,
+        "entry_y_m": 0.009999999999999995,
+        "exit_y_m": 0.11,
+        "wall_top_z_m": 1.1600000000000001
+      }
+    },
+    "0.14": {
+      "timestep": 0.002,
+      "table": {
+        "center_xy": [
+          0.2,
+          0.0
+        ],
+        "size_xy": [
+          1.6,
+          1.1
+        ],
+        "height": 0.76,
+        "thickness": 0.06
+      },
+      "robot_base_xy": [
+        -0.36,
+        0.0
+      ],
+      "home_joints": [
+        0.0,
+        -0.4,
+        0.0,
+        -2.0,
+        0.0,
+        1.6,
+        0.785398
+      ],
+      "object": {
+        "position_xy": [
+          0.18,
+          -0.12
+        ],
+        "size": [
+          0.05,
+          0.05,
+          0.06
+        ],
+        "mass": 0.15
+      },
+      "obstacles": [
+        {
+          "name": "wall_left",
+          "position_xy": [
+            0.18,
+            0.06
+          ],
+          "size": [
+            0.04,
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "name": "wall_right",
+          "position_xy": [
+            0.36000000000000004,
+            0.06
+          ],
+          "size": [
+            0.04,
+            0.1,
+            0.4
+          ]
+        }
+      ],
+      "target": {
+        "position_xy": [
+          0.36,
+          0.24
+        ],
+        "size_xy": [
+          0.14,
+          0.14
+        ]
+      },
+      "lighting": {
+        "key_diffuse": [
+          0.85,
+          0.82,
+          0.78
+        ],
+        "fill_diffuse": [
+          0.4,
+          0.45,
+          0.55
+        ]
+      },
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovy": 65,
+        "near": 0.01,
+        "far": 5.0
+      },
+      "workspace": {
+        "object_center_max_z_m": 1.1
+      },
+      "passage": {
+        "center_x_m": 0.27,
+        "width_m": 0.14,
+        "entry_y_m": 0.009999999999999995,
+        "exit_y_m": 0.11,
+        "wall_top_z_m": 1.1600000000000001
+      }
+    }
+  },
+  "predictor": {
+    "study": "uncertain_grasp_prediction_v1",
+    "grasp_seeds": [
+      101,
+      102,
+      103
+    ],
+    "sensor_seeds": [
+      201,
+      202,
+      203
+    ],
+    "motion_time_scales": [
+      1.0,
+      0.8
+    ],
+    "control_period_s": 0.05,
+    "held_reference_duration_s": 8.5,
+    "prediction_horizons_s": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "grasp_prior_std_m": [
+      0.012,
+      0.012,
+      0.003
+    ],
+    "offset_diffusion_m_sqrt_s": 0.001,
+    "cv_acceleration_psd_m2_s3": 0.16,
+    "cv_velocity_prior_std_m_s": 0.1,
+    "encoder_position_std_m": 0.0005,
+    "future_motion_std_m": 0.003,
+    "localization_tolerance_m": 0.01,
+    "replay_lag_s": 1.0,
+    "camera_delay_s": 0.3,
+    "noise_std_multiplier": 4.0,
+    "noise_interval_s": [
+      4.0,
+      7.0
+    ],
+    "dropout_interval_s": [
+      5.0,
+      6.2
+    ],
+    "scenarios": [
+      "nominal",
+      "delay",
+      "noise",
+      "dropout",
+      "combined"
+    ]
+  },
+  "sensor_base": {
+    "seed": 7,
+    "cameras": [
+      "wrist_rgbd",
+      "overview"
+    ],
+    "position_std_m": 0.003,
+    "rotation_std_rad": 0.025,
+    "distance_reference_m": 0.6,
+    "distance_weight": 0.4,
+    "speed_weight": 0.3,
+    "edge_weight": 0.7,
+    "degradation_interval_s": [
+      4.0,
+      7.0
+    ],
+    "degradation_std_multiplier": 4.0,
+    "dropout_interval_s": [
+      5.0,
+      5.6
+    ],
+    "acceleration_std_m_s2": 0.4,
+    "angular_acceleration_std_rad_s2": 0.8,
+    "adaptation_rate": 0.04,
+    "adaptation_scale_bounds": [
+      0.25,
+      100.0
+    ],
+    "prediction_horizons_s": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "process_force_interval_s": [
+      3.0,
+      8.0
+    ],
+    "process_force_std_n": 0.0,
+    "process_force_seed": 91
+  },
+  "nmpc": {
+    "horizon_steps": 6,
+    "prediction_step_s": 0.1,
+    "joint_velocity_limit_rad_s": 1.5,
+    "position_weight": 600.0,
+    "orientation_weight": 8.0,
+    "joint_reference_weight": 0.2,
+    "velocity_reference_weight": 0.01,
+    "obstacle_margin_m": 0.01,
+    "max_iterations": 40,
+    "ftol": 1e-05,
+    "feasibility_tolerance": 1e-05
+  },
+  "risk": {
+    "horizon_risk_budget": 0.05,
+    "tracking_feedback_gain_s_inv": 2.0,
+    "position_process_std_m_per_sqrt_s": 0.003,
+    "initial_servo_std_m": 0.002
+  },
+  "source_sha256": {
+    "configs/belief_mpc_config.json": "5f1ed43174e157d309ff1c5769fbe692c21246628344a759870da73070ba0a61",
+    "configs/directional_comparison_config.json": "95b328cd06deb35fbee2b392737659e496ab946245ea7fcb7bbe14192df45c07",
+    "configs/dropout_pause_config.json": "993c79b8233c63c58213eb4a0cd8509f6f50421b079b8e47ca2436eabf045884",
+    "configs/grasp_mpc_study_config.json": "208aaffa182d8fe66e76170c4ba8d79fe34cc59ae0e41d5ee7862693e4f3d9fa",
+    "configs/grasp_prediction_config.json": "c9a300b33070549cd0e9b058722b68755512e770c0915ba44cb5457ad1e108f2",
+    "configs/joint_mpc_config.json": "ae665289baedd074f731c40bfce62438e21cdb0a93950bc3625678e01f760842",
+    "configs/joint_task_config.json": "afea248020dd2046ba502cf40dcb383bc10bd2cf5efd21158edf5590cc0584c9",
+    "configs/motion_calibration_config.json": "c383706993e21a1186625274b9634fc88ca905f2c3443f36400c1a601475a281",
+    "configs/nmpc_config.json": "4d790fe61a0d9731094a69abfd037fdccf57e2315261f444b0d025fc407f04b6",
+    "configs/passage_study_config.json": "57352704a182eb2c01a47065643c0cb378b933a6ee1a02956fb1d74ee75a81e7",
+    "configs/scene_config.json": "681813ecaa8d9258ee517cca53a5162c6553c7c297add085904c463420ff7818",
+    "configs/task_config.json": "3ac69c15a74ba70992ce2203b72a038d1ed47d92665bc0977f0912c1aead550c",
+    "configs/uncertainty_config.json": "4754e1e4d334a0d8ae9374be7c0e56103797a0b9fa82f6048f68ee4f7e626652",
+    "docs/PASSAGE_WIDTH_SPEC.md": "dd8f9a20c5cc49886d462dcc903ea8f40aa6c1e08d4cbdc7a1c1184cff2ac291",
+    "perception_mpc/__init__.py": "777686c65f85e0fe09ca1aa4cfb5733fa5c7118981f3f0fad1ead290c0cf881d",
+    "perception_mpc/__main__.py": "f76237d14c4211898a5a0f54256124ed6c164dee765a6a66771dbff538103786",
+    "perception_mpc/analysis/__init__.py": "6c6af342eabd070abbe651b46c48c71ea2dda64529948d5bd558162702466b68",
+    "perception_mpc/analysis/analyze_camera_tracking.py": "c8a6229ca4fcdf7595c0b226df73cff23d5f07b1772ff370639a8ef8630d47da",
+    "perception_mpc/analysis/plot_camera_failures.py": "8c7d54783b0d6029d268802d44d781ea10c1ecd3c7677c838a5e5558be6ba219",
+    "perception_mpc/analysis/plot_mpc_comparison.py": "3f33e160b206d85901710edc36c2ff047f07c2479a964856698be529c4f119f9",
+    "perception_mpc/controllers/__init__.py": "c16fcdca297d4576328c91baac3d3adc0da87c4cec7029acfadd12ee418cd261",
+    "perception_mpc/controllers/belief_mpc.py": "30063200c77b187d6ec150ccaa6c7ca26fac7037b9e33ee328c12a0df5aee466",
+    "perception_mpc/controllers/dropout_pause.py": "297e58471713914898d29f79f6f3e0506c75a37c6a631c2c815ec479e911d40d",
+    "perception_mpc/controllers/grasp_mpc.py": "b744f90412ebb71dca40044630127db3140d99ce78e252428b12773ed548e011",
+    "perception_mpc/controllers/joint_mpc.py": "829cf91ce5e25acc9cfd9c8642a8ea0e8ed7b71073b9c9409fb1343da4dc64be",
+    "perception_mpc/controllers/nmpc.py": "c227924d54f4397f11078979ac38b3e8b1fee84e4bd9cffae07c1e8b877a86a5",
+    "perception_mpc/estimation/__init__.py": "f96d2d468a8104c5b5a294b8f4128202a7df7ea17e399759cca12c8d7d885d9f",
+    "perception_mpc/estimation/delayed_covariance.py": "449593251603a888b12ee267839fbb0661fbc65ad015d15152dce0b59dd821b8",
+    "perception_mpc/estimation/delayed_estimator.py": "4ec6cd7d9257246665ce5524bd821fa24fde81902b3bdcb72a41bbed04afd2b6",
+    "perception_mpc/estimation/directional_constraints.py": "6619ff736cd9eb644305b82643b66701df26b912e60f05ea0a33026a4d902906",
+    "perception_mpc/estimation/grasp_prediction.py": "455b6ec998bffda87a293b41f31f5a301d6bc8aa4986a299c0112bad7be8c303",
+    "perception_mpc/estimation/motion_covariance.py": "2d8802a3a01cd1a7ba83fea069e7b6db825ccee9632935e8362c292aaa351574",
+    "perception_mpc/estimation/uncertainty.py": "21b23ad766cb3486bb0b99c6be7a4642f5fb9874357e5fe124a89e1ab649f5a4",
+    "perception_mpc/experiments/__init__.py": "dbcef4f8cc9c13e78c0eb1c7e0eedd983e6f2af379c66c9de64eeb2117e10c7d",
+    "perception_mpc/experiments/calibrate_motion_covariance.py": "647e19198b49bfc12381c7ed908ce641a6ac2b2efb6f9ce1e44166c98dc5ce40",
+    "perception_mpc/experiments/compare_camera_delay.py": "21820eb5588802b5c09f03204811a030fd073ecf631d37a1e7532215ebb90227",
+    "perception_mpc/experiments/compare_camera_failures.py": "3deddd904ca0c22e301a53e5c5e6a8f856e8f05ddc695822578f3f7eab8a8f1c",
+    "perception_mpc/experiments/compare_delay_covariance.py": "209ca26edcdb477a4431d95f3cfefc6ba886ad3b9acfb560c29edaca91ffdca0",
+    "perception_mpc/experiments/compare_directional_constraints.py": "aac0e6f2b38134e582c554fc487bfdbf24ca26f6fdb2dd0cd60a8cc498e50e34",
+    "perception_mpc/experiments/compare_dropout_pause.py": "abe2560ac900ff053b269cd176c7930e0d9c66740298ec888a98af3ac6a2015f",
+    "perception_mpc/experiments/compare_grasp_mpc.py": "4c747c03c13b050d03c8097f2d25ae540a2075830c66e02fc10d22b1ae9a051d",
+    "perception_mpc/experiments/compare_grasp_prediction.py": "13d56ece78a66379278ac2be3916be31e28b23eec77c2e3040f72da961095482",
+    "perception_mpc/experiments/compare_joint_mpc.py": "19e43d3333dca8dbedb7f46df77fe397517ea0aed81c8077d8edead2434c659a",
+    "perception_mpc/experiments/compare_passage_widths.py": "37dc9da56ad6aba4a7d7453c9b2336a6f7e767b422b75a253c52d97b05705923",
+    "perception_mpc/experiments/probe_joint_mpc.py": "b63e58e01f651a78510391e987e0224880e17699f47888aafc3bab0b5b19e424",
+    "perception_mpc/experiments/uncertainty_experiment.py": "104b374c9624003c647505e2d55d2ac1b516adfc8fc33cd710ac60de4e1217e0",
+    "perception_mpc/paths.py": "aa3399f40ec34c1c4f5fd1d6bcccc804e4eea2c315d99b3f08277fea8c12815c",
+    "perception_mpc/provenance.py": "9f86b11d4056f832cc916025eb3875adae6198ebe28a2e42ee9f1c51768746a3",
+    "perception_mpc/simulation/__init__.py": "933304c6ec6a5eedc937d4c3d01c8c9de527b2639c3ea14b0517eb83d5f6a804",
+    "perception_mpc/simulation/build_scene.py": "9c43e70bbbe1f97d22d5ee9f9479c835746f187bbff87c60aebd77ca28a374e3",
+    "perception_mpc/simulation/experiment.py": "14a8dabdd53a2ee3a50aa1c4bf871fcb148d99a68d9d925d74a38833873c0457",
+    "perception_mpc/simulation/passage_evaluation.py": "6b1fdd35865ccb748aa6db96698276640d1d2d6633bcaf98163c0c6fc6b4c1ef",
+    "perception_mpc/simulation/passage_scene.py": "218c16a3ec574d7b24358d196ecd2612900c583b5635ee748fa1219ea16cadf6",
+    "perception_mpc/simulation/run_scene.py": "9f64d86d2451896cb8954b6a4df80d5ff97f2e07f06f1ece249a64b32f71db51",
+    "perception_mpc/simulation/simulation_sensors.py": "596be87c8348737dea1ba40e97cae5e280af19c66d72ed1217dccc0340bb4869",
+    "requirements-lock.txt": "11d18a4329e3f325252233bfd292e69d71a98e75d60422ba094d81835356c7f6",
+    "requirements.txt": "e10d04c694011dcb683e74d4f62535c7bb2866924fee3b13fcd5e03006507749",
+    "results/motion_covariance_calibration_v1/calibrated_model.json": "31d37ed7fb59404e1f9e3c2540cf6087afd2df1d5b8f9ce410b9d34695c82283",
+    "tests/test_passage_study.py": "3c79d98bb845af90cbfd77d38ee3dc4eb5f7ff1c405ebc8d5f129ca40e3cb5d0"
+  },
+  "motion_model_sha256": "31d37ed7fb59404e1f9e3c2540cf6087afd2df1d5b8f9ce410b9d34695c82283"
+}

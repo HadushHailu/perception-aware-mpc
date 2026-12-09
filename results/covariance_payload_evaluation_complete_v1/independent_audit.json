@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "cases": 120,
+  "updates": 17400,
+  "physics_transitions": 870000,
+  "maximum_independent_NEES_difference": 0.0,
+  "validated_outage_cases": 60,
+  "negative_clearance_cases": [],
+  "early_termination_cases": [],
+  "prior_archives": {
+    "covariance_payload_evaluation_v1": {
+      "passed": true,
+      "files": 195,
+      "inventory_sha256": "7df5df69a8bd8c6562ec7b131da1af3aab27d5be51bf6a5abee4ceba086c4610"
+    },
+    "covariance_margin_check_v4": {
+      "passed": true,
+      "files": 298,
+      "inventory_sha256": "98eaff2b90339aae3a892bc9b482327e878a909e7f66b1f15988c8d80810d28d"
+    },
+    "covariance_payload_setup_validation_v3": {
+      "passed": true,
+      "files": 262,
+      "inventory_sha256": "fb614fbdfc7783d7ececff0a4d40f6b019b43ced59a6fa72934625af7a1ac63c"
+    },
+    "covariance_manipulation_evaluation_v1": {
+      "passed": true,
+      "files": 2537,
+      "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+    }
+  },
+  "frozen_preparation_sha256": "bffebbc3f632dba8d4ad6dc89c6a8e9727a75d7e0b96fa7d84ceb48e3027fe01",
+  "execution_freeze_sha256": "8df6554455ee54574f93183f0bcb98b4edc4a70d3b5bb9e8f069855ca878ae41",
+  "analysis_sha256": "25f9f2d37ef3bea83d58e7978bbdf4fc6ba894705133559562d2a9efa052f87d",
+  "scope": "Every case already independently physics-replayed during collection; final audit verifies retained bytes and recomputes scores"
+}

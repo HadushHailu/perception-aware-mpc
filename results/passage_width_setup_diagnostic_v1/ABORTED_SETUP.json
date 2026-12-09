@@ -1,0 +1,6 @@
+{
+  "status": "aborted_invalid_initial_fixture",
+  "completed_episodes": 8,
+  "reason": "Left wall intersects robot link5 at reset, before policy motion. Preserve as setup diagnostic, not a valid safety comparison.",
+  "correction_rule": "Select smallest candidate gate center x in [0.30,0.32,0.34,0.36,0.38] with at least 10 mm initial robot/wall signed distance across all predeclared widths; no controller performance used."
+}

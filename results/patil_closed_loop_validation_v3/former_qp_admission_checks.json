@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "alpha": 27,
+      "iteration_zero_based": 37,
+      "legacy_saved_trace": "results/patil_qp_capture_v1/fixed_camera/planning_replay.json",
+      "legacy_saved_trace_sha256": "09d3d9401a54c5f63cafb0d74ad36a86b26345bedb078fee864e970a0658e7eb",
+      "legacy_control_iterate_max_error": 0.0,
+      "polished_QP_admitted": true,
+      "original_SLSQP_success": false,
+      "recorded_polished_certificate_passed": true,
+      "nonlinear_trial_accepted": true,
+      "full_QP_matrices_recaptured_in_this_run": false
+    },
+    {
+      "case_id": "rotating_camera",
+      "alpha": 27,
+      "iteration_zero_based": 38,
+      "legacy_saved_trace": "results/patil_qp_capture_v1/rotating_camera/planning_replay.json",
+      "legacy_saved_trace_sha256": "566d1d2fc88822225d13ce8ebd45c45c609a616f659401c781f1fca62a8e8318",
+      "legacy_control_iterate_max_error": 0.0,
+      "polished_QP_admitted": true,
+      "original_SLSQP_success": false,
+      "recorded_polished_certificate_passed": true,
+      "nonlinear_trial_accepted": true,
+      "full_QP_matrices_recaptured_in_this_run": false
+    }
+  ],
+  "optimizer_or_plant_calls": 0,
+  "scope": "saved_trace_comparison_not_new_full_matrix_QP_audit"
+}

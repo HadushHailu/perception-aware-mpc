@@ -1,0 +1,32 @@
+[
+  {
+    "episode": "combined/grasp_73011/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "combined/grasp_73012/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "nominal/grasp_73011/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "nominal/grasp_73012/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "study": "messerer_comparison_v1",
+  "seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120
+  ],
+  "closed_loop_steps": 20,
+  "methods": [
+    "author_nominal",
+    "author_open_loop",
+    "author_output_feedback",
+    "of_project_spectral_xy",
+    "of_project_directional"
+  ],
+  "horizon_risk_budget": 0.05,
+  "violation_tolerance_m": 0.0,
+  "source_commit": "6c94ee56a0cfd0b7195c8e2d9e6c948b9a8ff87e",
+  "scope": "Original author experiment plus transferred clearance-rule variants; not a full manipulation-controller comparison."
+}

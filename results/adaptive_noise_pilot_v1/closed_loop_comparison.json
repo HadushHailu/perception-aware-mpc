@@ -1,0 +1,982 @@
+{
+  "rows": [
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "deterministic",
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.1777034897393053,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.772408491891762,
+      "optimizer_mean_ms": 15.233820928187924,
+      "optimizer_p95_ms": 21.198842204103123,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 7.682839688997774,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.0757552124273222,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.4027549084418443
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.343258065086295,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.759421613253274,
+      "optimizer_mean_ms": 19.11155224957578,
+      "optimizer_p95_ms": 30.019469400576778,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.25585638400662,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.078631180191807,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.4043038295073305
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "joint",
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.34909655453664,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.754425552897075,
+      "optimizer_mean_ms": 195.4261886571268,
+      "optimizer_p95_ms": 445.6743403530709,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 32.89969330599706,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.0789458125311997,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.4044618739302595
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.4059719130956965,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.798598054874155,
+      "optimizer_mean_ms": 18.9411523644854,
+      "optimizer_p95_ms": 30.331447602657132,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.191207146002853,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.1675775030843671,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.399823654682975
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "joint",
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.4086909651053876,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.792216720539207,
+      "optimizer_mean_ms": 197.94917230751057,
+      "optimizer_p95_ms": 444.84587665283465,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 33.54453109199676,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.1676099546997516,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.3998557443714625
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "deterministic",
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 2.3870045770451553,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.802191336832578,
+      "optimizer_mean_ms": 15.98663783541789,
+      "optimizer_p95_ms": 21.71794330097327,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 7.933862311998382,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.1656386438705784,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.3989034973376642
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.953302418881818,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.769672157711408,
+      "optimizer_mean_ms": 20.611322313925484,
+      "optimizer_p95_ms": 33.76279039875952,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 9.275308572003269,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 1.1025473185616366,
+          "coverage95": 1.0,
+          "rms_error_mm": 2.6996292479790016
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 1.2016867814441983,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.8608565858191994
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "joint",
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.9599324903725135,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.762711705156082,
+      "optimizer_mean_ms": 661.7244834213905,
+      "optimizer_p95_ms": 1630.8187977476323,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 99.05615385500278,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 1.1026276042602683,
+          "coverage95": 1.0,
+          "rms_error_mm": 2.69965466449537
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 1.2016828385514462,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.8608591957695018
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "deterministic",
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 2.7634322545649077,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.758069354810829,
+      "optimizer_mean_ms": 15.065670328424728,
+      "optimizer_p95_ms": 21.476799851734526,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.471445549999771,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 1.1019879005373387,
+          "coverage95": 1.0,
+          "rms_error_mm": 2.6994141289559686
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 1.201490775829371,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.8606704308756616
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "joint",
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.70457584692268,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.772568732486,
+      "optimizer_mean_ms": 656.5565855140449,
+      "optimizer_p95_ms": 1535.954062998279,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 98.40175170899602,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 0.8109502314876313,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.5718249791614987
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 0.35777728974296524,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.0315890471246045
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "deterministic",
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.3933000345325612,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.797906670203307,
+      "optimizer_mean_ms": 14.856826971351568,
+      "optimizer_p95_ms": 20.668585801104197,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.402671649004333,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 0.8165700054384478,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.5747950819499086
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 0.3575805779000515,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.031434934798361
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_pilot_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.69542917887687,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.777096174142354,
+      "optimizer_mean_ms": 20.462494271279347,
+      "optimizer_p95_ms": 33.288978347627555,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 9.249065673000587,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 0.8108736570562957,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.5717580422538517
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 0.35743220444236024,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.0311774414621093
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_fixed_control_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.390177854352262,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.756417979826184,
+      "optimizer_mean_ms": 18.76278746432425,
+      "optimizer_p95_ms": 30.4201681494305,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.40156665599352,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.1579278032983162,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.415622005360654
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_fixed_control_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.3899115117991676,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.794919353372402,
+      "optimizer_mean_ms": 17.77760806450845,
+      "optimizer_p95_ms": 28.84681474606623,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.048653901998478,
+      "estimation": {
+        "held_all": {
+          "samples": 90,
+          "mean_nees": 1.2138031748457938,
+          "coverage95": 1.0,
+          "rms_error_mm": 1.4016384707582639
+        },
+        "noisy_arrivals": {
+          "samples": 0,
+          "mean_nees": null,
+          "coverage95": null,
+          "rms_error_mm": null
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_fixed_control_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.085949893500562,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.757336079165071,
+      "optimizer_mean_ms": 19.87889706412846,
+      "optimizer_p95_ms": 33.76287709943423,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 9.176342594000744,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 5.237803988308591,
+          "coverage95": 0.8165137614678899,
+          "rms_error_mm": 3.813009559508883
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 13.504855013761674,
+          "coverage95": 0.4666666666666667,
+          "rms_error_mm": 5.119429069601885
+        }
+      }
+    },
+    {
+      "study": "adaptive_noise_fixed_control_v1",
+      "mode": "frozen_gaussian",
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.779665524830922,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.773024626437257,
+      "optimizer_mean_ms": 20.67810229293952,
+      "optimizer_p95_ms": 34.40282985320664,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 9.770668746998126,
+      "estimation": {
+        "held_all": {
+          "samples": 109,
+          "mean_nees": 3.5737408918084306,
+          "coverage95": 0.8532110091743119,
+          "rms_error_mm": 2.78076670781331
+        },
+        "noisy_arrivals": {
+          "samples": 30,
+          "mean_nees": 9.63064913248167,
+          "coverage95": 0.4666666666666667,
+          "rms_error_mm": 4.393304777829481
+        }
+      }
+    }
+  ],
+  "paired_gaussian_comparison": [
+    {
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "fixed": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 4.390177854352262,
+        "minimum_clearance_mm": 11.756417979826184,
+        "estimation": {
+          "held_all": {
+            "samples": 90,
+            "mean_nees": 1.1579278032983162,
+            "coverage95": 1.0,
+            "rms_error_mm": 1.415622005360654
+          },
+          "noisy_arrivals": {
+            "samples": 0,
+            "mean_nees": null,
+            "coverage95": null,
+            "rms_error_mm": null
+          }
+        }
+      },
+      "adaptive": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 4.343258065086295,
+        "minimum_clearance_mm": 11.759421613253274,
+        "estimation": {
+          "held_all": {
+            "samples": 90,
+            "mean_nees": 1.078631180191807,
+            "coverage95": 1.0,
+            "rms_error_mm": 1.4043038295073305
+          },
+          "noisy_arrivals": {
+            "samples": 0,
+            "mean_nees": null,
+            "coverage95": null,
+            "rms_error_mm": null
+          }
+        }
+      },
+      "adaptive_minus_fixed_xy_error_mm": -0.04691978926596718
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "fixed": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 3.3899115117991676,
+        "minimum_clearance_mm": 11.794919353372402,
+        "estimation": {
+          "held_all": {
+            "samples": 90,
+            "mean_nees": 1.2138031748457938,
+            "coverage95": 1.0,
+            "rms_error_mm": 1.4016384707582639
+          },
+          "noisy_arrivals": {
+            "samples": 0,
+            "mean_nees": null,
+            "coverage95": null,
+            "rms_error_mm": null
+          }
+        }
+      },
+      "adaptive": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 3.4059719130956965,
+        "minimum_clearance_mm": 11.798598054874155,
+        "estimation": {
+          "held_all": {
+            "samples": 90,
+            "mean_nees": 1.1675775030843671,
+            "coverage95": 1.0,
+            "rms_error_mm": 1.399823654682975
+          },
+          "noisy_arrivals": {
+            "samples": 0,
+            "mean_nees": null,
+            "coverage95": null,
+            "rms_error_mm": null
+          }
+        }
+      },
+      "adaptive_minus_fixed_xy_error_mm": 0.01606040129652886
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "fixed": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 4.085949893500562,
+        "minimum_clearance_mm": 11.757336079165071,
+        "estimation": {
+          "held_all": {
+            "samples": 109,
+            "mean_nees": 5.237803988308591,
+            "coverage95": 0.8165137614678899,
+            "rms_error_mm": 3.813009559508883
+          },
+          "noisy_arrivals": {
+            "samples": 30,
+            "mean_nees": 13.504855013761674,
+            "coverage95": 0.4666666666666667,
+            "rms_error_mm": 5.119429069601885
+          }
+        }
+      },
+      "adaptive": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 3.953302418881818,
+        "minimum_clearance_mm": 11.769672157711408,
+        "estimation": {
+          "held_all": {
+            "samples": 109,
+            "mean_nees": 1.1025473185616366,
+            "coverage95": 1.0,
+            "rms_error_mm": 2.6996292479790016
+          },
+          "noisy_arrivals": {
+            "samples": 30,
+            "mean_nees": 1.2016867814441983,
+            "coverage95": 1.0,
+            "rms_error_mm": 1.8608565858191994
+          }
+        }
+      },
+      "adaptive_minus_fixed_xy_error_mm": -0.13264747461874382
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "fixed": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 4.779665524830922,
+        "minimum_clearance_mm": 11.773024626437257,
+        "estimation": {
+          "held_all": {
+            "samples": 109,
+            "mean_nees": 3.5737408918084306,
+            "coverage95": 0.8532110091743119,
+            "rms_error_mm": 2.78076670781331
+          },
+          "noisy_arrivals": {
+            "samples": 30,
+            "mean_nees": 9.63064913248167,
+            "coverage95": 0.4666666666666667,
+            "rms_error_mm": 4.393304777829481
+          }
+        }
+      },
+      "adaptive": {
+        "physical_task_success": true,
+        "placement_error_xy_mm": 4.69542917887687,
+        "minimum_clearance_mm": 11.777096174142354,
+        "estimation": {
+          "held_all": {
+            "samples": 109,
+            "mean_nees": 0.8108736570562957,
+            "coverage95": 1.0,
+            "rms_error_mm": 1.5717580422538517
+          },
+          "noisy_arrivals": {
+            "samples": 30,
+            "mean_nees": 0.35743220444236024,
+            "coverage95": 1.0,
+            "rms_error_mm": 1.0311774414621093
+          }
+        }
+      },
+      "adaptive_minus_fixed_xy_error_mm": -0.08423634595405272
+    }
+  ]
+}

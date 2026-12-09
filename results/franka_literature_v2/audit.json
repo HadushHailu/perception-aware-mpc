@@ -1,0 +1,55 @@
+{
+  "episodes": 8,
+  "reports_reconstructed": true,
+  "current_and_snapshot_hashes_match": true,
+  "paired_hidden_offsets_match": true,
+  "generic_covariance_replays": [
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1801,
+      "calls": 90,
+      "replayed": 90,
+      "maximum_generic_state_covariance_difference": 1.3552527156068805e-20,
+      "maximum_mean_prediction_difference": 0.0,
+      "maximum_current_object_prior_difference": 6.098637220230962e-20,
+      "minimum_generic_augmented_covariance_eigenvalue": -1.1899013717190938e-21,
+      "unreplayable": 0
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 1802,
+      "calls": 90,
+      "replayed": 90,
+      "maximum_generic_state_covariance_difference": 1.0164395367051604e-20,
+      "maximum_mean_prediction_difference": 0.0,
+      "maximum_current_object_prior_difference": 7.115076756936123e-20,
+      "minimum_generic_augmented_covariance_eigenvalue": -1.0407553862014239e-21,
+      "unreplayable": 0
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1801,
+      "calls": 90,
+      "replayed": 90,
+      "maximum_generic_state_covariance_difference": 1.3552527156068805e-20,
+      "maximum_mean_prediction_difference": 0.0,
+      "maximum_current_object_prior_difference": 1.8634724839594607e-20,
+      "minimum_generic_augmented_covariance_eigenvalue": -8.326089829205215e-22,
+      "unreplayable": 0
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 1802,
+      "calls": 90,
+      "replayed": 90,
+      "maximum_generic_state_covariance_difference": 1.3552527156068805e-20,
+      "maximum_mean_prediction_difference": 0.0,
+      "maximum_current_object_prior_difference": 2.456395547037471e-20,
+      "minimum_generic_augmented_covariance_eigenvalue": -1.0647393693900448e-21,
+      "unreplayable": 0
+    }
+  ],
+  "full_task_admission_passed": true,
+  "admission_reference_updates": 90,
+  "unfinished_cases": 0
+}

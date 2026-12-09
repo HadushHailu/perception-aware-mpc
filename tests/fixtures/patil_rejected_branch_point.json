@@ -1,0 +1,38 @@
+{
+  "source": "results/patil_closed_loop_validation_v3/fixed_camera/step_00.json",
+  "stage_alpha": 27,
+  "iteration": 39,
+  "future_pose": 5,
+  "trial_fraction": 6.103515625e-05,
+  "center_state": [
+    1.7147146260258277,
+    -1.3819563460583748,
+    0.9446416181101112,
+    0.4,
+    0.5
+  ],
+  "rejected_trial_state": [
+    1.7147142037881264,
+    -1.3819565162226022,
+    0.9446417475103549,
+    0.4,
+    0.5
+  ],
+  "original_sampling_radius_rad": 1e-07,
+  "joint_displacement_inf_rad": 4.222377012474965e-07,
+  "expected_center_feature": [
+    [
+      "shadow",
+      0,
+      4
+    ]
+  ],
+  "expected_trial_feature": [
+    [
+      "shadow",
+      0,
+      12
+    ]
+  ],
+  "uses_evaluator_truth": false
+}

@@ -1,0 +1,11 @@
+{
+  "ready_nominal": true,
+  "independent_cases_started": 1,
+  "required_archive_free_bytes": 27285000000,
+  "current_free_bytes": 34638073856,
+  "status": "evaluation_running",
+  "reason": "Storage admission requires 27.285 GB free on the archive filesystem (30 GB recommended)",
+  "cleanup_receipt": "results/space_cleanup_20261209/summary.json",
+  "live_status": "/home/hadush/Desktop/Diagnosing_RL_Simulator_Faults/perception_mpc/outputs/covariance_multitask_evaluation_v1/STATUS.json",
+  "execution_freeze_sha256": "5488b084cdb6a82b997311fc210068583902e287008a5d8b9ba287bdfba75487"
+}

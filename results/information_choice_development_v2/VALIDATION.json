@@ -1,0 +1,9 @@
+{
+  "unique_tests_passed": 154,
+  "mechanism_tests_passed": 4,
+  "full_study_replay_audits_passed": 6,
+  "paired_interface_blocks_passed": 1,
+  "separate_initial_gate_replays_passed": 3,
+  "independent_geometry_confirmation": "convex mesh/box separating-axis intersection; agrees with signed MuJoCo contacts",
+  "admitted_for_expanded_study": false
+}

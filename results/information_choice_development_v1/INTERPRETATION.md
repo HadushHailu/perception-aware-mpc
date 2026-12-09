@@ -1,0 +1,1 @@
+Initial gate-only development run. All three retired-seed gates passed; no full tasks were run here. The subsequent full study is archived separately in information_choice_development_v2 and failed full-task admission.

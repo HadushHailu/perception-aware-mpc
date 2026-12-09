@@ -1,0 +1,27 @@
+{
+  "tests_run": 52,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "wall_s": 0.9230584660108434,
+  "test_modules": [
+    "tests.test_patil_belief",
+    "tests.test_patil_reconstruction",
+    "tests.test_patil_closed_loop_audit",
+    "tests.test_patil_nondetection",
+    "tests.test_patil_solver_safeguards",
+    "tests.test_patil_nonsmooth"
+  ],
+  "source_sha256": {
+    "tests/test_patil_belief.py": "450a58f01cca03a5ad06778e2e4a3f7c72b4b54afc05a73c98e57198fa0d1677",
+    "tests/test_patil_reconstruction.py": "b5657d09d79231e886ecc5e18843ed0391c30f1b5ec5996daacf338eef768754",
+    "tests/test_patil_closed_loop_audit.py": "a09c729260189de77a735bd2a3878bb19e7e644671ef3bedb2662df1951460ec",
+    "tests/test_patil_nondetection.py": "9125aa5a4f461467f2a299cb289f97d6eb897c25ae5900fcd26e154964932f2a",
+    "tests/test_patil_solver_safeguards.py": "26777954cc8df85fd62b4959a5b0359c20b30c60771875af8ec6c58b5acef9c0",
+    "tests/test_patil_nonsmooth.py": "ee6ac8e9dae3a7fe5fb4d9e7787e278fd4b9ea8c21f10261e6f8b50ec4ec6eb9",
+    "perception_mpc/benchmarks/patil_nonsmooth.py": "b8627123b2a7d728a7e311d8db19837e8b7b83157df0c0376e33bfb6a5ae48da",
+    "perception_mpc/benchmarks/patil_mpc.py": "84536ba3d7d0299fc45d855ef03a1246a611498ba5983af7f68d56d01fd395be",
+    "perception_mpc/benchmarks/patil_geometry.py": "642eb1a9aee20809d003100cf3d507d87502d1a0bdcffb5f36900834099e5c94",
+    "perception_mpc/experiments/validate_patil_reconstruction.py": "7ae1247d0e8eb735ff074aae4eae8d9c2f6c4fea0a28bb16dc5fed7e64506e04"
+  }
+}

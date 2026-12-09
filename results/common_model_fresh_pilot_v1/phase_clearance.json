@@ -1,0 +1,1538 @@
+[
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 90,
+        "mean_position_nees": 2.246312972636734,
+        "rms_position_error_mm": 2.030354259848892
+      },
+      "noisy_arrival_window": {
+        "samples": 0,
+        "mean_position_nees": null,
+        "rms_position_error_mm": null
+      }
+    },
+    "mode": "deterministic",
+    "scenario": "nominal",
+    "grasp_seed": 73001,
+    "sensor_seed": 83001,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.13867822807847352,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.058422975631232735,
+        "time_s": 1.0020000000000007,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.058422975631232735,
+        "time_s": 1.0020000000000007,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11874829903965756,
+        "time_s": 1.0000000000000007,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.006491376212358696,
+        "time_s": 2.865999999999906,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.006491376212358696,
+        "time_s": 2.865999999999906,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05682592901742094,
+        "time_s": 4.609999999999714,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.022088834715475736,
+        "time_s": 8.883999999999636,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.055843562582663375,
+        "time_s": 8.999999999999675,
+        "body": "link6",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10419076034280457,
+        "time_s": 6.001999999999561,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011753219211979138,
+        "time_s": 9.43399999999982,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04049172326509685,
+        "time_s": 9.499999999999842,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011760065622130389,
+        "time_s": 9.501999999999843,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.04022806777294068,
+        "time_s": 9.707999999999911,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.04315441084547216,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.04315441084547216,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 90,
+        "mean_position_nees": 2.242073517543115,
+        "rms_position_error_mm": 2.0289229123487615
+      },
+      "noisy_arrival_window": {
+        "samples": 0,
+        "mean_position_nees": null,
+        "rms_position_error_mm": null
+      }
+    },
+    "mode": "frozen_gaussian",
+    "scenario": "nominal",
+    "grasp_seed": 73001,
+    "sensor_seed": 83001,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.13867822807847352,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.05842465286407247,
+        "time_s": 1.0020000000000007,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.05842465286407247,
+        "time_s": 1.0020000000000007,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11874819884259481,
+        "time_s": 1.0000000000000007,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.006489543106067961,
+        "time_s": 2.865999999999906,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.006489543106067961,
+        "time_s": 2.865999999999906,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05682258329743173,
+        "time_s": 4.609999999999714,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.022466090453955426,
+        "time_s": 8.759999999999595,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.05573513405622686,
+        "time_s": 8.999999999999675,
+        "body": "link6",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.1041811391232542,
+        "time_s": 6.001999999999561,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011754494130065019,
+        "time_s": 9.499999999999842,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04047339783238508,
+        "time_s": 9.499999999999842,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011753586106897917,
+        "time_s": 9.501999999999843,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.040245524400469135,
+        "time_s": 9.707999999999911,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.04315551442411182,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.04315551442411182,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 90,
+        "mean_position_nees": 2.2422739017218705,
+        "rms_position_error_mm": 2.0289908587011474
+      },
+      "noisy_arrival_window": {
+        "samples": 0,
+        "mean_position_nees": null,
+        "rms_position_error_mm": null
+      }
+    },
+    "mode": "joint",
+    "scenario": "nominal",
+    "grasp_seed": 73001,
+    "sensor_seed": 83001,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.13867822807847352,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.058426358026503186,
+        "time_s": 1.0020000000000007,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.058426358026503186,
+        "time_s": 1.0020000000000007,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11874888109869458,
+        "time_s": 1.0000000000000007,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.0064881525610542765,
+        "time_s": 2.865999999999906,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.0064881525610542765,
+        "time_s": 2.865999999999906,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05682325747288819,
+        "time_s": 4.609999999999714,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.022468784684043563,
+        "time_s": 8.761999999999595,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.05572120689931741,
+        "time_s": 8.999999999999675,
+        "body": "link6",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10417287945512274,
+        "time_s": 6.001999999999561,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.01176045591923669,
+        "time_s": 9.499999999999842,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.040484568992851515,
+        "time_s": 9.499999999999842,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011761279224373311,
+        "time_s": 9.501999999999843,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.04024994925895595,
+        "time_s": 9.709999999999912,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.04318207520619362,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.04318207520619362,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 90,
+        "mean_position_nees": 1.5802179084586208,
+        "rms_position_error_mm": 1.8237433103888252
+      },
+      "noisy_arrival_window": {
+        "samples": 0,
+        "mean_position_nees": null,
+        "rms_position_error_mm": null
+      }
+    },
+    "mode": "frozen_gaussian",
+    "scenario": "nominal",
+    "grasp_seed": 73002,
+    "sensor_seed": 83002,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.1289766884178196,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.06872155352863664,
+        "time_s": 1.2000000000000008,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.06872155352863664,
+        "time_s": 1.2000000000000008,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11998384098275595,
+        "time_s": 1.2000000000000008,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.007735595547873697,
+        "time_s": 2.901999999999902,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.007735595547873697,
+        "time_s": 2.901999999999902,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05411561150561906,
+        "time_s": 4.6079999999997145,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.017136109422470125,
+        "time_s": 8.869999999999632,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.04626322003482792,
+        "time_s": 8.577999999999534,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.1034822760621163,
+        "time_s": 6.001999999999561,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011760726800343903,
+        "time_s": 9.467999999999831,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04024740441677772,
+        "time_s": 9.499999999999842,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011761640875795676,
+        "time_s": 9.501999999999843,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.04015797728019883,
+        "time_s": 9.707999999999911,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.04315722788416171,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.04315722788416171,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 90,
+        "mean_position_nees": 1.5803922215542034,
+        "rms_position_error_mm": 1.8238084491170492
+      },
+      "noisy_arrival_window": {
+        "samples": 0,
+        "mean_position_nees": null,
+        "rms_position_error_mm": null
+      }
+    },
+    "mode": "joint",
+    "scenario": "nominal",
+    "grasp_seed": 73002,
+    "sensor_seed": 83002,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.1289766884178196,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.06872327233685141,
+        "time_s": 1.2000000000000008,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.06872327233685141,
+        "time_s": 1.2000000000000008,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11998647857454622,
+        "time_s": 1.2000000000000008,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.007734448772412321,
+        "time_s": 2.901999999999902,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.007734448772412321,
+        "time_s": 2.901999999999902,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05411353994241352,
+        "time_s": 4.6079999999997145,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.017139535471154543,
+        "time_s": 8.869999999999632,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.04626032080750466,
+        "time_s": 8.577999999999534,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10347607805291201,
+        "time_s": 6.001999999999561,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.01176332645409395,
+        "time_s": 9.451999999999826,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.040246076477640204,
+        "time_s": 9.499999999999842,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011769486702429943,
+        "time_s": 9.501999999999843,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.040154574377094555,
+        "time_s": 9.707999999999911,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.043188370561756534,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.043188370561756534,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 90,
+        "mean_position_nees": 1.5791799299057874,
+        "rms_position_error_mm": 1.823355812213991
+      },
+      "noisy_arrival_window": {
+        "samples": 0,
+        "mean_position_nees": null,
+        "rms_position_error_mm": null
+      }
+    },
+    "mode": "deterministic",
+    "scenario": "nominal",
+    "grasp_seed": 73002,
+    "sensor_seed": 83002,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.1289766884178196,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.0687208633974536,
+        "time_s": 1.2000000000000008,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.0687208633974536,
+        "time_s": 1.2000000000000008,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11998826636634002,
+        "time_s": 1.2000000000000008,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.007736882206372877,
+        "time_s": 2.901999999999902,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.007736882206372877,
+        "time_s": 2.901999999999902,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05412105340825041,
+        "time_s": 4.6079999999997145,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.016585860346120862,
+        "time_s": 8.839999999999621,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.0462796899632882,
+        "time_s": 8.577999999999534,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.1034767561167025,
+        "time_s": 6.001999999999561,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011767802935408465,
+        "time_s": 9.471999999999833,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04020979319654149,
+        "time_s": 9.499999999999842,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011776945587526289,
+        "time_s": 9.501999999999843,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.04014011420725016,
+        "time_s": 9.707999999999911,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.04318829214805937,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.04318829214805937,
+        "time_s": 11.700000000000577,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 109,
+        "mean_position_nees": 12.363990383255869,
+        "rms_position_error_mm": 5.701703354231517
+      },
+      "noisy_arrival_window": {
+        "samples": 30,
+        "mean_position_nees": 33.78935666817795,
+        "rms_position_error_mm": 8.200120327937684
+      }
+    },
+    "mode": "frozen_gaussian",
+    "scenario": "combined",
+    "grasp_seed": 73001,
+    "sensor_seed": 83001,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.13867822807847352,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.05823975514226288,
+        "time_s": 1.6020000000000012,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.05823975514226288,
+        "time_s": 1.6020000000000012,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11918767416946958,
+        "time_s": 1.6000000000000012,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.006604750740330313,
+        "time_s": 3.365999999999851,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.006604750740330313,
+        "time_s": 3.365999999999851,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.059400925936300586,
+        "time_s": 5.121999999999658,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.02224957724087362,
+        "time_s": 10.60000000000021,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.05323613477143728,
+        "time_s": 10.90000000000031,
+        "body": "link6",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10150807258325924,
+        "time_s": 7.901999999999352,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011742792786559875,
+        "time_s": 11.400000000000476,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04042573368002542,
+        "time_s": 11.400000000000476,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011743086715874873,
+        "time_s": 11.402000000000477,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.0402272261166079,
+        "time_s": 11.608000000000546,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.043182071352439115,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.043182071352439115,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 109,
+        "mean_position_nees": 12.36432454863344,
+        "rms_position_error_mm": 5.701761349201604
+      },
+      "noisy_arrival_window": {
+        "samples": 30,
+        "mean_position_nees": 33.79105056669775,
+        "rms_position_error_mm": 8.200314570513768
+      }
+    },
+    "mode": "joint",
+    "scenario": "combined",
+    "grasp_seed": 73001,
+    "sensor_seed": 83001,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.13867822807847352,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.05824149271719144,
+        "time_s": 1.6020000000000012,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.05824149271719144,
+        "time_s": 1.6020000000000012,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.119187173194577,
+        "time_s": 1.6000000000000012,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.006603096422321229,
+        "time_s": 3.365999999999851,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.006603096422321229,
+        "time_s": 3.365999999999851,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05940238793203911,
+        "time_s": 5.121999999999658,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.022251055243026615,
+        "time_s": 10.60000000000021,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.05322039746038378,
+        "time_s": 10.90000000000031,
+        "body": "link6",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10150954388628533,
+        "time_s": 7.901999999999352,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011734480442791686,
+        "time_s": 11.400000000000476,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04042286304636236,
+        "time_s": 11.400000000000476,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.01173519847955673,
+        "time_s": 11.402000000000477,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.040227198619090354,
+        "time_s": 11.608000000000546,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.043157282269982264,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.043157282269982264,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 109,
+        "mean_position_nees": 12.368005080992093,
+        "rms_position_error_mm": 5.702292736893113
+      },
+      "noisy_arrival_window": {
+        "samples": 30,
+        "mean_position_nees": 33.789324294047006,
+        "rms_position_error_mm": 8.200124699586807
+      }
+    },
+    "mode": "deterministic",
+    "scenario": "combined",
+    "grasp_seed": 73001,
+    "sensor_seed": 83001,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.13867822807847352,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.05823856487893074,
+        "time_s": 1.6020000000000012,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.05823856487893074,
+        "time_s": 1.6020000000000012,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11919484996526261,
+        "time_s": 1.5980000000000012,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.0066066028428170085,
+        "time_s": 3.365999999999851,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.0066066028428170085,
+        "time_s": 3.365999999999851,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05940467313336201,
+        "time_s": 5.121999999999658,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.02190789850582131,
+        "time_s": 10.838000000000289,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.053368619571022194,
+        "time_s": 10.90000000000031,
+        "body": "link6",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10149168622434963,
+        "time_s": 7.901999999999352,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011748908531681646,
+        "time_s": 11.400000000000476,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04044526109638243,
+        "time_s": 11.400000000000476,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011748739444627843,
+        "time_s": 11.402000000000477,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.0402318486640437,
+        "time_s": 11.608000000000546,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.04315441933845456,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.04315441933845456,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 109,
+        "mean_position_nees": 13.075665663296988,
+        "rms_position_error_mm": 5.245320744985578
+      },
+      "noisy_arrival_window": {
+        "samples": 30,
+        "mean_position_nees": 37.56900066671874,
+        "rms_position_error_mm": 8.726763823164651
+      }
+    },
+    "mode": "joint",
+    "scenario": "combined",
+    "grasp_seed": 73002,
+    "sensor_seed": 83002,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.1289766884178196,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.06854796052253977,
+        "time_s": 1.5040000000000011,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.06854796052253977,
+        "time_s": 1.5040000000000011,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11986512656698628,
+        "time_s": 1.500000000000001,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.007356784612181925,
+        "time_s": 3.401999999999847,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.007356784612181925,
+        "time_s": 3.401999999999847,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05447785216352535,
+        "time_s": 5.2079999999996485,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.017175137277008697,
+        "time_s": 10.746000000000258,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.045681013076598505,
+        "time_s": 10.472000000000167,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10192908480234063,
+        "time_s": 7.901999999999352,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011781628716826977,
+        "time_s": 11.346000000000458,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.040157735452871685,
+        "time_s": 11.400000000000476,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011787556365431828,
+        "time_s": 11.402000000000477,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.040116693685843544,
+        "time_s": 11.514000000000514,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.043158977697698234,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.043158977697698234,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 109,
+        "mean_position_nees": 13.073352284904399,
+        "rms_position_error_mm": 5.244921781259094
+      },
+      "noisy_arrival_window": {
+        "samples": 30,
+        "mean_position_nees": 37.56281508880173,
+        "rms_position_error_mm": 8.72610023956831
+      }
+    },
+    "mode": "deterministic",
+    "scenario": "combined",
+    "grasp_seed": 73002,
+    "sensor_seed": 83002,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.1289766884178196,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.06854399450747492,
+        "time_s": 1.5040000000000011,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.06854399450747492,
+        "time_s": 1.5040000000000011,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11986492282392655,
+        "time_s": 1.500000000000001,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.0073597619367377284,
+        "time_s": 3.401999999999847,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.0073597619367377284,
+        "time_s": 3.401999999999847,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05448752057510558,
+        "time_s": 5.2079999999996485,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.01657897003299458,
+        "time_s": 10.756000000000261,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.04570147512726696,
+        "time_s": 10.472000000000167,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10194048609465131,
+        "time_s": 7.901999999999352,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.01177297382525,
+        "time_s": 11.390000000000473,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.0402172878667898,
+        "time_s": 11.400000000000476,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011775133513257319,
+        "time_s": 11.402000000000477,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.0401372192245852,
+        "time_s": 11.608000000000546,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.043181434487992304,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.043181434487992304,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  },
+  {
+    "estimation_diagnostics": {
+      "held_all": {
+        "samples": 109,
+        "mean_position_nees": 13.074063226559486,
+        "rms_position_error_mm": 5.2450490498985705
+      },
+      "noisy_arrival_window": {
+        "samples": 30,
+        "mean_position_nees": 37.564065511883555,
+        "rms_position_error_mm": 8.726254663395945
+      }
+    },
+    "mode": "frozen_gaussian",
+    "scenario": "combined",
+    "grasp_seed": 73002,
+    "sensor_seed": 83002,
+    "phase_minima": {
+      "initial/all_forbidden_pairs": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/robot_obstacle": {
+        "distance_m": 0.07941267791740858,
+        "time_s": 0.0,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "initial/carried_object_obstacle": {
+        "distance_m": 0.1289766884178196,
+        "time_s": 0.0,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "lift/all_forbidden_pairs": {
+        "distance_m": 0.06854572789842532,
+        "time_s": 1.5040000000000011,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/robot_obstacle": {
+        "distance_m": 0.06854572789842532,
+        "time_s": 1.5040000000000011,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lift/carried_object_obstacle": {
+        "distance_m": 0.11986387741733043,
+        "time_s": 1.500000000000001,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "transfer/all_forbidden_pairs": {
+        "distance_m": 0.007357669968667149,
+        "time_s": 3.401999999999847,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/robot_obstacle": {
+        "distance_m": 0.007357669968667149,
+        "time_s": 3.401999999999847,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "transfer/carried_object_obstacle": {
+        "distance_m": 0.05447543260365783,
+        "time_s": 5.2079999999996485,
+        "body": "object",
+        "target": "wall_right_geom"
+      },
+      "lower/all_forbidden_pairs": {
+        "distance_m": 0.017171830029820034,
+        "time_s": 10.748000000000259,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "lower/robot_obstacle": {
+        "distance_m": 0.04568418815954819,
+        "time_s": 10.472000000000167,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "lower/carried_object_obstacle": {
+        "distance_m": 0.10194451681302623,
+        "time_s": 7.901999999999352,
+        "body": "object",
+        "target": "wall_left_geom"
+      },
+      "release/all_forbidden_pairs": {
+        "distance_m": 0.011793661055689577,
+        "time_s": 11.206000000000412,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "release/robot_obstacle": {
+        "distance_m": 0.04013443792575041,
+        "time_s": 11.400000000000476,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "retreat/all_forbidden_pairs": {
+        "distance_m": 0.011796421105192079,
+        "time_s": 11.402000000000477,
+        "body": "right_finger",
+        "target": "table_top"
+      },
+      "retreat/robot_obstacle": {
+        "distance_m": 0.04010011790535941,
+        "time_s": 11.512000000000514,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/all_forbidden_pairs": {
+        "distance_m": 0.04315718851731846,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      },
+      "settle/robot_obstacle": {
+        "distance_m": 0.04315718851731846,
+        "time_s": 13.600000000001211,
+        "body": "hand",
+        "target": "wall_left_geom"
+      }
+    }
+  }
+]

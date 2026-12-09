@@ -1,0 +1,7 @@
+{
+  "changed_execution_files": [
+    "perception_mpc/simulation/experiment.py"
+  ],
+  "explanation": "Only reporting of future-noise-scale capability versus usage was corrected after execution. The deterministic graph used zero predictive covariance/information throughout. Original source and data preserved.",
+  "corrected_source_sha256": "b33110abf821dc64606e3f4da15ff92283151ea1b9fa96003a10097a1bcb3cc3"
+}

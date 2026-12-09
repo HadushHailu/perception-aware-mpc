@@ -1,0 +1,7 @@
+{
+  "source_pins_passed": true,
+  "all_repair_validation_sources_unchanged": true,
+  "existing_67_test_report": "results/patil_qp_repair_v1/targeted_tests.json",
+  "repeat_tests_required": false,
+  "numeric_limits_unchanged": true
+}

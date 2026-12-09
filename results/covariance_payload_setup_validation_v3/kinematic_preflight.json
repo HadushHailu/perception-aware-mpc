@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "samples": 701,
+  "minimum": {
+    "time_s": 9.08,
+    "group": "gripper",
+    "body": "left_finger",
+    "environment": "table",
+    "distance_m": 0.02274662349786527,
+    "distance_censored": false,
+    "geom_id": 74,
+    "target_geom_id": 1,
+    "geom_name": "geom_74",
+    "target_geom_name": "table_top",
+    "nearest_points_m": [
+      0.36545907340178774,
+      0.20525909437150025,
+      0.76,
+      0.3654590734017877,
+      0.20525909437150025,
+      0.7827466234978653
+    ]
+  },
+  "minimum_gripper_wall": {
+    "time_s": 5.8,
+    "group": "gripper",
+    "body": "hand",
+    "environment": "obstacle",
+    "distance_m": 0.057309765062855615,
+    "distance_censored": false,
+    "geom_id": 71,
+    "target_geom_id": 90,
+    "geom_name": "geom_71",
+    "target_geom_name": "wall_left_geom",
+    "nearest_points_m": [
+      0.29000000000000004,
+      0.10999999999999999,
+      1.1599999999999997,
+      0.3449714185645626,
+      0.12571388226607338,
+      1.1639530009723442
+    ]
+  },
+  "finger_endpoint_minimum_at_outage_m": 0.07261787817459793,
+  "outage_onset": {
+    "position_m": [
+      0.4052439046643948,
+      -0.010106307051934129,
+      1.1062893290661517
+    ],
+    "extent_m": [
+      0.07005356974010281,
+      0.025163999777055013,
+      0.030051949624864075
+    ],
+    "overlaps_passage": true,
+    "center_before_exit": true,
+    "below_wall_top": true,
+    "payload_protrusion_beyond_gripper_x_m": [
+      0.019175431522422348,
+      0.05768104038420757
+    ]
+  },
+  "gripper_envelope_vertices": 118,
+  "grasp_dimension_m": 0.05,
+  "object_planning_sphere_radius_m": 0.08015609770940699,
+  "robot_episodes": 0,
+  "optimizer_calls": 0,
+  "scope": "Reference geometry only; ideal held object until release then static; no dynamics or grasp validation"
+}

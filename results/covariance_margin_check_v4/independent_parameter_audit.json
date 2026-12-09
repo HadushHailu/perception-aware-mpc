@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "recorded_planes_equal_probe_planes": true,
+  "only_object_covariance_parameters_changed": true,
+  "variance_factor_exactly_four": true,
+  "signed_direction_checks_passed": true,
+  "optimizer_calls": 0
+}

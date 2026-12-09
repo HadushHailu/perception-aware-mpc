@@ -14,6 +14,25 @@ def symmetric_psd(matrix, floor=1e-12):
     return (vectors*np.maximum(values,floor))@vectors.T
 
 
+def spatial_variance_factor(position_world, settings, exp=np.exp):
+    """Public synthetic lighting lane; multiplier of variance, not std.
+
+    The same smooth map is used by the sensor, estimator and planner. It is
+    an idealized task mechanism, not an occlusion or image-inference model.
+    """
+    lane=settings.get("spatial_quality_lane")
+    if lane is None:
+        return 1.
+    axis=lane["axis"]
+    center=lane["center_m"]
+    width=lane["width_m"]
+    poor=lane["poor_variance_multiplier"]
+    if axis not in (0,1,2) or isinstance(axis,bool) or not np.isfinite(center) or not np.isfinite(width) or width<=0 or not np.isfinite(poor) or poor<1:
+        raise ValueError("Invalid public spatial quality lane")
+    offset=(position_world[axis]-center)/width
+    return 1+(poor-1)*(1-exp(-.5*offset*offset))
+
+
 def noise_shape(position_world, camera_position, camera_rotation, camera_speed, fovy, settings):
     """Predict geometric quality from a candidate pose and known camera motion."""
     relative=camera_rotation.T@(position_world-camera_position)
@@ -21,7 +40,7 @@ def noise_shape(position_world, camera_position, camera_rotation, camera_speed, 
     depth=max(-relative[2],1e-6)
     edge=np.linalg.norm(relative[:2])/max(depth*np.tan(np.deg2rad(fovy)/2),1e-6)
     factor=1+settings["distance_weight"]*(distance/settings["distance_reference_m"])**2+settings["speed_weight"]*camera_speed**2+settings["edge_weight"]*min(edge,5.)**2
-    return np.diag([settings["position_std_m"]**2]*3+[settings["rotation_std_rad"]**2]*3)*factor
+    return np.diag([settings["position_std_m"]**2]*3+[settings["rotation_std_rad"]**2]*3)*factor*spatial_variance_factor(position_world,settings)
 
 
 @dataclass(frozen=True)

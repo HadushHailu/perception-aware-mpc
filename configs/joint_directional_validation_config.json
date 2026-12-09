@@ -1,0 +1,23 @@
+{
+  "study": "joint_directional_validation_v3",
+  "scope": "Retired-seed engineering validation; not a held-out performance or SOTA comparison",
+  "grasp_seeds": [
+    901
+  ],
+  "sensor_seeds": [
+    1001
+  ],
+  "scenarios": [
+    "nominal",
+    "combined"
+  ],
+  "width_m": 0.18,
+  "gate_duration_s": 1.0,
+  "minimum_gate_joint_updates": 5,
+  "methods": [
+    "belief-grasp-directional",
+    "belief-grasp-joint-directional"
+  ],
+  "controller_config": "configs/joint_directional_config.json",
+  "passage_config": "configs/passage_study_config.json"
+}

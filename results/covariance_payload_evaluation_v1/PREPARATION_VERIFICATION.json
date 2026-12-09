@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "source_hashes_verified": 187,
+  "all_cases_pending": true,
+  "robot_episodes": 0,
+  "optimizer_calls": 0,
+  "preparation_tests_passed": 3,
+  "prior_admission": {
+    "passed": true,
+    "files": 298,
+    "inventory_sha256": "98eaff2b90339aae3a892bc9b482327e878a909e7f66b1f15988c8d80810d28d"
+  },
+  "prior_evaluation": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "preparation_report_sha256": "d04453014ed552d62cabe02edc172dcab0bda17a790652955113bc2b9e7b6798"
+}

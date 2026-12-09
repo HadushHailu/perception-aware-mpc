@@ -1,0 +1,48 @@
+{
+  "qualification_id": "covariance_estimator_qualification_v1",
+  "scope": "bounded_estimator_engineering_checks_not_confirmatory_evaluation",
+  "methods": ["F-N", "F-D", "A-P", "A-VB"],
+  "camera_names": ["wrist_rgbd", "overview"],
+  "period_s": 0.1,
+  "duration_s": 12.0,
+  "nominal_position_std_m": 0.003,
+  "adaptation": {"enabled": true, "rate": 0.2, "variance_scale_bounds": [1.0, 100.0]},
+  "vb": {
+    "source": "https://users.aalto.fi/~ssarkka/pub/vb-akf-ieee.pdf",
+    "source_anchors": "equations_7_8_and_Algorithm_1",
+    "rho_per_period": 0.9816843611112658,
+    "period_s": 0.1,
+    "iterations": 2,
+    "alpha0": 1.0,
+    "beta0": 1.0,
+    "parameters_from": "paper_illustrative_example_applied_to_nominally_whitened_channels_without_tuning",
+    "variance_convention": "inverse_expected_precision_beta_over_alpha",
+    "parameterization": "three_independent_whitened_variances_per_camera",
+    "missing_measurements": "elapsed_time_forgetting_without_likelihood_update",
+    "implementation": "independently_written_equations_with_camera_adapter_not_author_code"
+  },
+  "development_fit": {
+    "seed_base": 930000,
+    "independent_seed_blocks": 4,
+    "conditions": ["S0", "S1", "S2"],
+    "weighting": "equal_per_available_synchronized_pair",
+    "state_truth_allowed": false,
+    "regime_specific_test_refits": false
+  },
+  "nominal_sanity": {
+    "seed_base": 940000,
+    "independent_seed_blocks": 64,
+    "scored_samples": "one_final_posterior_per_seed",
+    "coverage_levels": [0.5, 0.8, 0.95],
+    "reference_filter_model_check": "F-N_exact_binomial_two_sided_p_at_least_0.01_at_each_level",
+    "other_methods_coverage_is_qualifying_performance_gate": false
+  },
+  "fault_interface_check": {"seed": 1001, "conditions": ["S1", "S2"]},
+  "fixed_nominal_covariance": true,
+  "matched_random_walk_process_model": true,
+  "world_frame_or_image_detector_errors_tested": false,
+  "maximum_parameter_searches": 0,
+  "robot_episodes": 0,
+  "MPC_calls": 0,
+  "evaluation_protocol_amended": false
+}

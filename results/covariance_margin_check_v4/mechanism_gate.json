@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "selected_stage": 2,
+  "selected_obstacle": 0,
+  "normal": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "signed_outward_position_change_m": 0.00438657701655365,
+  "minimum_gripper_plane_slacks_m": [
+    0.019742982170501418,
+    0.02217547717327096
+  ],
+  "source_state_time_s": 4.4,
+  "original_v3_isolation_gate_passed": false
+}

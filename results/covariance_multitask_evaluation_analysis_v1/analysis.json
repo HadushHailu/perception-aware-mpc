@@ -1,0 +1,2303 @@
+{
+  "verification": {
+    "episodes": 480,
+    "ordered_cases_match_freeze": true,
+    "completion_matches_report": true,
+    "physics_replay_all_passed": true,
+    "archive_sha256_all_verified": true,
+    "report_sha256": "33d2ff25a671d4477d5f455c35ecae31a73046a2c1289f193eac7ffd678c54b0",
+    "frozen_sha256": "5488b084cdb6a82b997311fc210068583902e287008a5d8b9ba287bdfba75487"
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 892000001,
+    "unit": "whole seed block",
+    "primary_confidence": 0.9833333333333333,
+    "intervals": "percentile bootstrap, finite-sample approximate; secondary descriptive"
+  },
+  "primary": {
+    "passage": {
+      "pairs": 29,
+      "mean_G_F": 0.712382445141066,
+      "mean_G_A": 0.04811912225705333,
+      "difference_A_minus_F": -0.6642633228840125,
+      "confidence": 0.9833333333333333,
+      "interval": [
+        -0.7317196969696967,
+        -0.5937121212121208
+      ],
+      "evaluable": true,
+      "all_30_missingness_bounds": [
+        -0.6737878787878787,
+        -0.6104545454545455
+      ]
+    },
+    "precision": {
+      "pairs": 30,
+      "mean_G_F": 0.6488888888888888,
+      "mean_G_A": 0.050000000000000044,
+      "difference_A_minus_F": -0.5988888888888887,
+      "confidence": 0.9833333333333333,
+      "interval": [
+        -0.6966666666666665,
+        -0.49222222222222217
+      ],
+      "evaluable": true,
+      "all_30_missingness_bounds": [
+        -0.5988888888888887,
+        -0.5988888888888887
+      ]
+    },
+    "stack": {
+      "pairs": 30,
+      "mean_G_F": 0.6488888888888888,
+      "mean_G_A": 0.050000000000000044,
+      "difference_A_minus_F": -0.5988888888888887,
+      "confidence": 0.9833333333333333,
+      "interval": [
+        -0.6966666666666665,
+        -0.49222222222222217
+      ],
+      "evaluable": true,
+      "all_30_missingness_bounds": [
+        -0.5988888888888887,
+        -0.5988888888888887
+      ]
+    }
+  },
+  "cells": [
+    {
+      "task": "passage",
+      "condition": "nominal",
+      "strict_protocol_success": {
+        "estimate": 0.0,
+        "interval95": [
+          -0.1359006725757287,
+          0.1359006725757287
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 28,
+          "both_failure": 2,
+          "first_only_success": 0,
+          "second_only_success": 0
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 29,
+        "mean_G_F": 0.050000000000000044,
+        "mean_G_A": 0.050000000000000044,
+        "difference_A_minus_F": 0.0,
+        "confidence": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 28,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 3,
+        "episodes_with_optimizer_rejections": 1,
+        "mean_command_ms": 92.30485530839267
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 28,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 3,
+        "episodes_with_optimizer_rejections": 1,
+        "mean_command_ms": 94.50143801540862
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 29,
+          "mean_G_F": 1.380916828991065,
+          "mean_G_A": 1.2709309467601202,
+          "difference_A_minus_F": -0.10998588223094498,
+          "confidence": 0.95,
+          "interval": [
+            -0.1460050631864842,
+            -0.07458792591007682
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 29,
+          "mean_G_F": 1.3258739752602597,
+          "mean_G_A": 1.3038076538960777,
+          "difference_A_minus_F": -0.022066321364181855,
+          "confidence": 0.95,
+          "interval": [
+            -0.03738224607710368,
+            -0.006363085532899563
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 29,
+          "mean_G_F": 137.23562599719708,
+          "mean_G_A": 148.98661791778017,
+          "difference_A_minus_F": 11.750991920583068,
+          "confidence": 0.95,
+          "interval": [
+            10.297292276055819,
+            13.256280583920327
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 29,
+          "mean_G_F": -16.873453832510602,
+          "mean_G_A": -16.84827384481068,
+          "difference_A_minus_F": 0.025179987699920123,
+          "confidence": 0.95,
+          "interval": [
+            0.007019338474935703,
+            0.04293168959791912
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.8432601880877744,
+          "0.8": 0.9692789968652038,
+          "0.9": 0.9962382445141066,
+          "0.95": 1.0,
+          "0.99": 1.0
+        },
+        "G-A": {
+          "0.5": 0.8633228840125393,
+          "0.8": 0.981191222570533,
+          "0.9": 0.9981191222570532,
+          "0.95": 1.0,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 29,
+        "mean_G_F": 5.6786164642002275,
+        "mean_G_A": 5.6793895056908,
+        "difference_A_minus_F": 0.0007730414905718793,
+        "confidence": 0.95,
+        "interval": [
+          -0.03008157864262694,
+          0.03290835501358096
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 12.336552156642789,
+        "mean_G_A": 12.338800852022912,
+        "difference_A_minus_F": 0.0022486953801216457,
+        "confidence": 0.95,
+        "interval": [
+          -0.0052072901255102765,
+          0.009483921573979181
+        ]
+      }
+    },
+    {
+      "task": "passage",
+      "condition": "noise_only",
+      "strict_protocol_success": {
+        "estimate": 0.0,
+        "interval95": [
+          -0.1359006725757287,
+          0.1359006725757287
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 28,
+          "both_failure": 2,
+          "first_only_success": 0,
+          "second_only_success": 0
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 29,
+        "mean_G_F": 0.7249216300940438,
+        "mean_G_A": 0.05031347962382449,
+        "difference_A_minus_F": -0.6746081504702194,
+        "confidence": 0.95,
+        "interval": [
+          -0.717207792207792,
+          -0.6331147186147185
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 28,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 3,
+        "episodes_with_optimizer_rejections": 1,
+        "mean_command_ms": 92.7271128710092
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 28,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 4,
+        "episodes_with_optimizer_rejections": 1,
+        "mean_command_ms": 96.21650379881126
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 29,
+          "mean_G_F": 23.44309165677056,
+          "mean_G_A": 1.936352320976575,
+          "difference_A_minus_F": -21.506739335793984,
+          "confidence": 0.95,
+          "interval": [
+            -24.913382231122085,
+            -18.560278064767036
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 29,
+          "mean_G_F": 5.452006121850195,
+          "mean_G_A": 2.3411837680650676,
+          "difference_A_minus_F": -3.110822353785128,
+          "confidence": 0.95,
+          "interval": [
+            -3.4426316406148474,
+            -2.8138652476612958
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 29,
+          "mean_G_F": 139.79658488118233,
+          "mean_G_A": 525.8684881525,
+          "difference_A_minus_F": 386.0719032713177,
+          "confidence": 0.95,
+          "interval": [
+            375.21677077656113,
+            396.9776964624692
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 29,
+          "mean_G_F": -5.824367771827247,
+          "mean_G_A": -15.326892990226415,
+          "difference_A_minus_F": -9.502525218399171,
+          "confidence": 0.95,
+          "interval": [
+            -11.20687776757232,
+            -8.024845243834566
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.05454545454545453,
+          "0.8": 0.1191222570532915,
+          "0.9": 0.17742946708463952,
+          "0.95": 0.22507836990595612,
+          "0.99": 0.3448275862068966
+        },
+        "G-A": {
+          "0.5": 0.7222570532915362,
+          "0.8": 0.9059561128526645,
+          "0.9": 0.9724137931034482,
+          "0.95": 0.9924764890282132,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 29,
+        "mean_G_F": 6.093802970367671,
+        "mean_G_A": 6.025932941679486,
+        "difference_A_minus_F": -0.06787002868818584,
+        "confidence": 0.95,
+        "interval": [
+          -0.23112848551849757,
+          0.09965682899520126
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 12.223531663840197,
+        "mean_G_A": 12.312907797143847,
+        "difference_A_minus_F": 0.08937613330365472,
+        "confidence": 0.95,
+        "interval": [
+          -0.010526268989896295,
+          0.2827395488450834
+        ]
+      }
+    },
+    {
+      "task": "passage",
+      "condition": "outage_only",
+      "strict_protocol_success": {
+        "estimate": 0.0,
+        "interval95": [
+          -0.1359006725757287,
+          0.1359006725757287
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 28,
+          "both_failure": 2,
+          "first_only_success": 0,
+          "second_only_success": 0
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 29,
+        "mean_G_F": 0.050000000000000044,
+        "mean_G_A": 0.050000000000000044,
+        "difference_A_minus_F": 0.0,
+        "confidence": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 28,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 3,
+        "episodes_with_optimizer_rejections": 1,
+        "mean_command_ms": 85.48734001595604
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 28,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 3,
+        "episodes_with_optimizer_rejections": 1,
+        "mean_command_ms": 87.65479118502692
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 29,
+          "mean_G_F": 1.3485746346552236,
+          "mean_G_A": 1.2418497455726465,
+          "difference_A_minus_F": -0.10672488908257734,
+          "confidence": 0.95,
+          "interval": [
+            -0.14458416846786226,
+            -0.06898182914547368
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 29,
+          "mean_G_F": 1.347142078374383,
+          "mean_G_A": 1.3258817757964552,
+          "difference_A_minus_F": -0.021260302577928127,
+          "confidence": 0.95,
+          "interval": [
+            -0.03803755598512875,
+            -0.003958102208308769
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 29,
+          "mean_G_F": 157.93509815039874,
+          "mean_G_A": 171.3839513647015,
+          "difference_A_minus_F": 13.448853214302684,
+          "confidence": 0.95,
+          "interval": [
+            11.578732026319287,
+            15.35931257309339
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 29,
+          "mean_G_F": -16.76855368537843,
+          "mean_G_A": -16.740599332129054,
+          "difference_A_minus_F": 0.02795435324937413,
+          "confidence": 0.95,
+          "interval": [
+            0.00823331842548618,
+            0.0474790314147783
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.8495297805642635,
+          "0.8": 0.9724137931034482,
+          "0.9": 0.9968652037617555,
+          "0.95": 1.0,
+          "0.99": 1.0
+        },
+        "G-A": {
+          "0.5": 0.8733542319749218,
+          "0.8": 0.9862068965517242,
+          "0.9": 0.9987460815047022,
+          "0.95": 1.0,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 29,
+        "mean_G_F": 5.713963161484705,
+        "mean_G_A": 5.706852615638322,
+        "difference_A_minus_F": -0.007110545846383322,
+        "confidence": 0.95,
+        "interval": [
+          -0.030319140400242504,
+          0.015691507840184228
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 12.338143318391221,
+        "mean_G_A": 12.337531360228756,
+        "difference_A_minus_F": -0.0006119581624699203,
+        "confidence": 0.95,
+        "interval": [
+          -0.004883751264148406,
+          0.0034062917144857914
+        ]
+      }
+    },
+    {
+      "task": "passage",
+      "condition": "combined",
+      "strict_protocol_success": {
+        "estimate": 0.0,
+        "interval95": [
+          -0.1359006725757287,
+          0.1359006725757287
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 27,
+          "both_failure": 3,
+          "first_only_success": 0,
+          "second_only_success": 0
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 29,
+        "mean_G_F": 0.712382445141066,
+        "mean_G_A": 0.04811912225705333,
+        "difference_A_minus_F": -0.6642633228840125,
+        "confidence": 0.9833333333333333,
+        "interval": [
+          -0.7317196969696967,
+          -0.5937121212121208
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 27,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 5,
+        "episodes_with_optimizer_rejections": 2,
+        "mean_command_ms": 88.40319560993947
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 27,
+        "completed": 29,
+        "recorded_collision": 0,
+        "optimizer_rejections": 5,
+        "episodes_with_optimizer_rejections": 2,
+        "mean_command_ms": 91.16306562502112
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 29,
+          "mean_G_F": 22.383216785692895,
+          "mean_G_A": 1.8222318253476981,
+          "difference_A_minus_F": -20.560984960345188,
+          "confidence": 0.95,
+          "interval": [
+            -23.797048705503933,
+            -17.598162309866073
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 29,
+          "mean_G_F": 5.521473064056606,
+          "mean_G_A": 2.2764036371773555,
+          "difference_A_minus_F": -3.2450694268792497,
+          "confidence": 0.95,
+          "interval": [
+            -3.6239652823941118,
+            -2.9108765992426724
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 29,
+          "mean_G_F": 160.86457936119575,
+          "mean_G_A": 568.7309929168007,
+          "difference_A_minus_F": 407.86641355560494,
+          "confidence": 0.95,
+          "interval": [
+            396.38648623647373,
+            418.9298943549918
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 29,
+          "mean_G_F": -6.233157880442822,
+          "mean_G_A": -15.325626416597414,
+          "difference_A_minus_F": -9.092468536154591,
+          "confidence": 0.95,
+          "interval": [
+            -10.709100711608466,
+            -7.608655347971418
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.05517241379310344,
+          "0.8": 0.12539184952978055,
+          "0.9": 0.18369905956112853,
+          "0.95": 0.23761755485893418,
+          "0.99": 0.34608150470219423
+        },
+        "G-A": {
+          "0.5": 0.7360501567398121,
+          "0.8": 0.9191222570532914,
+          "0.9": 0.980564263322884,
+          "0.95": 0.9981191222570532,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 29,
+        "mean_G_F": 5.869107987441954,
+        "mean_G_A": 5.820936633613639,
+        "difference_A_minus_F": -0.048171353828313286,
+        "confidence": 0.95,
+        "interval": [
+          -0.10865049586382433,
+          0.010898061619070839
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 12.215026899903735,
+        "mean_G_A": 12.312347894796993,
+        "difference_A_minus_F": 0.0973209948932538,
+        "confidence": 0.95,
+        "interval": [
+          -0.007336301594553714,
+          0.2956664668072294
+        ]
+      }
+    },
+    {
+      "task": "precision",
+      "condition": "nominal",
+      "strict_protocol_success": {
+        "estimate": -0.06666666666666667,
+        "interval95": [
+          -0.24452970399073737,
+          0.1302512305631075
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 23,
+          "both_failure": 5,
+          "first_only_success": 0,
+          "second_only_success": 2
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 30,
+        "mean_G_F": 0.050000000000000044,
+        "mean_G_A": 0.050000000000000044,
+        "difference_A_minus_F": 0.0,
+        "confidence": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 25,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 37.90029781521298
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 23,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 39.25532696428403
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 30,
+          "mean_G_F": 1.4057979363497486,
+          "mean_G_A": 1.2920790458947657,
+          "difference_A_minus_F": -0.11371889045498289,
+          "confidence": 0.95,
+          "interval": [
+            -0.1635119053688344,
+            -0.06827312390112794
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 30,
+          "mean_G_F": 1.3407958611486208,
+          "mean_G_A": 1.3135374461516007,
+          "difference_A_minus_F": -0.027258414997019975,
+          "confidence": 0.95,
+          "interval": [
+            -0.048636283558896085,
+            -0.007389455024346217
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 30,
+          "mean_G_F": 137.02939994426998,
+          "mean_G_A": 147.69914412420664,
+          "difference_A_minus_F": 10.669744179936655,
+          "confidence": 0.95,
+          "interval": [
+            9.104568445223268,
+            12.265585607996954
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 30,
+          "mean_G_F": -16.863118067479185,
+          "mean_G_A": -16.846325910189574,
+          "difference_A_minus_F": 0.016792157289609123,
+          "confidence": 0.95,
+          "interval": [
+            -0.005592541983186914,
+            0.03647393189194742
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.8377777777777775,
+          "0.8": 0.9855555555555556,
+          "0.9": 0.9988888888888889,
+          "0.95": 1.0,
+          "0.99": 1.0
+        },
+        "G-A": {
+          "0.5": 0.8566666666666666,
+          "0.8": 0.9900000000000001,
+          "0.9": 1.0,
+          "0.95": 1.0,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 30,
+        "mean_G_F": 5.24458549683132,
+        "mean_G_A": 5.2352392009319635,
+        "difference_A_minus_F": -0.009346295899355065,
+        "confidence": 0.95,
+        "interval": [
+          -0.04870365198668391,
+          0.029923087889972062
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 11.844599625016816,
+        "mean_G_A": 11.842444535834568,
+        "difference_A_minus_F": -0.0021550891822502177,
+        "confidence": 0.95,
+        "interval": [
+          -0.006600582304533906,
+          0.0031103012094555013
+        ]
+      }
+    },
+    {
+      "task": "precision",
+      "condition": "combined",
+      "strict_protocol_success": {
+        "estimate": 0.4,
+        "interval95": [
+          0.039418826774346244,
+          0.6492206671663384
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 5,
+          "both_failure": 11,
+          "first_only_success": 13,
+          "second_only_success": 1
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 30,
+        "mean_G_F": 0.6488888888888888,
+        "mean_G_A": 0.050000000000000044,
+        "difference_A_minus_F": -0.5988888888888887,
+        "confidence": 0.9833333333333333,
+        "interval": [
+          -0.6966666666666665,
+          -0.49222222222222217
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 6,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 35.52101049829313
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 18,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 36.77845551877786
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 30,
+          "mean_G_F": 19.98995646840992,
+          "mean_G_A": 1.527891652609092,
+          "difference_A_minus_F": -18.46206481580083,
+          "confidence": 0.95,
+          "interval": [
+            -22.154134982497578,
+            -15.011714225485006
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 30,
+          "mean_G_F": 5.318466753844837,
+          "mean_G_A": 1.8284933534886727,
+          "difference_A_minus_F": -3.489973400356165,
+          "confidence": 0.95,
+          "interval": [
+            -3.923778373184986,
+            -3.0760370710444223
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 30,
+          "mean_G_F": 176.1742106361092,
+          "mean_G_A": 391.4759147423049,
+          "difference_A_minus_F": 215.3017041061957,
+          "confidence": 0.95,
+          "interval": [
+            210.57637236127914,
+            220.10476356511316
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 30,
+          "mean_G_F": -7.34700115182425,
+          "mean_G_A": -15.833648596744757,
+          "difference_A_minus_F": -8.486647444920507,
+          "confidence": 0.95,
+          "interval": [
+            -10.331902009047754,
+            -6.769197375315865
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.05333333333333334,
+          "0.8": 0.14,
+          "0.9": 0.22444444444444445,
+          "0.95": 0.3011111111111111,
+          "0.99": 0.43333333333333335
+        },
+        "G-A": {
+          "0.5": 0.7644444444444445,
+          "0.8": 0.9766666666666667,
+          "0.9": 0.9988888888888889,
+          "0.95": 1.0,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 30,
+        "mean_G_F": 8.669020817065437,
+        "mean_G_A": 6.72534226023754,
+        "difference_A_minus_F": -1.9436785568278951,
+        "confidence": 0.95,
+        "interval": [
+          -2.559438600543312,
+          -1.3565391541433118
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 11.863066224355748,
+        "mean_G_A": 11.875514402336218,
+        "difference_A_minus_F": 0.012448177980472508,
+        "confidence": 0.95,
+        "interval": [
+          0.0004188490748352609,
+          0.026925964483033388
+        ]
+      }
+    },
+    {
+      "task": "stack",
+      "condition": "nominal",
+      "strict_protocol_success": {
+        "estimate": 0.0,
+        "interval95": [
+          -0.1359006725757287,
+          0.1359006725757287
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 29,
+          "both_failure": 1,
+          "first_only_success": 0,
+          "second_only_success": 0
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 30,
+        "mean_G_F": 0.050000000000000044,
+        "mean_G_A": 0.050000000000000044,
+        "difference_A_minus_F": 0.0,
+        "confidence": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 29,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 37.31600452493737
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 29,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 38.87301110223537
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 30,
+          "mean_G_F": 1.4031670842491024,
+          "mean_G_A": 1.2896266134377852,
+          "difference_A_minus_F": -0.11354047081131752,
+          "confidence": 0.95,
+          "interval": [
+            -0.16341284213219787,
+            -0.06808003369210236
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 30,
+          "mean_G_F": 1.339199745089239,
+          "mean_G_A": 1.3119853344781294,
+          "difference_A_minus_F": -0.02721441061110985,
+          "confidence": 0.95,
+          "interval": [
+            -0.04857330469466323,
+            -0.0073381317269166765
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 30,
+          "mean_G_F": 136.8934786448681,
+          "mean_G_A": 147.5566007284392,
+          "difference_A_minus_F": 10.66312208357107,
+          "confidence": 0.95,
+          "interval": [
+            9.09987025447566,
+            12.258045220236031
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 30,
+          "mean_G_F": -16.865426214997775,
+          "mean_G_A": -16.84851972875949,
+          "difference_A_minus_F": 0.016906486238280158,
+          "confidence": 0.95,
+          "interval": [
+            -0.0054947810799255425,
+            0.03659797667799993
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.8366666666666664,
+          "0.8": 0.9855555555555556,
+          "0.9": 1.0,
+          "0.95": 1.0,
+          "0.99": 1.0
+        },
+        "G-A": {
+          "0.5": 0.8577777777777775,
+          "0.8": 0.9900000000000001,
+          "0.9": 1.0,
+          "0.95": 1.0,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 30,
+        "mean_G_F": 7.137647528364766,
+        "mean_G_A": 7.113643331831733,
+        "difference_A_minus_F": -0.024004196533032797,
+        "confidence": 0.95,
+        "interval": [
+          -0.06147755777827239,
+          0.013228144720081417
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 11.629548784697262,
+        "mean_G_A": 11.637844127785087,
+        "difference_A_minus_F": 0.008295343087822583,
+        "confidence": 0.95,
+        "interval": [
+          -0.0020545988342065328,
+          0.025090977956390325
+        ]
+      }
+    },
+    {
+      "task": "stack",
+      "condition": "combined",
+      "strict_protocol_success": {
+        "estimate": 0.13333333333333333,
+        "interval95": [
+          -0.10546361327647427,
+          0.332565063125068
+        ],
+        "pairs": 30,
+        "matched_counts": {
+          "both_success": 24,
+          "both_failure": 2,
+          "first_only_success": 4,
+          "second_only_success": 0
+        },
+        "interval_method": "Bonferroni simultaneous Clopper-Pearson discordance bounds"
+      },
+      "coverage_error": {
+        "pairs": 30,
+        "mean_G_F": 0.6488888888888888,
+        "mean_G_A": 0.050000000000000044,
+        "difference_A_minus_F": -0.5988888888888887,
+        "confidence": 0.9833333333333333,
+        "interval": [
+          -0.6966666666666665,
+          -0.49222222222222217
+        ]
+      },
+      "G-F": {
+        "episodes": 30,
+        "passed": 24,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 34.87036992929643
+      },
+      "G-A": {
+        "episodes": 30,
+        "passed": 28,
+        "completed": 30,
+        "recorded_collision": 0,
+        "optimizer_rejections": 0,
+        "episodes_with_optimizer_rejections": 0,
+        "mean_command_ms": 36.24338655457379
+      },
+      "secondary_calibration": {
+        "mean_nees": {
+          "pairs": 30,
+          "mean_G_F": 19.992128465430007,
+          "mean_G_A": 1.526540611493818,
+          "difference_A_minus_F": -18.46558785393619,
+          "confidence": 0.95,
+          "interval": [
+            -22.157905947751853,
+            -15.016775763486827
+          ]
+        },
+        "rmse_mm": {
+          "pairs": 30,
+          "mean_G_F": 5.317855152784209,
+          "mean_G_A": 1.8277017465683016,
+          "difference_A_minus_F": -3.4901534062159083,
+          "confidence": 0.95,
+          "interval": [
+            -3.9238049102670383,
+            -3.0759315943335217
+          ]
+        },
+        "mean_volume95_mm3": {
+          "pairs": 30,
+          "mean_G_F": 176.08629894442507,
+          "mean_G_A": 391.41379674576285,
+          "difference_A_minus_F": 215.3274978013378,
+          "confidence": 0.95,
+          "interval": [
+            210.60357043481332,
+            220.13097387673287
+          ]
+        },
+        "mean_gaussian_nll": {
+          "pairs": 30,
+          "mean_G_F": -7.346409668839127,
+          "mean_G_A": -15.834442527505185,
+          "difference_A_minus_F": -8.48803285866606,
+          "confidence": 0.95,
+          "interval": [
+            -10.33244323125338,
+            -6.769822913355318
+          ]
+        }
+      },
+      "coverage_levels": {
+        "G-F": {
+          "0.5": 0.05333333333333334,
+          "0.8": 0.14,
+          "0.9": 0.2233333333333333,
+          "0.95": 0.3011111111111111,
+          "0.99": 0.43333333333333335
+        },
+        "G-A": {
+          "0.5": 0.7644444444444445,
+          "0.8": 0.9766666666666667,
+          "0.9": 0.9988888888888889,
+          "0.95": 1.0,
+          "0.99": 1.0
+        }
+      },
+      "placement_error_mm_completed_pairs": {
+        "pairs": 30,
+        "mean_G_F": 10.236422698483231,
+        "mean_G_A": 8.396114140293948,
+        "difference_A_minus_F": -1.8403085581892844,
+        "confidence": 0.95,
+        "interval": [
+          -2.426218659841411,
+          -1.2799976929790449
+        ]
+      },
+      "minimum_forbidden_clearance_mm": {
+        "pairs": 30,
+        "mean_G_F": 11.638426235855006,
+        "mean_G_A": 11.668721312263422,
+        "difference_A_minus_F": 0.0302950764084164,
+        "confidence": 0.95,
+        "interval": [
+          -0.0016555973763628946,
+          0.075713416439992
+        ]
+      }
+    }
+  ],
+  "missing_windows": [
+    {
+      "case_id": "p06_passage_outage_only_G-F",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 39,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.8717948717948718,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "absolute_coverage95_error": 0.050000000000000044,
+          "mean_nees": 1.3128786221799464,
+          "rmse_mm": 1.249233718850677,
+          "mean_volume95_mm3": 124.93396048045724,
+          "mean_gaussian_nll": -17.032548985396367
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    },
+    {
+      "case_id": "p06_passage_outage_only_G-A",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 39,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.8974358974358975,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "absolute_coverage95_error": 0.050000000000000044,
+          "mean_nees": 1.3709201414049474,
+          "rmse_mm": 1.3082057119247705,
+          "mean_volume95_mm3": 132.99932456013752,
+          "mean_gaussian_nll": -16.934973408933185
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    },
+    {
+      "case_id": "p06_passage_combined_G-A",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 27,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.6296296296296297,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "absolute_coverage95_error": 0.050000000000000044,
+          "mean_nees": 2.205035254465993,
+          "rmse_mm": 2.2125965725829233,
+          "mean_volume95_mm3": 318.48738563606236,
+          "mean_gaussian_nll": -15.675440007624987
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    },
+    {
+      "case_id": "p06_passage_combined_G-F",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 28,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.07142857142857142,
+            "0.8": 0.21428571428571427,
+            "0.9": 0.25,
+            "0.95": 0.39285714285714285,
+            "0.99": 0.5357142857142857
+          },
+          "absolute_coverage95_error": 0.5571428571428572,
+          "mean_nees": 13.275395434855128,
+          "rmse_mm": 3.881300178644694,
+          "mean_volume95_mm3": 110.59037667288361,
+          "mean_gaussian_nll": -11.139435366335883
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    },
+    {
+      "case_id": "p06_passage_nominal_G-F",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 29,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.8275862068965517,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "absolute_coverage95_error": 0.050000000000000044,
+          "mean_nees": 1.4181116384835355,
+          "rmse_mm": 1.2538550937242596,
+          "mean_volume95_mm3": 106.11038237424832,
+          "mean_gaussian_nll": -17.109478945224602
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    },
+    {
+      "case_id": "p06_passage_nominal_G-A",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 29,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.8620689655172413,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "absolute_coverage95_error": 0.050000000000000044,
+          "mean_nees": 1.4799282154474986,
+          "rmse_mm": 1.3199136830259932,
+          "mean_volume95_mm3": 115.70766437625542,
+          "mean_gaussian_nll": -16.993490299944902
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    },
+    {
+      "case_id": "p06_passage_noise_only_G-A",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 27,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.6296296296296297,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "absolute_coverage95_error": 0.050000000000000044,
+          "mean_nees": 2.205035254465993,
+          "rmse_mm": 2.2125965725829233,
+          "mean_volume95_mm3": 318.48738563606236,
+          "mean_gaussian_nll": -15.675440007624987
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    },
+    {
+      "case_id": "p06_passage_noise_only_G-F",
+      "calibration": {
+        "complete_window": false,
+        "observed_held_ticks": 28,
+        "expected_ticks": 55,
+        "metrics": {
+          "coverage": {
+            "0.5": 0.07142857142857142,
+            "0.8": 0.21428571428571427,
+            "0.9": 0.25,
+            "0.95": 0.39285714285714285,
+            "0.99": 0.5357142857142857
+          },
+          "absolute_coverage95_error": 0.5571428571428572,
+          "mean_nees": 13.275395434855128,
+          "rmse_mm": 3.881300178644694,
+          "mean_volume95_mm3": 110.59037667288361,
+          "mean_gaussian_nll": -11.139435366335883
+        }
+      },
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop"
+    }
+  ],
+  "failures": [
+    {
+      "case_id": "p00_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.898333584498249,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p01_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.632212502155457,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p01_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 9.109428502753055,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p02_precision_nominal_G-A",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.6186964714375724,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p02_precision_nominal_G-F",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.664930935284955,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p02_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 7.279908030007224,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p02_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.082474485088869,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p03_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 7.706772782353069,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p04_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 7.652552527443279,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p05_stack_combined_G-F",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 10.548302111862986,
+      "stack_final_second_passed": true
+    },
+    {
+      "case_id": "p05_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 7.866203117182729,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p05_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 10.706607377841827,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p05_precision_nominal_G-A",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.0500190690779085,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_outage_only_G-F",
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 3,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 294.013132926416,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_outage_only_G-A",
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 3,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 294.1216669853899,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_combined_G-A",
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 4,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 319.0163190795151,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_combined_G-F",
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 3,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 310.0630243969824,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_nominal_G-F",
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 3,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 294.1165451181543,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_nominal_G-A",
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 3,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 294.22496065885537,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_noise_only_G-A",
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 4,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 319.0163190795151,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p06_passage_noise_only_G-F",
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 3,
+      "termination": "Engineering stop after consecutive rejected joint-policy solves; not a certified physical stop",
+      "placement_error_mm": 310.0630243969824,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p07_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.537330549477998,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p08_stack_combined_G-F",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 14.218714115573604,
+      "stack_final_second_passed": true
+    },
+    {
+      "case_id": "p08_precision_nominal_G-A",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.897778356416797,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p08_precision_nominal_G-F",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.851478820587451,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p08_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 14.592737922259772,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p08_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 9.400836997736969,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_noise_only_G-F",
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.6261652903635,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_noise_only_G-A",
+      "task": "passage",
+      "condition": "noise_only",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.51973705111836,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_outage_only_G-A",
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.49629156584208,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_outage_only_G-F",
+      "task": "passage",
+      "condition": "outage_only",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.5528672891121,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_combined_G-F",
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.5141298307006,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_combined_G-A",
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.62374453365953,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_nominal_G-A",
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.65325803843927,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_passage_nominal_G-F",
+      "task": "passage",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.579063440943116,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 52.91193055424141,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.139885652095586,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_precision_nominal_G-F",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.786205562008,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_precision_nominal_G-A",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 53.493388841857694,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p09_stack_combined_G-F",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 106.78254936408044,
+      "stack_final_second_passed": false
+    },
+    {
+      "case_id": "p09_stack_combined_G-A",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 107.21213173976555,
+      "stack_final_second_passed": false
+    },
+    {
+      "case_id": "p09_stack_nominal_G-A",
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 107.22496251622294,
+      "stack_final_second_passed": false
+    },
+    {
+      "case_id": "p09_stack_nominal_G-F",
+      "task": "stack",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 107.52766439574214,
+      "stack_final_second_passed": false
+    },
+    {
+      "case_id": "p10_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.782783578826129,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p11_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.076706214636838,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p12_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 9.610825101993038,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p12_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.319513704027044,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p13_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.5370747532296996,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p13_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.918814713758252,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p13_precision_nominal_G-A",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.035316675004717,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p14_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.875386769468026,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p16_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.365968384895132,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p18_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.78769911701086,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p19_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 10.940788140286397,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p19_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 14.802509708424639,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p19_precision_nominal_G-F",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 9.167534759720168,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p19_precision_nominal_G-A",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 9.364163621828343,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p19_stack_combined_G-F",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 15.28954213612538,
+      "stack_final_second_passed": true
+    },
+    {
+      "case_id": "p19_stack_combined_G-A",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 11.045430662413471,
+      "stack_final_second_passed": true
+    },
+    {
+      "case_id": "p20_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.0273420994035956,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p21_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 6.676857079735123,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p22_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.442614290444991,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p23_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.26478992626275,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p24_precision_nominal_G-A",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.7797194654376645,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p24_precision_nominal_G-F",
+      "task": "precision",
+      "condition": "nominal",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.890679119468215,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p24_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 11.306322453334362,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p24_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 7.649382969133887,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p24_stack_combined_G-F",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 11.342552320224895,
+      "stack_final_second_passed": true
+    },
+    {
+      "case_id": "p25_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.090403739819136,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p25_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 7.373113235450656,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p26_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 5.953896241896905,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p27_precision_combined_G-A",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 7.672459100208073,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p27_precision_combined_G-F",
+      "task": "precision",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 14.541231279611806,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p27_stack_combined_G-F",
+      "task": "stack",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": false,
+      "collision": false,
+      "optimizer_rejections": 0,
+      "termination": null,
+      "placement_error_mm": 13.831140465555757,
+      "stack_final_second_passed": true
+    },
+    {
+      "case_id": "p28_passage_combined_G-A",
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-A",
+      "completed": true,
+      "placed": true,
+      "collision": false,
+      "optimizer_rejections": 1,
+      "termination": null,
+      "placement_error_mm": 1.3317906066393839,
+      "stack_final_second_passed": null
+    },
+    {
+      "case_id": "p28_passage_combined_G-F",
+      "task": "passage",
+      "condition": "combined",
+      "method": "G-F",
+      "completed": true,
+      "placed": true,
+      "collision": false,
+      "optimizer_rejections": 2,
+      "termination": null,
+      "placement_error_mm": 1.2829645196126438,
+      "stack_final_second_passed": null
+    }
+  ],
+  "scope": "Frozen primary and aggregate application analysis. Phasewise raw-recording diagnostics, exposure audit, trajectories and media remain separate follow-up analyses."
+}

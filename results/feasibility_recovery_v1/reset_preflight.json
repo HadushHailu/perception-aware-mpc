@@ -1,0 +1,26 @@
+[
+  {
+    "grasp_seed": 1201,
+    "minimum_robot_wall_distance_m": 0.06289304777468885,
+    "minimum_object_wall_distance_m": 0.15531318619285753,
+    "robot_body": "link6",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "grasp_seed": 1202,
+    "minimum_robot_wall_distance_m": 0.06289304777468885,
+    "minimum_object_wall_distance_m": 0.1577532511125049,
+    "robot_body": "link6",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "grasp_seed": 1203,
+    "minimum_robot_wall_distance_m": 0.06289304777468885,
+    "minimum_object_wall_distance_m": 0.1772468669797456,
+    "robot_body": "link6",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  }
+]

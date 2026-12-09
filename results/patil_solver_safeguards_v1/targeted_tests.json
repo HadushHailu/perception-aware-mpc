@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-08T21:56:36.924995+00:00",
+  "command": "env -u PYTHONPATH OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv-franka-benchmark/bin/python -m unittest tests.test_patil_belief tests.test_patil_reconstruction tests.test_patil_closed_loop_audit tests.test_patil_nondetection tests.test_patil_solver_safeguards -v",
+  "tests_run": 42,
+  "failures": 0,
+  "errors": 0,
+  "duration_s": 0.435,
+  "passed": true,
+  "test_result_source": "observed_unittest_tool_output_not_a_second_run",
+  "solver_and_test_sources_unchanged_since_replay": true,
+  "verification_source_sha256": {
+    "docs/PATIL_SOLVER_SAFEGUARDS.md": "f8e3f834eb12898ad79c43c06ec1968ee68405fee25f78d25a44a5e6d9fa9ade",
+    "configs/patil_2014_admission.json": "48e7ec340cba3851816d4242912710dab4c11d8aeec28b42a182ce1699088717",
+    "configs/independent_comparator_admission.json": "5d2b9093434dfb343fc93f0e5b3e9b7d539b2de7c6dd600226e2ccd41df8fa62",
+    "perception_mpc/analysis/plot_patil_solver_safeguards.py": "8a9d10a215314909ccbbd541d2a5ed1b5fcc7b0f3f21f0c9ff397fdfcbd73fcc"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "study_id": "patil_qp_repair_v1",
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "QP_accepted": true,
+      "original_SLSQP_success": false,
+      "independent_certificate_passed": true,
+      "maximum_errors_against_captured_QP": {
+        "h": 0.0,
+        "g": 0.0,
+        "a": 0.0,
+        "polished_x": 0.0,
+        "multipliers_all": 0.0
+      },
+      "bounds_unchanged": true,
+      "wall_s": 0.0589647610031534,
+      "captured_QP_solves": 1,
+      "validation_passed": true
+    },
+    {
+      "case_id": "rotating_camera",
+      "QP_accepted": true,
+      "original_SLSQP_success": false,
+      "independent_certificate_passed": true,
+      "maximum_errors_against_captured_QP": {
+        "h": 0.0,
+        "g": 0.0,
+        "a": 0.0,
+        "polished_x": 0.0,
+        "multipliers_all": 0.0
+      },
+      "bounds_unchanged": true,
+      "wall_s": 0.09679041300842073,
+      "captured_QP_solves": 1,
+      "validation_passed": true
+    }
+  ],
+  "validation_passed": true,
+  "captured_QP_solves": 2,
+  "full_plan_calls": 0,
+  "new_robot_episodes": 0,
+  "applied_commands": 0,
+  "sensor_frames": 0,
+  "closed_loop_revalidation_passed": false,
+  "physical_model_objective_bounds_or_tolerances_relaxed": false
+}

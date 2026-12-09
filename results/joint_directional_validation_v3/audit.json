@@ -1,0 +1,67 @@
+{
+  "scope": "Retired-seed engineering validation; not a held-out performance or SOTA comparison",
+  "snapshot_hashes_match": true,
+  "current_source_matches_snapshot": true,
+  "replays": [
+    {
+      "case": "gate/nominal",
+      "records": 10,
+      "maximum_mean_dynamics_error": 0.0,
+      "maximum_control_covariance_error": 2.710505431213761e-20,
+      "maximum_numpy_information_error": 5.820766091346741e-10,
+      "maximum_numpy_visibility_error": 3.6637359812630166e-15,
+      "maximum_numpy_covariance_error": 2.0328790734103208e-20,
+      "maximum_object_projection_error": 2.541098841762901e-20,
+      "maximum_task_space_gain_error": 5.329070518200751e-15,
+      "maximum_margin_error": 1.0408340855860843e-17,
+      "minimum_augmented_eigenvalue": 0.0,
+      "minimum_replayed_state_input_slack": 0.08999801905836827,
+      "maximum_gain_change_from_initial_seed": 5.044512417484476
+    },
+    {
+      "case": "nominal/grasp_901/belief-grasp-joint-directional",
+      "records": 90,
+      "maximum_mean_dynamics_error": 0.0,
+      "maximum_control_covariance_error": 1.4907779871675686e-19,
+      "maximum_numpy_information_error": 5.820766091346741e-10,
+      "maximum_numpy_visibility_error": 3.6637359812630166e-15,
+      "maximum_numpy_covariance_error": 5.421010862427522e-20,
+      "maximum_object_projection_error": 2.541098841762901e-20,
+      "maximum_task_space_gain_error": 1.687538997430238e-14,
+      "maximum_margin_error": 1.1275702593849246e-17,
+      "minimum_augmented_eigenvalue": 0.0,
+      "minimum_replayed_state_input_slack": -1.8629507788844868e-10,
+      "maximum_gain_change_from_initial_seed": 8.231148809324102
+    },
+    {
+      "case": "gate/combined",
+      "records": 5,
+      "maximum_mean_dynamics_error": 0.0,
+      "maximum_control_covariance_error": 2.0328790734103208e-20,
+      "maximum_numpy_information_error": 2.1827872842550278e-10,
+      "maximum_numpy_visibility_error": 1.4432899320127035e-15,
+      "maximum_numpy_covariance_error": 2.710505431213761e-20,
+      "maximum_object_projection_error": 2.371692252312041e-20,
+      "maximum_task_space_gain_error": 4.440892098500626e-15,
+      "maximum_margin_error": 1.0408340855860843e-17,
+      "minimum_augmented_eigenvalue": -4.7119913225508565e-21,
+      "minimum_replayed_state_input_slack": 0.08965783585084089,
+      "maximum_gain_change_from_initial_seed": 4.8913908611891825
+    },
+    {
+      "case": "combined/grasp_901/belief-grasp-joint-directional",
+      "records": 90,
+      "maximum_mean_dynamics_error": 0.0,
+      "maximum_control_covariance_error": 1.0842021724855044e-19,
+      "maximum_numpy_information_error": 6.984919309616089e-10,
+      "maximum_numpy_visibility_error": 4.6629367034256575e-15,
+      "maximum_numpy_covariance_error": 4.0657581468206416e-20,
+      "maximum_object_projection_error": 2.710505431213761e-20,
+      "maximum_task_space_gain_error": 1.5987211554602254e-14,
+      "maximum_margin_error": 1.214306433183765e-17,
+      "minimum_augmented_eigenvalue": -4.7119913225508565e-21,
+      "minimum_replayed_state_input_slack": -4.236110203933996e-11,
+      "maximum_gain_change_from_initial_seed": 8.344905591535813
+    }
+  ]
+}

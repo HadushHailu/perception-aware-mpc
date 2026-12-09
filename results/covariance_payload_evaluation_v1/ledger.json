@@ -1,0 +1,1202 @@
+[
+  {
+    "case_id": "S0_p01_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 0,
+    "grasp_seed": 780000000,
+    "sensor_seed": 780000100,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p01_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 0,
+    "grasp_seed": 780000000,
+    "sensor_seed": 780000100,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p01_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 0,
+    "grasp_seed": 780000000,
+    "sensor_seed": 780000100,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p01_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 0,
+    "grasp_seed": 780000000,
+    "sensor_seed": 780000100,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p02_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 1,
+    "grasp_seed": 780000001,
+    "sensor_seed": 780000101,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p02_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 1,
+    "grasp_seed": 780000001,
+    "sensor_seed": 780000101,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p02_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 1,
+    "grasp_seed": 780000001,
+    "sensor_seed": 780000101,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p02_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 1,
+    "grasp_seed": 780000001,
+    "sensor_seed": 780000101,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p03_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 2,
+    "grasp_seed": 780000002,
+    "sensor_seed": 780000102,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p03_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 2,
+    "grasp_seed": 780000002,
+    "sensor_seed": 780000102,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p03_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 2,
+    "grasp_seed": 780000002,
+    "sensor_seed": 780000102,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p03_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 2,
+    "grasp_seed": 780000002,
+    "sensor_seed": 780000102,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p04_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 3,
+    "grasp_seed": 780000003,
+    "sensor_seed": 780000103,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p04_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 3,
+    "grasp_seed": 780000003,
+    "sensor_seed": 780000103,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p04_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 3,
+    "grasp_seed": 780000003,
+    "sensor_seed": 780000103,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p04_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 3,
+    "grasp_seed": 780000003,
+    "sensor_seed": 780000103,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p05_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 4,
+    "grasp_seed": 780000004,
+    "sensor_seed": 780000104,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p05_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 4,
+    "grasp_seed": 780000004,
+    "sensor_seed": 780000104,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p05_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 4,
+    "grasp_seed": 780000004,
+    "sensor_seed": 780000104,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p05_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 4,
+    "grasp_seed": 780000004,
+    "sensor_seed": 780000104,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p06_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 5,
+    "grasp_seed": 780000005,
+    "sensor_seed": 780000105,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p06_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 5,
+    "grasp_seed": 780000005,
+    "sensor_seed": 780000105,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p06_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 5,
+    "grasp_seed": 780000005,
+    "sensor_seed": 780000105,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p06_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 5,
+    "grasp_seed": 780000005,
+    "sensor_seed": 780000105,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p07_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 6,
+    "grasp_seed": 780000006,
+    "sensor_seed": 780000106,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p07_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 6,
+    "grasp_seed": 780000006,
+    "sensor_seed": 780000106,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p07_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 6,
+    "grasp_seed": 780000006,
+    "sensor_seed": 780000106,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p07_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 6,
+    "grasp_seed": 780000006,
+    "sensor_seed": 780000106,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p08_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 7,
+    "grasp_seed": 780000007,
+    "sensor_seed": 780000107,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p08_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 7,
+    "grasp_seed": 780000007,
+    "sensor_seed": 780000107,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p08_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 7,
+    "grasp_seed": 780000007,
+    "sensor_seed": 780000107,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p08_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 7,
+    "grasp_seed": 780000007,
+    "sensor_seed": 780000107,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p09_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 8,
+    "grasp_seed": 780000008,
+    "sensor_seed": 780000108,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p09_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 8,
+    "grasp_seed": 780000008,
+    "sensor_seed": 780000108,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p09_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 8,
+    "grasp_seed": 780000008,
+    "sensor_seed": 780000108,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p09_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 8,
+    "grasp_seed": 780000008,
+    "sensor_seed": 780000108,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p10_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 9,
+    "grasp_seed": 780000009,
+    "sensor_seed": 780000109,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p10_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 9,
+    "grasp_seed": 780000009,
+    "sensor_seed": 780000109,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p10_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 9,
+    "grasp_seed": 780000009,
+    "sensor_seed": 780000109,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p10_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 9,
+    "grasp_seed": 780000009,
+    "sensor_seed": 780000109,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p11_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 10,
+    "grasp_seed": 780000010,
+    "sensor_seed": 780000110,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p11_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 10,
+    "grasp_seed": 780000010,
+    "sensor_seed": 780000110,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p11_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 10,
+    "grasp_seed": 780000010,
+    "sensor_seed": 780000110,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p11_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 10,
+    "grasp_seed": 780000010,
+    "sensor_seed": 780000110,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p12_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 11,
+    "grasp_seed": 780000011,
+    "sensor_seed": 780000111,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p12_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 11,
+    "grasp_seed": 780000011,
+    "sensor_seed": 780000111,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p12_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 11,
+    "grasp_seed": 780000011,
+    "sensor_seed": 780000111,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p12_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 11,
+    "grasp_seed": 780000011,
+    "sensor_seed": 780000111,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p13_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 12,
+    "grasp_seed": 780000012,
+    "sensor_seed": 780000112,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p13_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 12,
+    "grasp_seed": 780000012,
+    "sensor_seed": 780000112,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p13_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 12,
+    "grasp_seed": 780000012,
+    "sensor_seed": 780000112,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p13_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 12,
+    "grasp_seed": 780000012,
+    "sensor_seed": 780000112,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p14_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 13,
+    "grasp_seed": 780000013,
+    "sensor_seed": 780000113,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p14_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 13,
+    "grasp_seed": 780000013,
+    "sensor_seed": 780000113,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p14_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 13,
+    "grasp_seed": 780000013,
+    "sensor_seed": 780000113,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p14_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 13,
+    "grasp_seed": 780000013,
+    "sensor_seed": 780000113,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p15_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 14,
+    "grasp_seed": 780000014,
+    "sensor_seed": 780000114,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p15_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 14,
+    "grasp_seed": 780000014,
+    "sensor_seed": 780000114,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p15_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 14,
+    "grasp_seed": 780000014,
+    "sensor_seed": 780000114,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p15_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 14,
+    "grasp_seed": 780000014,
+    "sensor_seed": 780000114,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p16_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 15,
+    "grasp_seed": 780000015,
+    "sensor_seed": 780000115,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p16_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 15,
+    "grasp_seed": 780000015,
+    "sensor_seed": 780000115,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p16_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 15,
+    "grasp_seed": 780000015,
+    "sensor_seed": 780000115,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p16_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 15,
+    "grasp_seed": 780000015,
+    "sensor_seed": 780000115,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p17_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 16,
+    "grasp_seed": 780000016,
+    "sensor_seed": 780000116,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p17_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 16,
+    "grasp_seed": 780000016,
+    "sensor_seed": 780000116,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p17_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 16,
+    "grasp_seed": 780000016,
+    "sensor_seed": 780000116,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p17_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 16,
+    "grasp_seed": 780000016,
+    "sensor_seed": 780000116,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p18_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 17,
+    "grasp_seed": 780000017,
+    "sensor_seed": 780000117,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p18_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 17,
+    "grasp_seed": 780000017,
+    "sensor_seed": 780000117,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p18_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 17,
+    "grasp_seed": 780000017,
+    "sensor_seed": 780000117,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p18_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 17,
+    "grasp_seed": 780000017,
+    "sensor_seed": 780000117,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p19_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 18,
+    "grasp_seed": 780000018,
+    "sensor_seed": 780000118,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p19_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 18,
+    "grasp_seed": 780000018,
+    "sensor_seed": 780000118,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p19_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 18,
+    "grasp_seed": 780000018,
+    "sensor_seed": 780000118,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p19_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 18,
+    "grasp_seed": 780000018,
+    "sensor_seed": 780000118,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p20_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 19,
+    "grasp_seed": 780000019,
+    "sensor_seed": 780000119,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p20_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 19,
+    "grasp_seed": 780000019,
+    "sensor_seed": 780000119,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p20_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 19,
+    "grasp_seed": 780000019,
+    "sensor_seed": 780000119,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p20_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 19,
+    "grasp_seed": 780000019,
+    "sensor_seed": 780000119,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p21_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 20,
+    "grasp_seed": 780000020,
+    "sensor_seed": 780000120,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p21_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 20,
+    "grasp_seed": 780000020,
+    "sensor_seed": 780000120,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p21_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 20,
+    "grasp_seed": 780000020,
+    "sensor_seed": 780000120,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p21_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 20,
+    "grasp_seed": 780000020,
+    "sensor_seed": 780000120,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p22_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 21,
+    "grasp_seed": 780000021,
+    "sensor_seed": 780000121,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p22_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 21,
+    "grasp_seed": 780000021,
+    "sensor_seed": 780000121,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p22_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 21,
+    "grasp_seed": 780000021,
+    "sensor_seed": 780000121,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p22_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 21,
+    "grasp_seed": 780000021,
+    "sensor_seed": 780000121,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p23_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 22,
+    "grasp_seed": 780000022,
+    "sensor_seed": 780000122,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p23_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 22,
+    "grasp_seed": 780000022,
+    "sensor_seed": 780000122,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p23_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 22,
+    "grasp_seed": 780000022,
+    "sensor_seed": 780000122,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p23_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 22,
+    "grasp_seed": 780000022,
+    "sensor_seed": 780000122,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p24_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 23,
+    "grasp_seed": 780000023,
+    "sensor_seed": 780000123,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p24_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 23,
+    "grasp_seed": 780000023,
+    "sensor_seed": 780000123,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p24_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 23,
+    "grasp_seed": 780000023,
+    "sensor_seed": 780000123,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p24_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 23,
+    "grasp_seed": 780000023,
+    "sensor_seed": 780000123,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p25_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 24,
+    "grasp_seed": 780000024,
+    "sensor_seed": 780000124,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p25_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 24,
+    "grasp_seed": 780000024,
+    "sensor_seed": 780000124,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p25_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 24,
+    "grasp_seed": 780000024,
+    "sensor_seed": 780000124,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p25_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 24,
+    "grasp_seed": 780000024,
+    "sensor_seed": 780000124,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p26_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 25,
+    "grasp_seed": 780000025,
+    "sensor_seed": 780000125,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p26_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 25,
+    "grasp_seed": 780000025,
+    "sensor_seed": 780000125,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p26_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 25,
+    "grasp_seed": 780000025,
+    "sensor_seed": 780000125,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p26_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 25,
+    "grasp_seed": 780000025,
+    "sensor_seed": 780000125,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p27_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 26,
+    "grasp_seed": 780000026,
+    "sensor_seed": 780000126,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p27_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 26,
+    "grasp_seed": 780000026,
+    "sensor_seed": 780000126,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p27_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 26,
+    "grasp_seed": 780000026,
+    "sensor_seed": 780000126,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p27_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 26,
+    "grasp_seed": 780000026,
+    "sensor_seed": 780000126,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p28_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 27,
+    "grasp_seed": 780000027,
+    "sensor_seed": 780000127,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p28_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 27,
+    "grasp_seed": 780000027,
+    "sensor_seed": 780000127,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p28_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 27,
+    "grasp_seed": 780000027,
+    "sensor_seed": 780000127,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p28_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 27,
+    "grasp_seed": 780000027,
+    "sensor_seed": 780000127,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p29_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 28,
+    "grasp_seed": 780000028,
+    "sensor_seed": 780000128,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p29_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 28,
+    "grasp_seed": 780000028,
+    "sensor_seed": 780000128,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p29_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 28,
+    "grasp_seed": 780000028,
+    "sensor_seed": 780000128,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p29_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 28,
+    "grasp_seed": 780000028,
+    "sensor_seed": 780000128,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p30_G-A",
+    "condition": "S0",
+    "pipeline": "G-A",
+    "order_in_block": 0,
+    "pair_index": 29,
+    "grasp_seed": 780000029,
+    "sensor_seed": 780000129,
+    "status": "pending"
+  },
+  {
+    "case_id": "S0_p30_G-F",
+    "condition": "S0",
+    "pipeline": "G-F",
+    "order_in_block": 1,
+    "pair_index": 29,
+    "grasp_seed": 780000029,
+    "sensor_seed": 780000129,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p30_G-F",
+    "condition": "S2",
+    "pipeline": "G-F",
+    "order_in_block": 0,
+    "pair_index": 29,
+    "grasp_seed": 780000029,
+    "sensor_seed": 780000129,
+    "status": "pending"
+  },
+  {
+    "case_id": "S2_p30_G-A",
+    "condition": "S2",
+    "pipeline": "G-A",
+    "order_in_block": 1,
+    "pair_index": 29,
+    "grasp_seed": 780000029,
+    "sensor_seed": 780000129,
+    "status": "pending"
+  }
+]

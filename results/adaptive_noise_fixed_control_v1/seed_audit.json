@@ -1,0 +1,10 @@
+{
+  "files_audited": 905,
+  "proposed_seeds": [
+    73011,
+    73012,
+    83011,
+    83012
+  ],
+  "scope": "Absent from scanned seed keys before first use; exploratory, not preregistered holdout"
+}

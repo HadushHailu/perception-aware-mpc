@@ -1,0 +1,102 @@
+[
+  {
+    "pair_index": 0,
+    "grasp_seed": 770000000,
+    "sensor_seed": 770000100
+  },
+  {
+    "pair_index": 1,
+    "grasp_seed": 770000001,
+    "sensor_seed": 770000101
+  },
+  {
+    "pair_index": 2,
+    "grasp_seed": 770000002,
+    "sensor_seed": 770000102
+  },
+  {
+    "pair_index": 3,
+    "grasp_seed": 770000003,
+    "sensor_seed": 770000103
+  },
+  {
+    "pair_index": 4,
+    "grasp_seed": 770000004,
+    "sensor_seed": 770000104
+  },
+  {
+    "pair_index": 5,
+    "grasp_seed": 770000005,
+    "sensor_seed": 770000105
+  },
+  {
+    "pair_index": 6,
+    "grasp_seed": 770000006,
+    "sensor_seed": 770000106
+  },
+  {
+    "pair_index": 7,
+    "grasp_seed": 770000007,
+    "sensor_seed": 770000107
+  },
+  {
+    "pair_index": 8,
+    "grasp_seed": 770000008,
+    "sensor_seed": 770000108
+  },
+  {
+    "pair_index": 9,
+    "grasp_seed": 770000009,
+    "sensor_seed": 770000109
+  },
+  {
+    "pair_index": 10,
+    "grasp_seed": 770000010,
+    "sensor_seed": 770000110
+  },
+  {
+    "pair_index": 11,
+    "grasp_seed": 770000011,
+    "sensor_seed": 770000111
+  },
+  {
+    "pair_index": 12,
+    "grasp_seed": 770000012,
+    "sensor_seed": 770000112
+  },
+  {
+    "pair_index": 13,
+    "grasp_seed": 770000013,
+    "sensor_seed": 770000113
+  },
+  {
+    "pair_index": 14,
+    "grasp_seed": 770000014,
+    "sensor_seed": 770000114
+  },
+  {
+    "pair_index": 15,
+    "grasp_seed": 770000015,
+    "sensor_seed": 770000115
+  },
+  {
+    "pair_index": 16,
+    "grasp_seed": 770000016,
+    "sensor_seed": 770000116
+  },
+  {
+    "pair_index": 17,
+    "grasp_seed": 770000017,
+    "sensor_seed": 770000117
+  },
+  {
+    "pair_index": 18,
+    "grasp_seed": 770000018,
+    "sensor_seed": 770000118
+  },
+  {
+    "pair_index": 19,
+    "grasp_seed": 770000019,
+    "sensor_seed": 770000119
+  }
+]

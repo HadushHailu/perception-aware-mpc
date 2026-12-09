@@ -1,0 +1,14 @@
+{
+  "frozen_sources_and_inputs_unchanged": true,
+  "controller_or_parameter_changes": false,
+  "new_optimizer_calls": 0,
+  "new_robot_episodes": 0,
+  "commands_applied": 0,
+  "existing_targeted_test_report": "results/patil_qp_repair_v1/targeted_tests.json",
+  "test_suite_rerun": false,
+  "controller_still_matches_closed_loop_v3_source_pins": true,
+  "probe_budget_and_recorded_replay_checks_passed": true,
+  "figure_visually_inspected": true,
+  "postprocessing_checks_are_diagnostic_not_controller_acceptance": true,
+  "independent_geometry_or_nonlinear_optimizer_validation": false
+}

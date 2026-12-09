@@ -1,0 +1,132 @@
+{
+  "status": "nominal_motion_passed_payload_isolation_gate_failed",
+  "setup_admitted": false,
+  "robot_episodes": 1,
+  "fault_episodes": 0,
+  "adaptive_episodes": 0,
+  "optimizer_calls": 140,
+  "optimizer_rejections": 0,
+  "margin_probes": 0,
+  "nominal_physical_gate_passed": true,
+  "nominal_payload_isolation_gate_passed": false,
+  "completed": true,
+  "placed": true,
+  "valid_passage": true,
+  "duration_s": 14.000000000001345,
+  "placement_error_xy_mm": 4.569199920299718,
+  "minimum_forbidden_clearance_mm": 11.871162515209033,
+  "minimum_gripper_wall_clearance_mm": 43.56158128109087,
+  "active_payload_update_times_s": [
+    4.4,
+    4.5,
+    4.6000000000000005,
+    4.7
+  ],
+  "active_gripper_update_times_s": [
+    3.1,
+    3.2,
+    3.3000000000000003,
+    3.4000000000000004,
+    3.5,
+    3.6,
+    3.7,
+    3.8000000000000003,
+    3.9000000000000004,
+    4.0
+  ],
+  "gripper_slack_during_payload_activity_mm": [
+    19.742982170501417,
+    12.387502698700045,
+    7.884451462435447,
+    4.832564325935937
+  ],
+  "constraint_activity": {
+    "object_obstacle": {
+      "values": 840,
+      "minimum_m": 3.3528277992508904e-09,
+      "active_values": 6
+    },
+    "hand_obstacle": {
+      "values": 840,
+      "minimum_m": -6.40923078498723e-13,
+      "active_values": 24
+    },
+    "table": {
+      "values": 420,
+      "minimum_m": 1.8809996962798614e-12,
+      "active_values": 15
+    },
+    "ceiling": {
+      "values": 420,
+      "minimum_m": 0.01909953356833549,
+      "active_values": 0
+    }
+  },
+  "nominal_footprint_at_planned_outage_onset": {
+    "position_m": [
+      0.3841702969834858,
+      0.00033702161172840926,
+      1.0946146437670152
+    ],
+    "extent_m": [
+      0.07150143191778614,
+      0.027114885770491825,
+      0.032052171780131866
+    ],
+    "overlaps_passage": true,
+    "center_before_exit": true,
+    "below_wall_top": true
+  },
+  "actual_fault_overlap_validated": false,
+  "covariance_margin_motion_effect_validated": false,
+  "independent_replay": {
+    "passed": true,
+    "samples": 7141,
+    "physics_transitions": 7000,
+    "maximum_body_position_error_m": 0.0,
+    "maximum_body_quaternion_error": 0.0,
+    "maximum_contact_distance_error_m": 0.0,
+    "maximum_integration_state_error": 0.0,
+    "maximum_command_boundary_physics_error": 0.0,
+    "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+    "source_recording_sha256": "a51b002e61ad5c978a277c5af14774bd8029fc3e3965a1629d925f3d9454def8"
+  },
+  "independent_sensor_posterior_audit": {
+    "passed": true,
+    "replay": {
+      "passed": true,
+      "samples": 7141,
+      "physics_transitions": 7000,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "a51b002e61ad5c978a277c5af14774bd8029fc3e3965a1629d925f3d9454def8"
+    },
+    "minimum_position_covariance_eigenvalue": 1.2110292520680275e-06,
+    "maximum_standard_noise_draw_error": 2.8976820942716586e-14,
+    "maximum_camera_extrinsic_error_m": 0.0,
+    "updates": 140,
+    "belief_records": 140,
+    "prediction_records": 90,
+    "optimizer_records": 140
+  },
+  "frozen_sha256": "9f1df54249625cc32056ef1eae8a69421fba12b9fa1c812c7569a600e6ced045",
+  "previous_study_integrity": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "previous_setup_integrity": {
+    "passed": true,
+    "files": 463,
+    "inventory_sha256": "a76dd7c03a8dcac58357a4a8a7681971583339610035878e00cedbd4cb45794d"
+  },
+  "tests": {
+    "passed": 6,
+    "scope": "Three one-shot/gating guards and three saved-candidate geometry regressions; no new solver calls"
+  },
+  "scope": "One reused development pair, not fresh statistical evidence; stopping rule preserved"
+}

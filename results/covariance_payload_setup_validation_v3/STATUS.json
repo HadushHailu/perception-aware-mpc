@@ -1,0 +1,16 @@
+{
+  "status": "numerical_or_nominal_gate_failed",
+  "robot_episodes_started": 1,
+  "robot_episodes_completed": 1,
+  "maximum_robot_episodes": 3,
+  "optimizer_probe_limit": 2,
+  "fresh_evaluation_allowed": false,
+  "finished_at_utc": "2026-12-09T04:22:01.316631+00:00",
+  "source_integrity_verified": true,
+  "prior_archive_integrity": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "additional_fresh_evaluation_episodes": 0
+}

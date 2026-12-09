@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "raw_blocks_checked": 300,
+  "complete_filter_evaluations": 3600,
+  "all_conditions_share_exact_truth": true,
+  "maximum_matched_noise_draw_error_m": 1.734723475976807e-17,
+  "outage_masks_exact": true,
+  "maximum_outage_Q_propagation_error": 2.541098841762901e-21,
+  "maximum_unobserved_mean_change": 0.0,
+  "minimum_posterior_eigenvalue": 3.8111797242305766e-07,
+  "independently_recomputed_primary_contrast": -0.5684444444444443,
+  "source_hashes_unchanged": true,
+  "statistical_intervals_from_frozen_paired_block_bootstrap": true,
+  "robot_episodes": 0,
+  "MPC_calls": 0
+}

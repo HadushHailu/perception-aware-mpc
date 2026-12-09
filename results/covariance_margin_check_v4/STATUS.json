@@ -1,0 +1,29 @@
+{
+  "status": "bounded_checks_complete",
+  "robot_episodes_started": 2,
+  "optimizer_probes": 2,
+  "mechanism_gate": {
+    "passed": true,
+    "selected_stage": 2,
+    "selected_obstacle": 0,
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "signed_outward_position_change_m": 0.00438657701655365,
+    "minimum_gripper_plane_slacks_m": [
+      0.019742982170501418,
+      0.02217547717327096
+    ],
+    "source_state_time_s": 4.4,
+    "original_v3_isolation_gate_passed": false
+  },
+  "finished_at_utc": "2026-12-09T04:31:21.448983+00:00",
+  "source_integrity_passed": true,
+  "previous_archive_integrity": {
+    "passed": true,
+    "files": 262,
+    "inventory_sha256": "fb614fbdfc7783d7ececff0a4d40f6b019b43ced59a6fa72934625af7a1ac63c"
+  }
+}

@@ -1,0 +1,5 @@
+scenario,grasp_seed,directional_strict_success,reference_strict_success,directional_task_success,reference_task_success,directional_completed,reference_completed,directional_collision_observed,reference_collision_observed,directional_rejections,reference_rejections
+nominal,1801,True,True,True,True,True,True,False,False,0,0
+nominal,1802,True,True,True,True,True,True,False,False,0,0
+combined,1801,True,True,True,True,True,True,False,False,0,0
+combined,1802,True,True,True,True,True,True,False,False,0,0

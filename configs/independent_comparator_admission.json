@@ -1,0 +1,131 @@
+{
+  "audit": "independent_comparator_audit_2026_12_08",
+  "status": "reference_sampling_trust_correction_saved_stages_failed_terminal_QP_consistency_source_equivalence_unverified",
+  "execution_admitted": false,
+  "new_simulation_episodes": 8,
+  "platform_preference": "original_fixed_arm_experiments_first_mobile_later",
+  "excluded_by_user": [
+    "PAS-MPC"
+  ],
+  "prior_design": {
+    "study": "fixed_base_comparison_v1",
+    "status": "requires_revision_before_execution",
+    "reason": "No independently admitted published fixed-arm belief-space controller; Gaussian-reference qualification remains unresolved",
+    "configuration": "configs/fixed_base_study_v1.json",
+    "prepared_cases": "outputs/plans/fixed_base_comparison_v1/cases.jsonl",
+    "preserve_prior_artifacts": true
+  },
+  "roles": [
+    {
+      "id": "published_fixed_arm_belief_space_mpc",
+      "priority": "primary",
+      "status": "candidate_not_admitted",
+      "candidate": "patil_2014",
+      "admitted_method": null
+    },
+    {
+      "id": "published_fixed_arm_gaussian_cc_mpc",
+      "priority": "primary_for_family_wide_literature_claim",
+      "status": "unfilled",
+      "candidate": null,
+      "qualification_candidate": "p_chekov_2019",
+      "admitted_method": null
+    },
+    {
+      "id": "published_fixed_arm_sampling_chance_mpc",
+      "priority": "secondary",
+      "status": "candidate_not_admitted",
+      "candidate": "cc_vpsto",
+      "admitted_method": null
+    },
+    {
+      "id": "published_fixed_arm_filter_aware_mpc",
+      "priority": "conditional",
+      "status": "candidate_not_admitted",
+      "candidate": "filter_aware_2023",
+      "admitted_method": null
+    }
+  ],
+  "candidates": [
+    {
+      "id": "patil_2014",
+      "paper": "https://rll.berkeley.edu/~sachin/papers/Patil-ICRA2014.pdf",
+      "supplement": "https://rll.berkeley.edu/beliefopt/ICRA2014_appendix.pdf",
+      "venue": "ICRA 2014",
+      "native_arm": "planar_three_link_fixed_base",
+      "native_mpc_evidence": "Section V and Algorithm 1 explicitly describe MPC replanning",
+      "family": "gaussian_belief_space_with_sensing_discontinuities",
+      "author_code_revision": null,
+      "author_code_license": null,
+      "implementation": "independent_reconstruction_sampling_trust_correction_failed_terminal_QP_consistency_closed_loop_unvalidated",
+      "admitted": false,
+      "parameter_manifest": "configs/patil_2014_admission.json",
+      "implementation_record": "docs/PATIL_REFERENCE_IMPLEMENTATION.md",
+      "component_validation": "results/patil_belief_core_v1/validation.json",
+      "latest_evidence": "docs/PATIL_GLOBALIZATION_VALIDATION.md",
+      "latest_validation": "results/patil_globalization_validation_v1/summary.json"
+    },
+    {
+      "id": "p_chekov_2019",
+      "paper": "https://sylviadai.github.io/personal_webpage/libs/ICRA19_0156_MS.pdf",
+      "venue": "ICRA 2019",
+      "native_arm": "baxter_seven_joint_tabletop_simulation",
+      "native_mpc_evidence": null,
+      "family": "gaussian_lqg_chance_constrained_motion_planning",
+      "qualification": "Native plan_then_execute_algorithm_not_a_verified_MPC_baseline",
+      "author_code_revision": null,
+      "author_code_license": null,
+      "implementation": "not_implemented",
+      "admitted": false
+    },
+    {
+      "id": "cc_vpsto",
+      "paper": "https://arxiv.org/html/2402.01370v4",
+      "publication_evidence": "https://ori.ox.ac.uk/groups/goals/publications-goals",
+      "venue": "IJRR 2026 listed by author institution",
+      "native_arm": "franka_conveyor_crossing",
+      "native_mpc_evidence": "Section 6.3",
+      "family": "distribution_general_sampling_chance_constraints",
+      "native_current_measurement_noise_ignored": true,
+      "author_code_revision": null,
+      "author_code_license": null,
+      "implementation": "statistical_core_only_not_complete_planner",
+      "admitted": false
+    },
+    {
+      "id": "filter_aware_2023",
+      "paper": "https://proceedings.mlr.press/v211/kayalibay23a/kayalibay23a.pdf",
+      "venue": "L4DC 2023 PMLR 211",
+      "native_arm": "brax_two_link_reacher",
+      "native_mpc_evidence": "Section 5.4",
+      "family": "learned_estimator_trackability_mpc",
+      "full_belief_space_trajectory_optimization": false,
+      "author_code_revision": null,
+      "author_code_license": null,
+      "implementation": "not_implemented",
+      "admitted": false
+    }
+  ],
+  "admission_requirements": [
+    "source_and_artifact_provenance",
+    "equation_algorithm_map",
+    "native_task_parameters_with_assumption_labels",
+    "numerical_and_mechanism_validation",
+    "native_behavior_and_metrics_validation",
+    "common_task_departure_manifest",
+    "estimator_and_nondetection_semantics",
+    "finite_replacement_protocol_and_execution_lock"
+  ],
+  "evidence_report": "docs/INDEPENDENT_COMPARATOR_AUDIT.md",
+  "completed_new_simulation_episodes": 1,
+  "new_simulated_control_steps": 13,
+  "diagnostic_planner_replays": 7,
+  "scripted_sensor_conditions": 2,
+  "saved_stage_solver_validations": 5,
+  "latest_closed_loop_revalidation": "results/patil_closed_loop_validation_v3/analysis_summary.json",
+  "captured_qp_solver_validations": 2,
+  "latest_numerical_repair": "results/patil_qp_repair_v1/summary.json",
+  "last_executed_closed_loop_protocol": "configs/patil_closed_loop_validation_v3.json",
+  "latest_diagnostic": "results/patil_globalization_validation_v1/derived_findings.json",
+  "latest_numerical_candidate": "results/patil_globalization_validation_v1/summary.json"
+}

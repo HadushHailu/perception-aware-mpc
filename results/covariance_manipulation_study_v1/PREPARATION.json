@@ -1,0 +1,21 @@
+{
+  "status": "prepared_not_run",
+  "prepared_at_utc": "2026-12-09T02:53:35.202055+00:00",
+  "independent_seed_pairs": 20,
+  "scheduled_robot_episodes": 240,
+  "robot_episodes_started": 0,
+  "robot_episodes_completed": 0,
+  "MPC_calls": 0,
+  "evaluation_data_collected": false,
+  "targeted_tests_passed": 21,
+  "seed_history_matching_files_checked": 321,
+  "seed_field_overlaps": 0,
+  "source_integrity_verified": true,
+  "effective_settings_identical_to_admission": true,
+  "prior_estimator_and_admission_artifacts_unchanged": true,
+  "frozen_sha256": "66797a411830cb2c0732bef63fcb95c3e96bc85fc1af47c496f662206b5909ed",
+  "seed_pairs_sha256": "1ec3237f77a9cc202da3da470d6481f2411042401d215f89a530d3532b28357d",
+  "unattempted_ledger_sha256": "c78ac07cbbb85f3a6d41321808f060a5a2576ab07a27bcf0add3e16cd1836362",
+  "no_prospective_grasp_or_sensor_trajectories_previewed": true,
+  "scope": "Protocol/source freeze only; no fresh evaluation outcomes"
+}

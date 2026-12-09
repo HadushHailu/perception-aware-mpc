@@ -1,0 +1,245 @@
+{
+  "status": "estimator_engineering_checks_passed",
+  "qualification_passed": true,
+  "equation_fixture": {
+    "passed": true,
+    "maximum_absolute_error": 5.551115123125783e-17,
+    "provenance": "independent_hand_derived_scalar_fixture_not_author_program_output"
+  },
+  "nominal_generator_reference_sanity_passed": true,
+  "fixed_development_fit": {
+    "variance_scale": 3.232731461358079,
+    "unconstrained_variance_scale": 3.232731461358079,
+    "pairs": 1392,
+    "bounds": [
+      1.0,
+      100.0
+    ],
+    "weighting": "equal_per_available_pair",
+    "uses_state_truth": false,
+    "fit_scope": "caller_supplied_development_pairs_only"
+  },
+  "nominal_final_posterior_summary": {
+    "F-N": {
+      "coverage": {
+        "0.5": {
+          "covered": 33,
+          "independent_samples": 64,
+          "frequency": 0.515625,
+          "two_sided_binomial_p": 0.9006532462520334,
+          "exact_99_percent_interval": [
+            0.3509524266688422,
+            0.6779150208761513
+          ]
+        },
+        "0.8": {
+          "covered": 54,
+          "independent_samples": 64,
+          "frequency": 0.84375,
+          "two_sided_binomial_p": 0.4378001888100853,
+          "exact_99_percent_interval": [
+            0.694798012595228,
+            0.9393501563427019
+          ]
+        },
+        "0.95": {
+          "covered": 62,
+          "independent_samples": 64,
+          "frequency": 0.96875,
+          "two_sided_binomial_p": 0.7720650625321558,
+          "exact_99_percent_interval": [
+            0.8630832851074506,
+            0.998371439893167
+          ]
+        }
+      },
+      "mean_nees": 2.5833021979192905,
+      "rms_error_mm": 1.268295595925218,
+      "mean_logdet_P": -42.86769348854131
+    },
+    "F-D": {
+      "coverage": {
+        "0.5": {
+          "covered": 48,
+          "independent_samples": 64,
+          "frequency": 0.75,
+          "two_sided_binomial_p": 7.733076881287027e-05,
+          "exact_99_percent_interval": [
+            0.5875069563665916,
+            0.8740831230832353
+          ]
+        },
+        "0.8": {
+          "covered": 61,
+          "independent_samples": 64,
+          "frequency": 0.953125,
+          "two_sided_binomial_p": 0.0008493106135967096,
+          "exact_99_percent_interval": [
+            0.8388448611419026,
+            0.9946509578863004
+          ]
+        },
+        "0.95": {
+          "covered": 63,
+          "independent_samples": 64,
+          "frequency": 0.984375,
+          "two_sided_binomial_p": 0.37956419610302045,
+          "exact_99_percent_interval": [
+            0.8895651554468815,
+            0.999921682101014
+          ]
+        }
+      },
+      "mean_nees": 1.7923550481551174,
+      "rms_error_mm": 1.4401517427674728,
+      "mean_logdet_P": -41.008632037761885
+    },
+    "A-P": {
+      "coverage": {
+        "0.5": {
+          "covered": 36,
+          "independent_samples": 64,
+          "frequency": 0.5625,
+          "two_sided_binomial_p": 0.3817327947933377,
+          "exact_99_percent_interval": [
+            0.3953669535286839,
+            0.7200992810114424
+          ]
+        },
+        "0.8": {
+          "covered": 55,
+          "independent_samples": 64,
+          "frequency": 0.859375,
+          "two_sided_binomial_p": 0.27572532420766804,
+          "exact_99_percent_interval": [
+            0.7137537521501203,
+            0.9490722578954912
+          ]
+        },
+        "0.95": {
+          "covered": 62,
+          "independent_samples": 64,
+          "frequency": 0.96875,
+          "two_sided_binomial_p": 0.7720650625321558,
+          "exact_99_percent_interval": [
+            0.8630832851074506,
+            0.998371439893167
+          ]
+        }
+      },
+      "mean_nees": 2.463316466135633,
+      "rms_error_mm": 1.2792852701968322,
+      "mean_logdet_P": -42.67849592854853
+    },
+    "A-VB": {
+      "coverage": {
+        "0.5": {
+          "covered": 34,
+          "independent_samples": 64,
+          "frequency": 0.53125,
+          "two_sided_binomial_p": 0.7079807541347641,
+          "exact_99_percent_interval": [
+            0.36560836367663313,
+            0.6921261786729208
+          ]
+        },
+        "0.8": {
+          "covered": 54,
+          "independent_samples": 64,
+          "frequency": 0.84375,
+          "two_sided_binomial_p": 0.4378001888100853,
+          "exact_99_percent_interval": [
+            0.694798012595228,
+            0.9393501563427019
+          ]
+        },
+        "0.95": {
+          "covered": 62,
+          "independent_samples": 64,
+          "frequency": 0.96875,
+          "two_sided_binomial_p": 0.7720650625321558,
+          "exact_99_percent_interval": [
+            0.8630832851074506,
+            0.998371439893167
+          ]
+        }
+      },
+      "mean_nees": 2.6024293062401105,
+      "rms_error_mm": 1.2730388924130132,
+      "mean_logdet_P": -42.8799957616675
+    }
+  },
+  "fault_interface_checks": [
+    {
+      "method": "F-N",
+      "passed": true,
+      "outage_ticks": 12,
+      "Q_propagation_maximum_error": 4.235164736271502e-22,
+      "unobserved_mean_change": 0.0
+    },
+    {
+      "method": "F-D",
+      "passed": true,
+      "outage_ticks": 12,
+      "Q_propagation_maximum_error": 1.6940658945086007e-21,
+      "unobserved_mean_change": 0.0
+    },
+    {
+      "method": "A-P",
+      "passed": true,
+      "outage_ticks": 12,
+      "Q_propagation_maximum_error": 1.6940658945086007e-21,
+      "unobserved_mean_change": 0.0
+    },
+    {
+      "method": "A-VB",
+      "passed": true,
+      "outage_ticks": 12,
+      "Q_propagation_maximum_error": 8.470329472543003e-22,
+      "unobserved_mean_change": 0.0
+    }
+  ],
+  "minimum_posterior_eigenvalue": {
+    "F-N": 6.226812023536857e-07,
+    "F-D": 1.1571574743197596e-06,
+    "A-P": 6.227697259518866e-07,
+    "A-VB": 3.958202138703347e-07
+  },
+  "runtime_ms": {
+    "F-N": {
+      "mean": 0.18646849444536714,
+      "p95": 0.20163744848105125,
+      "updates": 7920
+    },
+    "F-D": {
+      "mean": 0.1799115730954318,
+      "p95": 0.19243050337536255,
+      "updates": 7920
+    },
+    "A-P": {
+      "mean": 0.20026111236839284,
+      "p95": 0.21269740245770663,
+      "updates": 7920
+    },
+    "A-VB": {
+      "mean": 0.3233223622980101,
+      "p95": 0.3454774006968364,
+      "updates": 7920
+    }
+  },
+  "counts": {
+    "development_streams": 12,
+    "nominal_streams": 64,
+    "fault_streams": 2,
+    "filter_evaluations": 264,
+    "robot_episodes": 0,
+    "MPC_calls": 0,
+    "parameter_searches": 0
+  },
+  "scientific_performance_used_as_acceptance_gate": false,
+  "known_R_reference_sanity_is_generator_check": true,
+  "calibrated_posterior_or_superiority_established": false,
+  "scope": "Independent implementation, interface and model-matched synthetic sanity checks; not a reproduction of published benchmark results or frozen study evaluation",
+  "evaluation_protocol_amended": false,
+  "controller_code_changed": false
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "condition": "S0",
+    "pipeline": "G-F",
+    "status": "completed",
+    "summary_sha256": "36a08bb66caf1041743ad362a17a6e9878798a24d9431e5b2db5f949db63c2cc"
+  },
+  {
+    "condition": "S2",
+    "pipeline": "G-F",
+    "status": "not_started"
+  },
+  {
+    "condition": "S2",
+    "pipeline": "G-A",
+    "status": "not_started"
+  }
+]

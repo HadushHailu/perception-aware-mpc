@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "source_integrity": true,
+  "exact_covariance_only_parameter_change": true,
+  "independent_mujoco_position_error_m": 2.220446049250313e-16,
+  "signed_outward_displacement_m": 0.00438657701655365,
+  "actual_outage_ticks_each": 8,
+  "robot_episodes": 2,
+  "probe_solves": 2,
+  "closed_loop_solves": 280,
+  "previous_nominal_archive": {
+    "passed": true,
+    "files": 262,
+    "inventory_sha256": "fb614fbdfc7783d7ececff0a4d40f6b019b43ced59a6fa72934625af7a1ac63c"
+  },
+  "previous_evaluation_archive": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "previous_setup_archive": {
+    "passed": true,
+    "files": 463,
+    "inventory_sha256": "a76dd7c03a8dcac58357a4a8a7681971583339610035878e00cedbd4cb45794d"
+  }
+}

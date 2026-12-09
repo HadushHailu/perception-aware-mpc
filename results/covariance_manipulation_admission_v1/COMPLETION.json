@@ -1,0 +1,33 @@
+{
+  "status": "admission_passed",
+  "completed_at_utc": "2026-12-09T02:18:38.094782+00:00",
+  "counts": {
+    "robot_episodes": 12,
+    "optimizer_calls": 1680,
+    "optimizer_rejections": 0,
+    "calibration_updates": 1736,
+    "replay_physics_transitions": 86800,
+    "clearance_state_samples": 86812,
+    "fresh_evaluation_episodes": 0
+  },
+  "strict_physical_successes": 12,
+  "all_prelisted_cases_completed": true,
+  "independent_audit_passed": true,
+  "fresh_evaluation_started": false,
+  "estimator_parameter_searches": 0,
+  "solver_or_geometry_changes": 0,
+  "prior_estimator_results_unchanged": true,
+  "frozen_sha256": "0cb73f0664cf8d44d77c5b4557bb27199b7cd37abd72ed0e275ca0a70f501f84",
+  "report_sha256": "6306d3d0e0adc1d9ec924c02cfba2f60ffe9044b32c322d10d96ccefeb4460d4",
+  "independent_audit_sha256": "962f580cbeb76735439767f3ffb915a8d5d2c6c2b68aa91348596fd1b70f841f",
+  "plotting_source_sha256": "35a4b4acbfcd56ea0c05c9da173191134d04936391e77d3cd32e38dbca8a8786",
+  "auditing_source_sha256": "df5f8d9018b8567b322ec489654fa2aabadf7e02f888af806b6de1daa1093e91",
+  "full_raw_output_directory": "/home/hadush/Desktop/Diagnosing_RL_Simulator_Faults/perception_mpc/outputs/covariance_manipulation_admission_v1",
+  "archive_omissions": [
+    "compiled model.mjb files",
+    "full integration states.npz files",
+    "per-body clearance.csv.gz traces",
+    "intermediate figure drafts"
+  ],
+  "scope": "One retired seed pair; finite engineering admission, no population-level manipulation comparison"
+}

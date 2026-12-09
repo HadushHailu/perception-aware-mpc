@@ -1,0 +1,83 @@
+[
+  {
+    "width_m": 0.22,
+    "grasp_seed": 901,
+    "minimum_robot_wall_distance_m": 0.02342324255511996,
+    "minimum_object_wall_distance_m": 0.14284669015881973,
+    "robot_body": "link5",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.22,
+    "grasp_seed": 902,
+    "minimum_robot_wall_distance_m": 0.02342324255511996,
+    "minimum_object_wall_distance_m": 0.12287123226622929,
+    "robot_body": "link5",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.22,
+    "grasp_seed": 903,
+    "minimum_robot_wall_distance_m": 0.02342324255511996,
+    "minimum_object_wall_distance_m": 0.12856531427106263,
+    "robot_body": "link5",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.18,
+    "grasp_seed": 901,
+    "minimum_robot_wall_distance_m": 0.04578305126612203,
+    "minimum_object_wall_distance_m": 0.15825225233899848,
+    "robot_body": "link5",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.18,
+    "grasp_seed": 902,
+    "minimum_robot_wall_distance_m": 0.04578305126612203,
+    "minimum_object_wall_distance_m": 0.1542969442084747,
+    "robot_body": "link5",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.18,
+    "grasp_seed": 903,
+    "minimum_robot_wall_distance_m": 0.04578305126612203,
+    "minimum_object_wall_distance_m": 0.12856531427106266,
+    "robot_body": "link5",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.14,
+    "grasp_seed": 901,
+    "minimum_robot_wall_distance_m": 0.06289304777468885,
+    "minimum_object_wall_distance_m": 0.1745920211561865,
+    "robot_body": "link6",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.14,
+    "grasp_seed": 902,
+    "minimum_robot_wall_distance_m": 0.06289304777468885,
+    "minimum_object_wall_distance_m": 0.16937418023518644,
+    "robot_body": "link6",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  },
+  {
+    "width_m": 0.14,
+    "grasp_seed": 903,
+    "minimum_robot_wall_distance_m": 0.06289304777468885,
+    "minimum_object_wall_distance_m": 0.1744060798331385,
+    "robot_body": "link6",
+    "wall": "wall_left_geom",
+    "robot_collision_geometries": 23
+  }
+]

@@ -1,0 +1,520 @@
+{
+  "reference_id": "patil_2014",
+  "updated": "2026-12-08",
+  "status": "sampling_and_trust_correction_saved_stages_failed_terminal_QP_consistency_closed_loop_unvalidated",
+  "implementation_label": "independent_paper_implementation_in_progress",
+  "complete_controller": true,
+  "native_reproduction_admitted": false,
+  "common_task_comparison_admitted": false,
+  "simulation_episodes": 8,
+  "sources": {
+    "paper": {
+      "url": "https://rll.berkeley.edu/~sachin/papers/Patil-ICRA2014.pdf",
+      "title": "Gaussian Belief Space Planning with Discontinuities in Sensing Domains",
+      "venue": "ICRA 2014",
+      "doi": "10.1109/ICRA.2014.6907816",
+      "inspection": "primary_author_hosted_manuscript_via_web",
+      "local_file_sha256": null
+    },
+    "appendix": {
+      "url": "https://rll.berkeley.edu/beliefopt/ICRA2014_appendix.pdf",
+      "inspection": "matching_title_authors_and_gain_derivation",
+      "provenance_note": "Appendix bibliography refers to the earlier ISRR submission; checked against the ICRA equations, not treated as executable author code",
+      "local_file_sha256": null
+    },
+    "author_publication_list": "https://rll.berkeley.edu/~sachin/",
+    "nearby_project_page": "https://rll.berkeley.edu/beliefopt/",
+    "nearby_repository": "https://github.com/gkahn13/bsp",
+    "artifact_audit": "Project page and repository README identify a separate WAFR covariance-free work; exact ICRA experiment code and license not verified. Repository subdirectory inspection was unavailable. No author code copied and no author contacted.",
+    "author_code_revision": null,
+    "author_code_license": null
+  },
+  "native_models": [
+    {
+      "id": "fixed_camera",
+      "platform": "stationary_planar_three_link_arm",
+      "state": [
+        "theta_1",
+        "theta_2",
+        "theta_3",
+        "object_x",
+        "object_y"
+      ],
+      "control": [
+        "omega_1",
+        "omega_2",
+        "omega_3"
+      ],
+      "measurement": [
+        "theta_1",
+        "theta_2",
+        "theta_3",
+        "object_x_minus_camera_x",
+        "object_y_minus_camera_y"
+      ],
+      "state_dimension": 5,
+      "control_dimension": 3,
+      "measurement_dimension": 5,
+      "packed_belief_dimension": 20,
+      "source": "Section VI-B(i), Eqs. (10a-b)"
+    },
+    {
+      "id": "rotating_camera",
+      "platform": "stationary_planar_three_link_arm_plus_rotating_base_camera",
+      "state": [
+        "theta_1",
+        "theta_2",
+        "theta_3",
+        "camera_theta",
+        "object_x",
+        "object_y"
+      ],
+      "control": [
+        "omega_1",
+        "omega_2",
+        "omega_3",
+        "camera_omega"
+      ],
+      "measurement": [
+        "theta_1",
+        "theta_2",
+        "theta_3",
+        "camera_theta",
+        "object_x_minus_camera_x",
+        "object_y_minus_camera_y"
+      ],
+      "state_dimension": 6,
+      "control_dimension": 4,
+      "measurement_dimension": 6,
+      "packed_belief_dimension": 27,
+      "source": "Section VI-B(ii), Eqs. (11a-b)",
+      "note": "Camera rotation affects visibility; Eq. (11b) does not rotate the object coordinate offsets."
+    }
+  ],
+  "source_derived_settings": {
+    "initial_time_intervals": {
+      "value": 12,
+      "provenance": "Fig. 9 arm timing rows"
+    },
+    "horizon_policy": {
+      "value": "shrinking_remaining_intervals",
+      "provenance": "Algorithm 1, tau through ell-1"
+    },
+    "replanning": {
+      "value": "every_time_step_apply_first_control",
+      "provenance": "Section V, Algorithm 1"
+    },
+    "homotopy_multiplier": {
+      "value": 3,
+      "provenance": "Section IV"
+    },
+    "homotopy_reset": {
+      "value": "alpha_init_each_replan",
+      "provenance": "Algorithm 1 line 2"
+    },
+    "belief_representation": {
+      "value": "mean_and_symmetric_principal_covariance_root_triangular_entries",
+      "provenance": "Section III"
+    },
+    "forecast_observations": {
+      "value": "maximum_likelihood",
+      "provenance": "Section III, Eq. (3)"
+    },
+    "objective": {
+      "value": "sum_t_0_to_ell_trace_Mt_Pt_plus_sum_t_0_to_ell_minus_1_ut_transpose_Nt_ut",
+      "provenance": "Section III following Eq. (4)"
+    },
+    "constraint_classes": {
+      "value": [
+        "belief_dynamics",
+        "terminal_mean_target_region",
+        "feasible_mean_states",
+        "feasible_controls"
+      ],
+      "provenance": "Eq. (4b)"
+    },
+    "optimizer_family": {
+      "value": "trust_region_penalty_SQP_with_visibility_homotopy",
+      "provenance": "Sections III-IV and Algorithm 1"
+    },
+    "negative_observation": {
+      "value": "sequential_halfspace_moment_matching_of_local_sensing_complement_during_execution",
+      "provenance": "Section V"
+    },
+    "source_does_not_supply": [
+      "probabilistic_obstacle_avoidance_evaluation",
+      "camera_packet_delay_or_random_dropout_extension",
+      "explicit_future_feedback_gain_optimization"
+    ]
+  },
+  "unrecovered_native_parameters": [
+    {
+      "id": "time_step_seconds",
+      "value": null,
+      "reason": "12 intervals recovered; physical dt not recovered"
+    },
+    {
+      "id": "arm_link_lengths_widths_base_pose",
+      "value": null
+    },
+    {
+      "id": "camera_position_orientation_fov_range",
+      "value": null
+    },
+    {
+      "id": "initial_joint_angles_and_camera_angle",
+      "value": null
+    },
+    {
+      "id": "initial_object_mean_truth_and_joint_object_covariance",
+      "value": null
+    },
+    {
+      "id": "process_noise_factor_Sx",
+      "value": null
+    },
+    {
+      "id": "measurement_noise_factor_Sz",
+      "value": null
+    },
+    {
+      "id": "state_and_control_limits",
+      "value": null
+    },
+    {
+      "id": "terminal_target_region_and_grasp_tolerance",
+      "value": null
+    },
+    {
+      "id": "covariance_and_effort_cost_matrices_Mt_Nt",
+      "value": null
+    },
+    {
+      "id": "initial_control_and_belief_trajectory",
+      "value": null
+    },
+    {
+      "id": "homotopy_alpha_init_epsilon_and_boundary_rule",
+      "value": null
+    },
+    {
+      "id": "trust_region_penalty_and_inner_solver_stopping_settings",
+      "value": null
+    },
+    {
+      "id": "beam_decomposition_and_local_complement_selection",
+      "value": null
+    },
+    {
+      "id": "native_failure_handling_and_compute_limits",
+      "value": null
+    },
+    {
+      "id": "arm_evaluation_repeat_count_and_raw_trajectories",
+      "value": null
+    }
+  ],
+  "reconstruction_choices": [
+    {
+      "configuration": "configs/patil_2014_reconstruction_v1.json",
+      "sha256": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+      "provenance": "declared_reconstruction_except_source_12_intervals_and_multiplier_3",
+      "frozen_before_optimizer_trials": true,
+      "retuned_after_outcomes": false
+    }
+  ],
+  "reconstruction_choices_frozen": true,
+  "implemented_components": [
+    "validated_gaussian_container",
+    "principal_root_and_packing",
+    "source_masked_covariance_gain",
+    "binary_innovation_update",
+    "signed_distance_sigmoid",
+    "fixed_and_rotating_camera_mean_and_covariance_prediction",
+    "candidate_mean_visibility_callback",
+    "single_halfspace_gaussian_moments",
+    "sequential_halfspace_moment_matching",
+    "cause_aware_negative_observation_gate",
+    "relative_joint_forward_kinematics",
+    "opaque_link_visibility_event_decomposition",
+    "visible_union_exterior_signed_distance",
+    "local_complement_with_shared_exterior_witness",
+    "controls_only_belief_shooting_and_cost_sensitivities",
+    "trust_region_penalty_SQP_and_homotopy",
+    "checked_degenerate_QP_fallback",
+    "public_controller_configuration_only",
+    "shrinking_horizon_runner_and_observation_adapter",
+    "bounded_initial_plan_replay",
+    "scripted_acquisition_to_posterior_nondetection_dropout_mechanism_check",
+    "physical_first_order_stopping_safeguard",
+    "bounded_actual_merit_backtracking",
+    "stable_nearest_visibility_feature_metadata",
+    "cross_visibility_feature_secant_guard",
+    "structured_sampled_branch_epigraph_steps",
+    "feature_consistent_geometry_gradients",
+    "reverse_Riccati_distance_sensitivity_without_inverse_prior",
+    "finite_neighborhood_convex_normal_multiplier_check",
+    "independent_saved_plan_and_certificate_audit",
+    "complete_failed_QP_primal_dual_capture",
+    "independent_convex_QP_certificate_audit",
+    "polished_QP_certificate_admission_independent_of_seed_solver_status",
+    "bounded_rejected_trial_branch_point_memory",
+    "backtracked_step_scale_trust_contraction",
+    "sample_memory_pruning_at_certificate_radius_refinement"
+  ],
+  "pending_components": [
+    "complete_terminal_epigraph_QP_capture_and_independent_certificate_before_more_plans",
+    "closed_loop_informative_nondetection_coverage",
+    "source_parameter_and_artifact_fidelity_audit",
+    "native_behavior_and_metrics_validation",
+    "Franka_transfer_manifest_and_adapter"
+  ],
+  "implementation_conventions": {
+    "packed_root_order": "lower_triangle_column_major",
+    "numerical_regularization": "no_jitter_or_positive_variance_floor; root_clips_only_negative_eigenvalues_within_roundoff_tolerance",
+    "measurement_noise": "must_have_positive_definite_covariance_in_current_numerical_core",
+    "correlated_measurement_noise": "literal_paper_gain; binary_partial_missing_row_deletion_equivalence_is_only_validated_for_independent_channel_noise. Resolve_noise_model_before_execution.",
+    "visibility_boundary": "sd_equal_zero_has_relaxed_weight_half_and_cannot_satisfy_binary_agreement_epsilon_below_half",
+    "truncation": "exact_single_halfspace_moments_then_Gaussian_approximation; general_sequential_intersection_is_order_dependent; extreme_tail_precision_failure_raises",
+    "missing_data": "random_camera_outage_packet_loss_and_unknown_cause_do_not_trigger_geometric_truncation",
+    "test_numbers": "all_numerical_values_in_tests_are_synthetic_math_fixtures_not_native_parameters",
+    "geometry": "declared_opaque_rectangles_and_event_ray_camera_decomposition",
+    "transcription": "controls_only_shooting_with_exact_forward_belief_recursion_not_author_direct_transcription",
+    "SQP": "hard_state_actuator_bounds_L1_terminal_slacks_trust_region_damped_Lagrangian_BFGS",
+    "qp_repair": "same_QP_SLSQP_seed_feasible_active_set_polishing_pivoted_QR_and_primal_dual_complementarity_checks",
+    "qp_repair_tolerances": {
+      "primal": 1e-07,
+      "stationarity": 1e-05,
+      "complementarity": 1e-05
+    },
+    "homotopy": "source_Algorithm_1_post_multiplier_forward_reintegration_and_binary_agreement_audit",
+    "sensor_noise": "reconstruction_uses_independent_positive_measurement_noise_resolving_partial_row_deletion_semantics_for_this_case"
+  },
+  "validation": {
+    "suite": "tests/test_patil_belief.py",
+    "report": "results/patil_belief_core_v1/validation.json",
+    "kind": "sampling_and_trust_correction_two_saved_stages_failed_with_invalid_cut_weights_and_non_descent_QP_directions",
+    "native_task_behavior_validated": false,
+    "author_code_equivalence_established": false,
+    "performance_claims_admitted": false,
+    "targeted_tests": "results/patil_globalization_validation_v1/postprocessing_tests.json",
+    "original_attempts": "results/patil_native_reconstruction_v1/summary.json",
+    "repaired_planner_replays": "results/patil_initial_plan_replay_v1/summary.json",
+    "closed_loop_report": "results/patil_closed_loop_validation_v3/analysis_summary.json"
+  },
+  "next_bounded_milestone": "Capture and independently certify the terminal saved epigraph QPs with complete primal/dual/cut data and a zero-direction reference. Resolve backend-success, simplex and model-descent disagreement before another full plan or closed-loop episode; preserve the failed sampling/trust validation and continue source/artifact qualification.",
+  "evidence_document": "docs/PATIL_REFERENCE_IMPLEMENTATION.md",
+  "controller_closed_loop_validated": false,
+  "completed_simulation_episodes": 1,
+  "simulated_control_steps": 13,
+  "repaired_initial_plan_replays": 2,
+  "latest_evidence_document": "docs/PATIL_GLOBALIZATION_VALIDATION.md",
+  "closed_loop_validation": {
+    "protocol": "configs/patil_closed_loop_validation_v1.json",
+    "analysis": "results/patil_closed_loop_validation_v1/analysis_summary.json",
+    "new_cases_attempted": 2,
+    "fixed_camera": "passed_12_steps_and_40mm_reaching_tolerance",
+    "rotating_camera": "stopped_after_one_action_on_later_SQP_iteration_limit",
+    "trace_integrity": "both_passed",
+    "informative_nondetection_exercised": false,
+    "reruns_or_parameter_tuning": false,
+    "seed_role": "reused_engineering_cases_not_independent_performance_samples"
+  },
+  "diagnostic_planner_replays": 7,
+  "scripted_sensor_mechanism": {
+    "protocol": "configs/patil_mechanism_diagnostic_v1.json",
+    "report": "results/patil_mechanism_diagnostic_v1/sensor/sensor_mechanism.json",
+    "passed": true,
+    "paired_acquisition_conditions": 2,
+    "closed_loop_coverage_established": false,
+    "new_robot_episodes": 0,
+    "performance_or_calibration_claim": false
+  },
+  "saved_failure_diagnostic": {
+    "report": "results/patil_mechanism_diagnostic_v1/diagnostic_summary.json",
+    "exact_replay": true,
+    "small_scale_derivatives_passed": true,
+    "trust_limited_convergence_flags_insufficient": true,
+    "visibility_model_disagreement_observed": true,
+    "controller_or_settings_changed": false,
+    "convergence_repaired": false
+  },
+  "solver_safeguards": {
+    "protocol": "configs/patil_solver_safeguards_v1.json",
+    "report": "results/patil_solver_safeguards_v1/summary.json",
+    "tests_passed": 42,
+    "saved_replays": 1,
+    "replay_status": "trust_region_stalled",
+    "replay_validation_passed": false,
+    "converged_stages": 0,
+    "new_robot_episodes": 0,
+    "physical_settings_and_limits_changed": false,
+    "post_outcome_retuning_or_retries": false,
+    "stopping_rule_corrected": true,
+    "boundary_step_safeguards_implemented": true,
+    "nonsmooth_convergence_resolved": false
+  },
+  "saved_stage_solver_validations": 5,
+  "nonsmooth_resolution": {
+    "protocol": "configs/patil_nonsmooth_validation_v3.json",
+    "report": "results/patil_nonsmooth_validation_v3/summary.json",
+    "independent_audit": "results/patil_nonsmooth_validation_v3/independent_audit.json",
+    "targeted_tests_passed": 57,
+    "saved_problem_replay_accepted": true,
+    "captured_failure_resolved": true,
+    "full_replay_wall_s": 21.81575380700815,
+    "optimized_stage_iterations": [
+      24,
+      32,
+      10,
+      29,
+      19
+    ],
+    "optimized_slopes": [
+      1,
+      3,
+      9,
+      27,
+      81
+    ],
+    "final_audit_slope": 243,
+    "finite_pose_sampling_radius_rad": 1e-07,
+    "stationarity_scope": "finite_sampled_local_model_not_exact_Clarke_or_global_optimality",
+    "new_robot_episodes": 0,
+    "full_closed_loop_revalidated": false,
+    "real_time_readiness_established": false,
+    "numerical_extension_requires_fidelity_review": true,
+    "preserved_failed_versions": [
+      "results/patil_nonsmooth_validation_v1",
+      "results/patil_nonsmooth_validation_v2"
+    ]
+  },
+  "closed_loop_revalidation": {
+    "protocol": "configs/patil_closed_loop_validation_v2.json",
+    "summary": "results/patil_closed_loop_validation_v2/summary.json",
+    "analysis": "results/patil_closed_loop_validation_v2/analysis_summary.json",
+    "failure_analysis": "results/patil_closed_loop_validation_v2/failure_analysis.json",
+    "new_cases_attempted": 2,
+    "completed_cases": 0,
+    "applied_steps": 0,
+    "accepted_plans": 0,
+    "fixed_camera": "initial_QP_fallback_failure_at_slope_27_iteration_38",
+    "rotating_camera": "initial_QP_fallback_failure_at_slope_27_iteration_39",
+    "closed_loop_revalidation_passed": false,
+    "frozen_source_hashes_passed": true,
+    "candidate_reconstruction_checks_passed": true,
+    "intermediate_stage_certificates_verified": 6,
+    "full_failed_QP_certificate_independently_verified": false,
+    "informative_nondetection_exercised": false,
+    "measurement_or_actual_posterior_replay_exercised": false,
+    "targeted_tests_passed": 58,
+    "reruns_or_parameter_tuning": false,
+    "seed_role": "reused_engineering_cases_not_independent_performance_samples"
+  },
+  "captured_qp_solver_validations": 2,
+  "qp_acceptance_repair": {
+    "capture_protocol": "configs/patil_qp_capture_v1.json",
+    "capture_summary": "results/patil_qp_capture_v1/summary.json",
+    "repair_protocol": "configs/patil_qp_repair_v1.json",
+    "repair_summary": "results/patil_qp_repair_v1/summary.json",
+    "original_failure_reproduced_exactly_in_both_cases": true,
+    "complete_polished_QP_certificates_independently_verified": true,
+    "unchanged_polished_points_and_multipliers": true,
+    "legacy_SLSQP_flag_required_after_polishing": false,
+    "polished_point_must_pass_complete_certificate": true,
+    "original_primal_stationarity_complementarity_thresholds_unchanged": true,
+    "new_full_plan_calls_with_repaired_policy": 0,
+    "new_robot_episodes": 0,
+    "captured_QP_validation_solves": 2,
+    "targeted_tests_passed": 67,
+    "closed_loop_revalidation_passed": false,
+    "next_closed_loop_protocol": "configs/patil_closed_loop_validation_v3.json",
+    "next_protocol_executed": true
+  },
+  "post_QP_repair_closed_loop_validation": {
+    "protocol": "configs/patil_closed_loop_validation_v3.json",
+    "summary": "results/patil_closed_loop_validation_v3/summary.json",
+    "analysis": "results/patil_closed_loop_validation_v3/analysis_summary.json",
+    "stop_analysis": "results/patil_closed_loop_validation_v3/stop_analysis.json",
+    "cases_attempted": 2,
+    "completed_cases": 0,
+    "applied_steps": 0,
+    "accepted_plans": 0,
+    "fixed_camera_status": "initial_inner_iteration_limit_at_slope_27_40_iterations",
+    "rotating_camera_status": "initial_inner_iteration_limit_at_slope_27_40_iterations",
+    "closed_loop_validation_passed": false,
+    "former_QP_rejection_points_now_admitted": true,
+    "former_failure_control_iterates_match_exactly": true,
+    "final_pretrial_stationarity_residuals": [
+      0.0004799086458064177,
+      0.0004799086537820244
+    ],
+    "stationarity_tolerance": 1e-05,
+    "independent_candidate_reconstruction_passed": true,
+    "converged_intermediate_stage_certificates_verified": 6,
+    "final_pretrial_convergence_checks_passed": false,
+    "negative_observation_or_measurement_update_exercised": false,
+    "test_report_reused": "results/patil_qp_repair_v1/targeted_tests.json",
+    "test_sources_unchanged": true,
+    "retries_or_tuning": false,
+    "new_offline_diagnostic_optimizer_calls": 0
+  },
+  "directional_source_audit": {
+    "protocol": "configs/patil_directional_audit_v1.json",
+    "summary": "results/patil_directional_audit_v1/summary.json",
+    "findings": "results/patil_directional_audit_v1/directional_findings.json",
+    "saved_rows_audited": 10,
+    "production_forecast_rollouts": 290,
+    "independent_information_forecast_rollouts": 290,
+    "independent_covariance_sensitivity_rollouts": 144,
+    "maximum_information_cost_error": 1.7763568394002505e-15,
+    "saved_line_search_actual_replay_max_error": 0.0,
+    "maximum_covariance_sensitivity_error": 7.105274701935116e-09,
+    "observed_nearby_unrepresented_feature_crossing": true,
+    "accepted_short_step_does_not_shrink_trust_radius": true,
+    "controller_or_parameter_changes": false,
+    "new_optimizer_calls": 0,
+    "new_robot_episodes": 0,
+    "independent_nonlinear_optimizer_solution_obtained": false,
+    "exact_author_code_equivalence_established": false,
+    "source_review_sections": [
+      "ICRA_2014_III_IV_V_Algorithm_1",
+      "matching_masked_gain_appendix"
+    ],
+    "artifact_recheck": "Project landing page and repository README describe WAFR; planar/arm directories and recursive API were inaccessible. Exact ICRA content not verified or ruled out."
+  },
+  "sampling_trust_correction": {
+    "protocol": "configs/patil_globalization_validation_v1.json",
+    "summary": "results/patil_globalization_validation_v1/summary.json",
+    "findings": "results/patil_globalization_validation_v1/derived_findings.json",
+    "reporting_amendment": "configs/patil_globalization_postprocessing_amendment_v1.json",
+    "saved_stage_solves": 2,
+    "converged_stages": 0,
+    "validation_passed": false,
+    "statuses": [
+      "nonstationary_no_bundle_descent",
+      "nonstationary_no_bundle_descent"
+    ],
+    "iterations": [
+      18,
+      16
+    ],
+    "wall_s": [
+      4.594670685008168,
+      4.092263643004117
+    ],
+    "candidate_forecast_feasibility_and_sample_locality_passed": true,
+    "terminal_QRQP_reported_success": true,
+    "terminal_cut_weights_and_descent_checks_passed": false,
+    "complete_terminal_QP_capture_available": false,
+    "numerical_settings_retuned_after_results": false,
+    "physical_model_objective_bounds_or_tolerances_relaxed": false,
+    "reporting_failure_recovered_without_repeating_completed_case": true,
+    "targeted_tests_before_first_solve": 76,
+    "targeted_tests_after_reporting_repair_before_remaining_solve": 78,
+    "new_full_plan_calls": 0,
+    "new_robot_episodes": 0,
+    "applied_commands": 0,
+    "full_controller_completion_validated": false
+  }
+}

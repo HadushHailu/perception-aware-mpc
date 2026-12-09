@@ -1,0 +1,10 @@
+{
+  "phase": "first_saved_stage_postprocessing_before_remaining_case",
+  "saved_case": "fixed_camera",
+  "error": "TypeError: unsupported operand type(s) for -: float and NoneType",
+  "location": "audit_patil_nonsmooth.audit_certificate residual_record_matches",
+  "recorded_from": "original command traceback",
+  "fixed_camera_solver_repeated": false,
+  "numerical_controller_or_settings_changed": false,
+  "recovery_amendment": "configs/patil_globalization_postprocessing_amendment_v1.json"
+}

@@ -1,0 +1,601 @@
+[
+  {
+    "case": "nominal",
+    "result": {
+      "task": "passage_width_v2",
+      "controller": "belief-grasp-directional",
+      "ideal_initial_grasp": true,
+      "success": true,
+      "completed": true,
+      "placed": true,
+      "collision": false,
+      "collision_events": [],
+      "duration_s": 14.100000000001378,
+      "placement_error_xy_m": 0.005490774834191668,
+      "placement_error_z_m": 0.00014480434019137345,
+      "object_linear_speed_m_s": 2.2598386481150598e-14,
+      "object_angular_speed_rad_s": 9.874990344986e-16,
+      "object_path_length_m": 1.0194303390924968,
+      "mujoco_version": "3.2.7",
+      "command_compute_mean_ms": 0.39704326286966457,
+      "grasp_displacement_known_to_controller": false,
+      "execution": {
+        "mode": "deadline",
+        "worker": "single persistent thread; one in-flight solve; chronological observation catch-up",
+        "budget_s": 0.1,
+        "max_plan_age_s": 0.12,
+        "application_jitter_tolerance_s": 0.002,
+        "injected_delay_s": 0.0,
+        "jobs": 140,
+        "deadline_misses": 0,
+        "applied_jobs": 140,
+        "stale_jobs": 0,
+        "application_deadline_misses": 0,
+        "maximum_wall_lag_s": 0.01543936400412349,
+        "shutdown_wait_s": 0.00031358699925476685,
+        "worker_error": null,
+        "initial_actuation": "first eligible result applied at a subsequent control tick; initial servo target held",
+        "fallback": "previous applied position/gripper target; task clock/release do not advance on rejected jobs",
+        "safety_certificate": false
+      },
+      "numerical_failure": false,
+      "recording": {
+        "directory": "recording",
+        "schema_version": 1,
+        "controller_timing_excludes_capture": true,
+        "execution_regime": "deadline-aware wall-paced physics with asynchronous planning",
+        "capture_wall_s": 0.3797813038327149
+      },
+      "passage": {
+        "valid_traversal": true,
+        "entry_crossed": true,
+        "exit_crossed": true,
+        "bypass_detected": false,
+        "minimum_object_wall_distance_m": 0.027523155983064145,
+        "minimum_inside_object_wall_distance_m": 0.027523155983064145,
+        "minimum_opening_footprint_clearance_m": 0.05504631196612831,
+        "crossings": [
+          {
+            "plane": "entry",
+            "time_s": 4.533999999999723,
+            "fits": true,
+            "opening_clearance_m": 0.05668923512554644
+          },
+          {
+            "plane": "exit",
+            "time_s": 4.937999999999678,
+            "fits": true,
+            "opening_clearance_m": 0.05775126413877099
+          }
+        ]
+      },
+      "success_without_passage_requirement": true,
+      "grasp_offset_hand_m_evaluator_only": [
+        -0.01096377983630033,
+        -0.00920515337699679,
+        -0.001296159137805626
+      ],
+      "robot_source": {
+        "repository": "https://github.com/google-deepmind/mujoco_menagerie",
+        "commit": "526cc497b73413ecd990200b926be9357c6e6b26",
+        "subdirectory": "franka_emika_panda"
+      },
+      "optimizer": {
+        "solves": 140,
+        "failures": 0,
+        "solve_mean_ms": 42.60143400715606,
+        "solve_max_ms": 63.451422000071034,
+        "deadline_misses": 0
+      },
+      "controller_valid": true,
+      "task_success": true,
+      "disturbed_scenario": true,
+      "sensor_seed": 1001,
+      "belief_model": "local grasp position filtering; frozen object-prediction covariance clearance heuristic",
+      "expected_camera_delay_s": 0.0,
+      "covariance_delivery_delay_steps": 0,
+      "covariance_initial_inflight_frames": "no future acquisitions forecast; actual delivered frames replayed",
+      "measurement_time_handling": "replay",
+      "timestamp_estimator": {
+        "accepted": 280,
+        "rejected_old": 0,
+        "rejected_duplicate": 0,
+        "rejected_invalid": 0,
+        "max_age_s": 0.0,
+        "retained_ticks": 11,
+        "lag_s": 1.0
+      },
+      "horizon_risk_budget": 0.05,
+      "position_estimation_rmse_m": 0.0032630990072302687,
+      "tightening_max_m": 0.028396826355831906,
+      "future_camera_updates_assumed": false,
+      "motion_covariance_mode": "calibrated",
+      "constraint_mode": "directional",
+      "chance_constraint_scope": "object/obstacle and object/table surrogates; deterministic hand constraints unchanged",
+      "invalid_capture_motion": 0,
+      "covariance_risk_guarantee": false,
+      "observation_hold_updates": 0,
+      "reference_progress_s": 13.999999999999966
+    },
+    "score": {
+      "schema_version": 1,
+      "controller": "belief-grasp-directional",
+      "execution_mode": "deadline",
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "legacy_success": true,
+      "deadline_compliant_task_success": true,
+      "offline_compute_budget_compliant_task_success": null,
+      "collision": false,
+      "forbidden_contact_pairs": 0,
+      "maximum_penetration_mm": -0.0,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 282,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 14.0,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "placement_error_xy_mm": 5.490774834191669,
+      "duration_s": 14.100000000001378,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "main_loop_update": {
+        "count": 141,
+        "mean_ms": 0.39704326286966457,
+        "median_ms": 0.3695519990287721,
+        "p95_ms": 0.5625669946311973,
+        "p99_ms": 0.7440481975208965,
+        "max_ms": 0.7761250017210841
+      },
+      "optimizer": {
+        "count": 140,
+        "mean_ms": 42.60143400715606,
+        "median_ms": 43.23907850266551,
+        "p95_ms": 56.29726894912892,
+        "p99_ms": 59.287247181055115,
+        "max_ms": 63.451422000071034
+      },
+      "planning_job_latency": {
+        "count": 140,
+        "mean_ms": 42.95389427118477,
+        "median_ms": 43.63572099828161,
+        "p95_ms": 56.63043244967411,
+        "p99_ms": 59.81104146856521,
+        "max_ms": 63.79844700131798
+      },
+      "planning_deadline_misses": 0,
+      "stale_plan_rejections": 0,
+      "application_deadline_misses": 0,
+      "observation_hold_updates": 0,
+      "execution_outcomes": {
+        "applied": 140,
+        "bootstrap_hold": 1
+      },
+      "maximum_wall_lag_s": 0.01543936400412349,
+      "endpoint_scope": "Physical task outcome, numerical reliability and execution deadlines are distinct; no safety guarantee"
+    },
+    "audit": {
+      "passed": true,
+      "samples": 7192,
+      "physics_transitions": 7050,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "497f6074a6fbcc4086707316650b2aa532268af0a67b4bb807ee218c3a3529b8"
+    }
+  },
+  {
+    "case": "combined",
+    "result": {
+      "task": "passage_width_v2",
+      "controller": "belief-grasp-directional",
+      "ideal_initial_grasp": true,
+      "success": true,
+      "completed": true,
+      "placed": true,
+      "collision": false,
+      "collision_events": [],
+      "duration_s": 16.100000000001955,
+      "placement_error_xy_m": 0.0061139233622704,
+      "placement_error_z_m": 0.00014480434019137345,
+      "object_linear_speed_m_s": 2.2489624182707044e-14,
+      "object_angular_speed_rad_s": 9.657147455252118e-16,
+      "object_path_length_m": 1.0283147995573692,
+      "mujoco_version": "3.2.7",
+      "command_compute_mean_ms": 0.3921259500564261,
+      "grasp_displacement_known_to_controller": false,
+      "execution": {
+        "mode": "deadline",
+        "worker": "single persistent thread; one in-flight solve; chronological observation catch-up",
+        "budget_s": 0.1,
+        "max_plan_age_s": 0.12,
+        "application_jitter_tolerance_s": 0.002,
+        "injected_delay_s": 0.0,
+        "jobs": 160,
+        "deadline_misses": 0,
+        "applied_jobs": 140,
+        "stale_jobs": 0,
+        "application_deadline_misses": 0,
+        "maximum_wall_lag_s": 0.006958014993870165,
+        "shutdown_wait_s": 0.00022109800192993134,
+        "worker_error": null,
+        "initial_actuation": "first eligible result applied at a subsequent control tick; initial servo target held",
+        "fallback": "previous applied position/gripper target; task clock/release do not advance on rejected jobs",
+        "safety_certificate": false
+      },
+      "numerical_failure": false,
+      "recording": {
+        "directory": "recording",
+        "schema_version": 1,
+        "controller_timing_excludes_capture": true,
+        "execution_regime": "deadline-aware wall-paced physics with asynchronous planning",
+        "capture_wall_s": 0.4275098145881202
+      },
+      "passage": {
+        "valid_traversal": true,
+        "entry_crossed": true,
+        "exit_crossed": true,
+        "bypass_detected": false,
+        "minimum_object_wall_distance_m": 0.027049330050210523,
+        "minimum_inside_object_wall_distance_m": 0.027049330050210523,
+        "minimum_opening_footprint_clearance_m": 0.05409866010042107,
+        "crossings": [
+          {
+            "plane": "entry",
+            "time_s": 5.029999999999668,
+            "fits": true,
+            "opening_clearance_m": 0.05548084096378526
+          },
+          {
+            "plane": "exit",
+            "time_s": 6.91599999999946,
+            "fits": true,
+            "opening_clearance_m": 0.05563950937237688
+          }
+        ]
+      },
+      "success_without_passage_requirement": true,
+      "grasp_offset_hand_m_evaluator_only": [
+        -0.01096377983630033,
+        -0.00920515337699679,
+        -0.001296159137805626
+      ],
+      "robot_source": {
+        "repository": "https://github.com/google-deepmind/mujoco_menagerie",
+        "commit": "526cc497b73413ecd990200b926be9357c6e6b26",
+        "subdirectory": "franka_emika_panda"
+      },
+      "optimizer": {
+        "solves": 141,
+        "failures": 0,
+        "solve_mean_ms": 42.997167134555944,
+        "solve_max_ms": 68.89184399915393,
+        "deadline_misses": 0
+      },
+      "controller_valid": true,
+      "task_success": true,
+      "disturbed_scenario": true,
+      "sensor_seed": 1001,
+      "belief_model": "local grasp position filtering; frozen object-prediction covariance clearance heuristic",
+      "expected_camera_delay_s": 0.3,
+      "covariance_delivery_delay_steps": 3,
+      "covariance_initial_inflight_frames": "no future acquisitions forecast; actual delivered frames replayed",
+      "measurement_time_handling": "replay",
+      "timestamp_estimator": {
+        "accepted": 290,
+        "rejected_old": 0,
+        "rejected_duplicate": 0,
+        "rejected_invalid": 0,
+        "max_age_s": 0.3000000000000007,
+        "retained_ticks": 11,
+        "lag_s": 1.0
+      },
+      "horizon_risk_budget": 0.05,
+      "position_estimation_rmse_m": 0.015514153359240859,
+      "tightening_max_m": 0.028261460834341615,
+      "future_camera_updates_assumed": false,
+      "motion_covariance_mode": "calibrated",
+      "constraint_mode": "directional",
+      "chance_constraint_scope": "object/obstacle and object/table surrogates; deterministic hand constraints unchanged",
+      "invalid_capture_motion": 0,
+      "covariance_risk_guarantee": false,
+      "observation_hold_updates": 19,
+      "reference_progress_s": 13.999999999999966
+    },
+    "score": {
+      "schema_version": 1,
+      "controller": "belief-grasp-directional",
+      "execution_mode": "deadline",
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "legacy_success": true,
+      "deadline_compliant_task_success": true,
+      "offline_compute_budget_compliant_task_success": null,
+      "collision": false,
+      "forbidden_contact_pairs": 0,
+      "maximum_penetration_mm": -0.0,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 292,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 16.0,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "placement_error_xy_mm": 6.1139233622704,
+      "duration_s": 16.100000000001955,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 141,
+      "main_loop_update": {
+        "count": 161,
+        "mean_ms": 0.3921259500564261,
+        "median_ms": 0.37408900243462995,
+        "p95_ms": 0.5402050010161474,
+        "p99_ms": 0.8748235995881275,
+        "max_ms": 1.6458859972772188
+      },
+      "optimizer": {
+        "count": 141,
+        "mean_ms": 42.997167134555944,
+        "median_ms": 44.48927100020228,
+        "p95_ms": 55.25319000298623,
+        "p99_ms": 59.794642199994996,
+        "max_ms": 68.89184399915393
+      },
+      "planning_job_latency": {
+        "count": 160,
+        "mean_ms": 38.49178805016891,
+        "median_ms": 42.208756000036374,
+        "p95_ms": 55.421907848722185,
+        "p99_ms": 60.0763199935318,
+        "max_ms": 69.28554600017378
+      },
+      "planning_deadline_misses": 0,
+      "stale_plan_rejections": 0,
+      "application_deadline_misses": 0,
+      "observation_hold_updates": 19,
+      "execution_outcomes": {
+        "applied": 140,
+        "observation_hold": 21
+      },
+      "maximum_wall_lag_s": 0.006958014993870165,
+      "endpoint_scope": "Physical task outcome, numerical reliability and execution deadlines are distinct; no safety guarantee"
+    },
+    "audit": {
+      "passed": true,
+      "samples": 8212,
+      "physics_transitions": 8050,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "85986ce57abc521504fa64b63a43c3f41142cd5cdc7fc953e76df01b7a53a278"
+    }
+  },
+  {
+    "case": "injected_overrun",
+    "result": {
+      "task": "passage_width_v2",
+      "controller": "belief-grasp-directional",
+      "ideal_initial_grasp": true,
+      "success": false,
+      "completed": false,
+      "placed": false,
+      "collision": false,
+      "collision_events": [],
+      "duration_s": 1.0000000000000007,
+      "placement_error_xy_m": 0.400793357900774,
+      "placement_error_z_m": 0.10486998060707486,
+      "object_linear_speed_m_s": 1.6168630359262275e-06,
+      "object_angular_speed_rad_s": 8.185652479040068e-06,
+      "object_path_length_m": 0.00779414985644247,
+      "mujoco_version": "3.2.7",
+      "command_compute_mean_ms": 0.4595099999278318,
+      "grasp_displacement_known_to_controller": false,
+      "execution": {
+        "mode": "deadline",
+        "worker": "single persistent thread; one in-flight solve; chronological observation catch-up",
+        "budget_s": 0.1,
+        "max_plan_age_s": 0.12,
+        "application_jitter_tolerance_s": 0.002,
+        "injected_delay_s": 0.2,
+        "jobs": 4,
+        "deadline_misses": 4,
+        "applied_jobs": 0,
+        "stale_jobs": 0,
+        "application_deadline_misses": 0,
+        "maximum_wall_lag_s": 0.0029832220025127754,
+        "shutdown_wait_s": 0.14605408899660688,
+        "worker_error": null,
+        "initial_actuation": "first eligible result applied at a subsequent control tick; initial servo target held",
+        "fallback": "previous applied position/gripper target; task clock/release do not advance on rejected jobs",
+        "safety_certificate": false
+      },
+      "numerical_failure": false,
+      "recording": {
+        "directory": "recording",
+        "schema_version": 1,
+        "controller_timing_excludes_capture": true,
+        "execution_regime": "deadline-aware wall-paced physics with asynchronous planning",
+        "capture_wall_s": 0.02939697407418862
+      },
+      "passage": {
+        "valid_traversal": false,
+        "entry_crossed": false,
+        "exit_crossed": false,
+        "bypass_detected": false,
+        "minimum_object_wall_distance_m": 0.12226888261464183,
+        "minimum_inside_object_wall_distance_m": null,
+        "minimum_opening_footprint_clearance_m": null,
+        "crossings": []
+      },
+      "success_without_passage_requirement": false,
+      "grasp_offset_hand_m_evaluator_only": [
+        -0.01096377983630033,
+        -0.00920515337699679,
+        -0.001296159137805626
+      ],
+      "robot_source": {
+        "repository": "https://github.com/google-deepmind/mujoco_menagerie",
+        "commit": "526cc497b73413ecd990200b926be9357c6e6b26",
+        "subdirectory": "franka_emika_panda"
+      },
+      "optimizer": {
+        "solves": 4,
+        "failures": 0,
+        "solve_mean_ms": 46.03404774934461,
+        "solve_max_ms": 52.92707400076324,
+        "deadline_misses": 0
+      },
+      "controller_valid": true,
+      "task_success": false,
+      "disturbed_scenario": true,
+      "sensor_seed": 1001,
+      "belief_model": "local grasp position filtering; frozen object-prediction covariance clearance heuristic",
+      "expected_camera_delay_s": 0.0,
+      "covariance_delivery_delay_steps": 0,
+      "covariance_initial_inflight_frames": "no future acquisitions forecast; actual delivered frames replayed",
+      "measurement_time_handling": "replay",
+      "timestamp_estimator": {
+        "accepted": 20,
+        "rejected_old": 0,
+        "rejected_duplicate": 0,
+        "rejected_invalid": 0,
+        "max_age_s": 0.0,
+        "retained_ticks": 10,
+        "lag_s": 1.0
+      },
+      "horizon_risk_budget": 0.05,
+      "position_estimation_rmse_m": 0.002641919012027862,
+      "tightening_max_m": 0.028221269770759113,
+      "future_camera_updates_assumed": false,
+      "motion_covariance_mode": "calibrated",
+      "constraint_mode": "directional",
+      "chance_constraint_scope": "object/obstacle and object/table surrogates; deterministic hand constraints unchanged",
+      "invalid_capture_motion": 0,
+      "covariance_risk_guarantee": false,
+      "observation_hold_updates": 0,
+      "reference_progress_s": 0.0
+    },
+    "score": {
+      "schema_version": 1,
+      "controller": "belief-grasp-directional",
+      "execution_mode": "deadline",
+      "physical_task_success": false,
+      "optimizer_reliability_success": false,
+      "legacy_success": false,
+      "deadline_compliant_task_success": false,
+      "offline_compute_budget_compliant_task_success": null,
+      "collision": false,
+      "forbidden_contact_pairs": 0,
+      "maximum_penetration_mm": -0.0,
+      "completed": false,
+      "placed": false,
+      "valid_passage": false,
+      "failure_reasons": [
+        "incomplete_or_timeout",
+        "placement_not_achieved",
+        "invalid_passage",
+        "planning_deadline_miss"
+      ],
+      "fault_exposure": {
+        "delivered_frames": 20,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 0.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "placement_error_xy_mm": 400.793357900774,
+      "duration_s": 1.0000000000000007,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 4,
+      "main_loop_update": {
+        "count": 10,
+        "mean_ms": 0.4595099999278318,
+        "median_ms": 0.34223349939566106,
+        "p95_ms": 0.8817932990496044,
+        "p99_ms": 0.9655962584656664,
+        "max_ms": 0.9865469983196817
+      },
+      "optimizer": {
+        "count": 4,
+        "mean_ms": 46.03404774934461,
+        "median_ms": 45.898256001237314,
+        "p95_ms": 52.11285315017449,
+        "p99_ms": 52.76422983064548,
+        "max_ms": 52.92707400076324
+      },
+      "planning_job_latency": {
+        "count": 4,
+        "mean_ms": 249.84567074716324,
+        "median_ms": 250.2256634979858,
+        "p95_ms": 253.7132294441108,
+        "p99_ms": 253.83272268343714,
+        "max_ms": 253.86259599326877
+      },
+      "planning_deadline_misses": 4,
+      "stale_plan_rejections": 0,
+      "application_deadline_misses": 0,
+      "observation_hold_updates": 0,
+      "execution_outcomes": {
+        "bootstrap_hold": 1,
+        "busy_hold": 6,
+        "late": 3
+      },
+      "maximum_wall_lag_s": 0.0029832220025127754,
+      "endpoint_scope": "Physical task outcome, numerical reliability and execution deadlines are distinct; no safety guarantee"
+    },
+    "audit": {
+      "passed": true,
+      "samples": 511,
+      "physics_transitions": 500,
+      "maximum_body_position_error_m": 0.0,
+      "maximum_body_quaternion_error": 0.0,
+      "maximum_contact_distance_error_m": 0.0,
+      "maximum_integration_state_error": 0.0,
+      "maximum_command_boundary_physics_error": 0.0,
+      "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+      "source_recording_sha256": "e801d834561f0e3fc90d96f01d824a8bca1cd1af3dd0eec8a3a007e0a773bc8e"
+    }
+  }
+]

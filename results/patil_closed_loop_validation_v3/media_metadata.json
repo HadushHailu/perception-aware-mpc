@@ -1,0 +1,16 @@
+{
+  "ffprobe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "duration": "1.000000",
+        "nb_frames": "8"
+      }
+    ]
+  },
+  "visual_inspection": "both_PNGs_inspected_step_zero_SQP_iteration_limit_labels_visible",
+  "recording_scope": "one_second_static_stop_record_no_motion_or_sensor_frames"
+}

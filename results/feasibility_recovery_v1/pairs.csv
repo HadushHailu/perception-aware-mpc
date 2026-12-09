@@ -1,0 +1,13 @@
+scenario,grasp_seed,controller,baseline_strict_success,candidate_strict_success,baseline_completed,candidate_completed,baseline_collision_observed,candidate_collision_observed,baseline_rejected_solves,candidate_rejected_solves,candidate_termination_reason
+nominal,1201,belief-grasp-feasible-solver,False,False,True,False,False,False,3,1,no_validated_recovery
+nominal,1201,belief-grasp-feasible,False,False,True,False,False,False,3,3,no_validated_recovery
+nominal,1202,belief-grasp-feasible-solver,False,False,True,False,False,False,5,1,no_validated_recovery
+nominal,1202,belief-grasp-feasible,False,False,True,False,False,False,5,1,no_validated_recovery
+nominal,1203,belief-grasp-feasible-solver,False,False,True,False,False,False,1,1,no_validated_recovery
+nominal,1203,belief-grasp-feasible,False,False,True,False,False,False,1,1,no_validated_recovery
+combined,1201,belief-grasp-feasible-solver,False,False,True,False,False,False,2,0,observation_hold_not_validated
+combined,1201,belief-grasp-feasible,False,False,True,False,False,False,2,0,observation_hold_not_validated
+combined,1202,belief-grasp-feasible-solver,False,False,True,False,False,False,1,1,no_validated_recovery
+combined,1202,belief-grasp-feasible,False,False,True,False,False,False,1,0,observation_hold_not_validated
+combined,1203,belief-grasp-feasible-solver,False,False,True,False,False,False,2,1,no_validated_recovery
+combined,1203,belief-grasp-feasible,False,False,True,False,False,False,2,1,no_validated_recovery

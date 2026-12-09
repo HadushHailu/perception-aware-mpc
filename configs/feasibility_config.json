@@ -1,0 +1,14 @@
+{
+  "arm_envelope": true,
+  "arm_margin_m": 0.01,
+  "retry_iterations": 40,
+  "restoration_iterations": 12,
+  "guard_substeps": 4,
+  "recovery_velocity_limit_rad_s": 0.3,
+  "maximum_recovery_s": 2.0,
+  "history_length": 10,
+  "release_joint_speed_rad_s": 0.2,
+  "release_position_xy_m": 0.01,
+  "release_position_z_m": 0.04,
+  "release_advance_window_s": 0.5
+}

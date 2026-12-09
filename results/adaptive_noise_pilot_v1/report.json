@@ -1,0 +1,797 @@
+{
+  "scope": "Exploratory paired common-model ablation; offline execution; no SOTA or real-time superiority claim",
+  "gates": [
+    {
+      "mode": "deterministic",
+      "scenario": "nominal",
+      "passed": true,
+      "metrics": {
+        "mode": "deterministic",
+        "scenario": "nominal",
+        "grasp_seed": 901,
+        "sensor_seed": 1001,
+        "physical_task_success": false,
+        "optimizer_reliability_success": false,
+        "offline_compute_budget_compliant_task_success": false,
+        "optimizer_rejections": 0,
+        "optimizer_calls": 10,
+        "placement_error_xy_mm": 401.2225124030963,
+        "duration_s": 1.0000000000000007,
+        "minimum_clearance_mm": 71.04984874352166,
+        "optimizer_mean_ms": 15.28234749857802,
+        "optimizer_p95_ms": 16.822019247410932,
+        "failure_reasons": [
+          "incomplete_or_timeout",
+          "placement_not_achieved",
+          "invalid_passage"
+        ],
+        "fault_exposure": {
+          "delivered_frames": 20,
+          "empty_delivery_updates": 0,
+          "maximum_delivered_age_s": 0.0,
+          "last_arrival_time_s": 0.9,
+          "noise": {
+            "schedule_active": false,
+            "arrival_window_completed": null,
+            "frames_delivered_from_capture_window": null
+          },
+          "dropout": {
+            "schedule_active": false,
+            "arrival_window_completed": null,
+            "frames_delivered_from_capture_window": null
+          }
+        },
+        "backend_build_s": 8.913945749001869,
+        "wall_s": 9.718680919002509
+      }
+    },
+    {
+      "mode": "frozen_gaussian",
+      "scenario": "nominal",
+      "passed": true,
+      "metrics": {
+        "mode": "frozen_gaussian",
+        "scenario": "nominal",
+        "grasp_seed": 901,
+        "sensor_seed": 1001,
+        "physical_task_success": false,
+        "optimizer_reliability_success": false,
+        "offline_compute_budget_compliant_task_success": false,
+        "optimizer_rejections": 0,
+        "optimizer_calls": 10,
+        "placement_error_xy_mm": 401.2225583415384,
+        "duration_s": 1.0000000000000007,
+        "minimum_clearance_mm": 71.05067177376202,
+        "optimizer_mean_ms": 21.53173740080092,
+        "optimizer_p95_ms": 29.602179002176836,
+        "failure_reasons": [
+          "incomplete_or_timeout",
+          "placement_not_achieved",
+          "invalid_passage"
+        ],
+        "fault_exposure": {
+          "delivered_frames": 20,
+          "empty_delivery_updates": 0,
+          "maximum_delivered_age_s": 0.0,
+          "last_arrival_time_s": 0.9,
+          "noise": {
+            "schedule_active": false,
+            "arrival_window_completed": null,
+            "frames_delivered_from_capture_window": null
+          },
+          "dropout": {
+            "schedule_active": false,
+            "arrival_window_completed": null,
+            "frames_delivered_from_capture_window": null
+          }
+        },
+        "backend_build_s": 9.090188419002516,
+        "wall_s": 9.87700399300229
+      }
+    },
+    {
+      "mode": "joint",
+      "scenario": "nominal",
+      "passed": true,
+      "metrics": {
+        "mode": "joint",
+        "scenario": "nominal",
+        "grasp_seed": 901,
+        "sensor_seed": 1001,
+        "physical_task_success": false,
+        "optimizer_reliability_success": false,
+        "offline_compute_budget_compliant_task_success": false,
+        "optimizer_rejections": 0,
+        "optimizer_calls": 10,
+        "placement_error_xy_mm": 401.2229825437696,
+        "duration_s": 1.0000000000000007,
+        "minimum_clearance_mm": 71.05211528456522,
+        "optimizer_mean_ms": 250.90287769926363,
+        "optimizer_p95_ms": 292.2134644984908,
+        "failure_reasons": [
+          "incomplete_or_timeout",
+          "placement_not_achieved",
+          "invalid_passage"
+        ],
+        "fault_exposure": {
+          "delivered_frames": 20,
+          "empty_delivery_updates": 0,
+          "maximum_delivered_age_s": 0.0,
+          "last_arrival_time_s": 0.9,
+          "noise": {
+            "schedule_active": false,
+            "arrival_window_completed": null,
+            "frames_delivered_from_capture_window": null
+          },
+          "dropout": {
+            "schedule_active": false,
+            "arrival_window_completed": null,
+            "frames_delivered_from_capture_window": null
+          }
+        },
+        "backend_build_s": 13.990896010000142,
+        "wall_s": 17.04190114499943
+      }
+    },
+    {
+      "mode": "deterministic",
+      "scenario": "combined",
+      "passed": true,
+      "metrics": {
+        "mode": "deterministic",
+        "scenario": "combined",
+        "grasp_seed": 901,
+        "sensor_seed": 1001,
+        "physical_task_success": false,
+        "optimizer_reliability_success": false,
+        "offline_compute_budget_compliant_task_success": false,
+        "optimizer_rejections": 0,
+        "optimizer_calls": 5,
+        "placement_error_xy_mm": 403.3599941660724,
+        "duration_s": 1.0000000000000007,
+        "minimum_clearance_mm": 75.96398458831875,
+        "optimizer_mean_ms": 14.889426401350647,
+        "optimizer_p95_ms": 16.405792800651398,
+        "failure_reasons": [
+          "incomplete_or_timeout",
+          "placement_not_achieved",
+          "invalid_passage"
+        ],
+        "fault_exposure": {
+          "delivered_frames": 14,
+          "empty_delivery_updates": 3,
+          "maximum_delivered_age_s": 0.30000000000000004,
+          "last_arrival_time_s": 0.9,
+          "noise": {
+            "schedule_active": true,
+            "arrival_window_completed": false,
+            "frames_delivered_from_capture_window": 0
+          },
+          "dropout": {
+            "schedule_active": true,
+            "arrival_window_completed": false,
+            "frames_delivered_from_capture_window": 0
+          }
+        },
+        "backend_build_s": 8.959492372996465,
+        "wall_s": 9.568621840997366
+      }
+    },
+    {
+      "mode": "frozen_gaussian",
+      "scenario": "combined",
+      "passed": true,
+      "metrics": {
+        "mode": "frozen_gaussian",
+        "scenario": "combined",
+        "grasp_seed": 901,
+        "sensor_seed": 1001,
+        "physical_task_success": false,
+        "optimizer_reliability_success": false,
+        "offline_compute_budget_compliant_task_success": false,
+        "optimizer_rejections": 0,
+        "optimizer_calls": 5,
+        "placement_error_xy_mm": 403.3619465089902,
+        "duration_s": 1.0000000000000007,
+        "minimum_clearance_mm": 75.96987718245492,
+        "optimizer_mean_ms": 24.649065000994597,
+        "optimizer_p95_ms": 35.24571460002335,
+        "failure_reasons": [
+          "incomplete_or_timeout",
+          "placement_not_achieved",
+          "invalid_passage"
+        ],
+        "fault_exposure": {
+          "delivered_frames": 14,
+          "empty_delivery_updates": 3,
+          "maximum_delivered_age_s": 0.30000000000000004,
+          "last_arrival_time_s": 0.9,
+          "noise": {
+            "schedule_active": true,
+            "arrival_window_completed": false,
+            "frames_delivered_from_capture_window": 0
+          },
+          "dropout": {
+            "schedule_active": true,
+            "arrival_window_completed": false,
+            "frames_delivered_from_capture_window": 0
+          }
+        },
+        "backend_build_s": 9.244400267998572,
+        "wall_s": 9.901996915999916
+      }
+    },
+    {
+      "mode": "joint",
+      "scenario": "combined",
+      "passed": true,
+      "metrics": {
+        "mode": "joint",
+        "scenario": "combined",
+        "grasp_seed": 901,
+        "sensor_seed": 1001,
+        "physical_task_success": false,
+        "optimizer_reliability_success": false,
+        "offline_compute_budget_compliant_task_success": false,
+        "optimizer_rejections": 0,
+        "optimizer_calls": 5,
+        "placement_error_xy_mm": 403.362337618724,
+        "duration_s": 1.0000000000000007,
+        "minimum_clearance_mm": 75.97162615150008,
+        "optimizer_mean_ms": 836.5088688005926,
+        "optimizer_p95_ms": 957.7380333998007,
+        "failure_reasons": [
+          "incomplete_or_timeout",
+          "placement_not_achieved",
+          "invalid_passage"
+        ],
+        "fault_exposure": {
+          "delivered_frames": 14,
+          "empty_delivery_updates": 3,
+          "maximum_delivered_age_s": 0.30000000000000004,
+          "last_arrival_time_s": 0.9,
+          "noise": {
+            "schedule_active": true,
+            "arrival_window_completed": false,
+            "frames_delivered_from_capture_window": 0
+          },
+          "dropout": {
+            "schedule_active": true,
+            "arrival_window_completed": false,
+            "frames_delivered_from_capture_window": 0
+          }
+        },
+        "backend_build_s": 13.295851485003368,
+        "wall_s": 18.030507208000927
+      }
+    }
+  ],
+  "runs": [
+    {
+      "mode": "deterministic",
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.1777034897393053,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.772408491891762,
+      "optimizer_mean_ms": 15.233820928187924,
+      "optimizer_p95_ms": 21.198842204103123,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 7.682839688997774
+    },
+    {
+      "mode": "frozen_gaussian",
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.343258065086295,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.759421613253274,
+      "optimizer_mean_ms": 19.11155224957578,
+      "optimizer_p95_ms": 30.019469400576778,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.25585638400662
+    },
+    {
+      "mode": "joint",
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.34909655453664,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.754425552897075,
+      "optimizer_mean_ms": 195.4261886571268,
+      "optimizer_p95_ms": 445.6743403530709,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 32.89969330599706
+    },
+    {
+      "mode": "frozen_gaussian",
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.4059719130956965,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.798598054874155,
+      "optimizer_mean_ms": 18.9411523644854,
+      "optimizer_p95_ms": 30.331447602657132,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.191207146002853
+    },
+    {
+      "mode": "joint",
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.4086909651053876,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.792216720539207,
+      "optimizer_mean_ms": 197.94917230751057,
+      "optimizer_p95_ms": 444.84587665283465,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 33.54453109199676
+    },
+    {
+      "mode": "deterministic",
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 2.3870045770451553,
+      "duration_s": 14.000000000001345,
+      "minimum_clearance_mm": 11.802191336832578,
+      "optimizer_mean_ms": 15.98663783541789,
+      "optimizer_p95_ms": 21.71794330097327,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 7.933862311998382
+    },
+    {
+      "mode": "frozen_gaussian",
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.953302418881818,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.769672157711408,
+      "optimizer_mean_ms": 20.611322313925484,
+      "optimizer_p95_ms": 33.76279039875952,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 9.275308572003269
+    },
+    {
+      "mode": "joint",
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.9599324903725135,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.762711705156082,
+      "optimizer_mean_ms": 661.7244834213905,
+      "optimizer_p95_ms": 1630.8187977476323,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 99.05615385500278
+    },
+    {
+      "mode": "deterministic",
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 2.7634322545649077,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.758069354810829,
+      "optimizer_mean_ms": 15.065670328424728,
+      "optimizer_p95_ms": 21.476799851734526,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.471445549999771
+    },
+    {
+      "mode": "joint",
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": false,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.70457584692268,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.772568732486,
+      "optimizer_mean_ms": 656.5565855140449,
+      "optimizer_p95_ms": 1535.954062998279,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 98.40175170899602
+    },
+    {
+      "mode": "deterministic",
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 3.3933000345325612,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.797906670203307,
+      "optimizer_mean_ms": 14.856826971351568,
+      "optimizer_p95_ms": 20.668585801104197,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 8.402671649004333
+    },
+    {
+      "mode": "frozen_gaussian",
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "physical_task_success": true,
+      "optimizer_reliability_success": true,
+      "offline_compute_budget_compliant_task_success": true,
+      "optimizer_rejections": 0,
+      "optimizer_calls": 140,
+      "placement_error_xy_mm": 4.69542917887687,
+      "duration_s": 15.90000000000198,
+      "minimum_clearance_mm": 11.777096174142354,
+      "optimizer_mean_ms": 20.462494271279347,
+      "optimizer_p95_ms": 33.288978347627555,
+      "failure_reasons": [],
+      "fault_exposure": {
+        "delivered_frames": 288,
+        "empty_delivery_updates": 15,
+        "maximum_delivered_age_s": 0.3000000000000007,
+        "last_arrival_time_s": 15.8,
+        "noise": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 36
+        },
+        "dropout": {
+          "schedule_active": true,
+          "arrival_window_completed": true,
+          "frames_delivered_from_capture_window": 0
+        }
+      },
+      "backend_build_s": 0.0,
+      "wall_s": 9.249065673000587
+    }
+  ],
+  "paired_deltas": [
+    {
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "comparison": "deterministic minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": -1.1898701643169103,
+        "minimum_clearance_mm": -0.01160280290057969,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": -12.285990547024994
+      }
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "comparison": "joint minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": 0.006630071490695499,
+        "minimum_clearance_mm": -0.006960452555325958,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": 1597.0560073488728
+      }
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "comparison": "deterministic minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": -1.3021291443443084,
+        "minimum_clearance_mm": 0.0208104960609532,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": -12.620392546523359
+      }
+    },
+    {
+      "scenario": "combined",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "comparison": "joint minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": 0.009146668045810102,
+        "minimum_clearance_mm": -0.004527441656353659,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": 1502.6650846506514
+      }
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "comparison": "deterministic minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": -1.1655545753469898,
+        "minimum_clearance_mm": 0.012986878638487909,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": -8.820627196473655
+      }
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 73011,
+      "sensor_seed": 83011,
+      "comparison": "joint minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": 0.00583848945034493,
+        "minimum_clearance_mm": -0.004996060356198484,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": 415.6548709524941
+      }
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "comparison": "deterministic minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": -1.0189673360505411,
+        "minimum_clearance_mm": 0.0035932819584232334,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": -8.61350430168386
+      }
+    },
+    {
+      "scenario": "nominal",
+      "grasp_seed": 73012,
+      "sensor_seed": 83012,
+      "comparison": "joint minus frozen_gaussian",
+      "delta": {
+        "physical_task_success": 0,
+        "placement_error_xy_mm": 0.0027190520096911364,
+        "minimum_clearance_mm": -0.006381334334948363,
+        "duration_s": 0.0,
+        "optimizer_p95_ms": 414.5144290501775
+      }
+    }
+  ]
+}

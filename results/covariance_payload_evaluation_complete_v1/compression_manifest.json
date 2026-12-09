@@ -1,0 +1,2198 @@
+[
+  {
+    "original_path": "episodes/S0_p01_G-A/belief.json",
+    "archive_path": "episodes/S0_p01_G-A/belief.json.gz",
+    "original_sha256": "944640fcc16a626d845a673f07c17950d3b7f673595528d53f533cb9a100e1a5",
+    "compressed_sha256": "8634c7ba7a11ff3986db5667dd63f1d56f4da44d8ee12805c3efb8e4a88646b5"
+  },
+  {
+    "original_path": "episodes/S0_p01_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p01_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "7c06215b345d75b17f94e98b005fdab552affee2b00b8ca5c12b228b25cfac81",
+    "compressed_sha256": "426504881edba4be67fac2c34075e6f559914b646d8528332a48b97f92ecba06"
+  },
+  {
+    "original_path": "episodes/S0_p01_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p01_G-A/joint_policy.json.gz",
+    "original_sha256": "7c2dae30b10c5733c68f89f2e30d24137e375bc3ad658f04c5a75b156245e5da",
+    "compressed_sha256": "16dd3e3d41077c95896eac19c008ca5c0cdd8eed05da59b53999264b32e4f5f8"
+  },
+  {
+    "original_path": "episodes/S0_p01_G-F/belief.json",
+    "archive_path": "episodes/S0_p01_G-F/belief.json.gz",
+    "original_sha256": "483fcfe4849ea3d6a950a5858176cc4cbcd2c7a263a8fdac16fba45a7f2f8715",
+    "compressed_sha256": "b98ff03bbe13e68daa0bf9333956d2526cf8d2dada41a6668e56b66c194a4c25"
+  },
+  {
+    "original_path": "episodes/S0_p01_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p01_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "b58c70d8e814b7847f45c3b15be4901a2faab729f9bf757f1a8dd248ed708908",
+    "compressed_sha256": "8b57e812372b8f1da20d4308d6232f1bcac15cd8a4c3ce5c03bf8aa33725d137"
+  },
+  {
+    "original_path": "episodes/S0_p01_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p01_G-F/joint_policy.json.gz",
+    "original_sha256": "81755fa64173b1c1ee6f8dce08a13e232c23f505197862845e125f397085281a",
+    "compressed_sha256": "739f1c5051267e49bd45a9965a391dc16063df7ac213048e3be3873505cabbc6"
+  },
+  {
+    "original_path": "episodes/S0_p02_G-A/belief.json",
+    "archive_path": "episodes/S0_p02_G-A/belief.json.gz",
+    "original_sha256": "4d8ceabac6a46d3a3a431014d4616a86b24be75dd54a8fcca0ac0d5229bb60c6",
+    "compressed_sha256": "ea8368f1430aa16a17b1ce441cc5bb3ab540596ad6964da749ba49bbfa19ffc5"
+  },
+  {
+    "original_path": "episodes/S0_p02_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p02_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "11cf3b55f33ddcb8cf80bd3e9adf9364ad3548bc22e0e4540eaeffdb809d0585",
+    "compressed_sha256": "48a72dc88317aefe855839e3720f6b2fe4108eed655690d9cb400a0bff2c36be"
+  },
+  {
+    "original_path": "episodes/S0_p02_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p02_G-A/joint_policy.json.gz",
+    "original_sha256": "9bcdb641ec198bdbcf6047a782234645578685b8881ad96983eabdaf77c93b85",
+    "compressed_sha256": "20df39eab965a4e5c8ac657691f32768e1092b1b50c5b3f7070345818c334c67"
+  },
+  {
+    "original_path": "episodes/S0_p02_G-F/belief.json",
+    "archive_path": "episodes/S0_p02_G-F/belief.json.gz",
+    "original_sha256": "075c6172e913b2569844a4e1a74ab9e1af7d339e310a30c9e34f637cb66fcba4",
+    "compressed_sha256": "bf6d94affa5488b0e24f27e513d7ee371efac5804a4d2b136b6d0e7346c85e86"
+  },
+  {
+    "original_path": "episodes/S0_p02_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p02_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "de5991348ff223d75d05ec2b603637cd341f8d7836bf86e1ba634e5a3e45277d",
+    "compressed_sha256": "4d237f06ca27ad85d52243f6cc4729cf81b247b861d35dcdfdc48fa0cf8a4e0e"
+  },
+  {
+    "original_path": "episodes/S0_p02_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p02_G-F/joint_policy.json.gz",
+    "original_sha256": "a018847f09762c40f92327a5c076ca81480effac8cbae0411369767858c454c0",
+    "compressed_sha256": "a7a6a61e703366b6f2b6332cc03ad871b347061b533c0b4766ea56198305ed21"
+  },
+  {
+    "original_path": "episodes/S0_p03_G-A/belief.json",
+    "archive_path": "episodes/S0_p03_G-A/belief.json.gz",
+    "original_sha256": "7be35d36441c0470e5c648eb44468e886026db8e4d6da4acd1f0ec0c0233bd0f",
+    "compressed_sha256": "59df52c7775e41e3baf820884c3445ff82ef1698857ecab6395ad572b91d439e"
+  },
+  {
+    "original_path": "episodes/S0_p03_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p03_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "ab1152a5ea1e58b67c6ddd55e5ae7895744ce53fcda04a47e25adc30517f6ac1",
+    "compressed_sha256": "c2a87590d045f3abd5054872a623c5396d5431e74fd3b9a96622b89d3905875f"
+  },
+  {
+    "original_path": "episodes/S0_p03_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p03_G-A/joint_policy.json.gz",
+    "original_sha256": "49978b6e31eda2400988f1d13bee117560cd588cd9cbc9fdd58b02146356f0d3",
+    "compressed_sha256": "d9dcad438d2a8aef2778cdc879a5d11a0c6797eb440e75115e77750ec6bc57c1"
+  },
+  {
+    "original_path": "episodes/S0_p03_G-F/belief.json",
+    "archive_path": "episodes/S0_p03_G-F/belief.json.gz",
+    "original_sha256": "af930ea39da1150cd73215ccced9fbe0624c26317a4e3f3fa0e06ad4b36ba568",
+    "compressed_sha256": "7439a0902350e050e5d9d588d57c79fab053c127686aabe34a09d59e419bec7e"
+  },
+  {
+    "original_path": "episodes/S0_p03_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p03_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "c89ba5f3ceb5d2aec803723937e5332ed907b237109fecfe8f1c14823b04c6de",
+    "compressed_sha256": "cb514f27ab5aaf7be13454770cfe923d0f01e341daaf2df3b057f92e7e855ef1"
+  },
+  {
+    "original_path": "episodes/S0_p03_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p03_G-F/joint_policy.json.gz",
+    "original_sha256": "b978e53f5cecb52d7ebfd91cbef26b5c9aa65ab0e3736308562e812398eeff90",
+    "compressed_sha256": "544dd2b0311e95af746548cf235ac4cd07f620b874b2c780f2c1cff2647bac55"
+  },
+  {
+    "original_path": "episodes/S0_p04_G-A/belief.json",
+    "archive_path": "episodes/S0_p04_G-A/belief.json.gz",
+    "original_sha256": "a40461810b271de76bee81bd877b533e0f1afe2587991429cdf0feeb8cd3e8a4",
+    "compressed_sha256": "5b07e910281469965cee70f91c06390718388c174d06be6e54d3f2696fc34f5a"
+  },
+  {
+    "original_path": "episodes/S0_p04_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p04_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "001774c5208eca7b583b35120f3fd2d7e5f2cf8fe064c004bf031422c47ffcc6",
+    "compressed_sha256": "630c58c9b83bd856dbb1f4cabbb48f9331e1477227eaf07ee64294ef7fb2277a"
+  },
+  {
+    "original_path": "episodes/S0_p04_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p04_G-A/joint_policy.json.gz",
+    "original_sha256": "3ef7f2a89b861840ccbe6b25a2ba82d9c326aa49a365136bb236806af6192a16",
+    "compressed_sha256": "252303793705533bfd140501abc890bee0f14dab0b68c5234b42407122bbc8fb"
+  },
+  {
+    "original_path": "episodes/S0_p04_G-F/belief.json",
+    "archive_path": "episodes/S0_p04_G-F/belief.json.gz",
+    "original_sha256": "cbfe8adf08016926a346b70d552dc88938e6f5d69700ebb75e07e0d26b3f32f2",
+    "compressed_sha256": "92b406cb3b1a3d56d33f5635d4e0f5b133030df4307e0bfdeac7b1ae9ab01e1d"
+  },
+  {
+    "original_path": "episodes/S0_p04_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p04_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "b12e070b55b4203e137e426780c54ded72d258c36b9a858f89726e81ab11ab04",
+    "compressed_sha256": "85e62b3e2aa46f5e95dcdb6c09d8f405987b9302fee55b31f62c7f040ae713e2"
+  },
+  {
+    "original_path": "episodes/S0_p04_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p04_G-F/joint_policy.json.gz",
+    "original_sha256": "fcc517d0d022d8820d58ff19fe7633d152f064f70209c886b745b0b483e17655",
+    "compressed_sha256": "8aa52be9362cec1cecb6913aba45a5f013836e01539c78e9e0dbe7bdb2e74407"
+  },
+  {
+    "original_path": "episodes/S0_p05_G-A/belief.json",
+    "archive_path": "episodes/S0_p05_G-A/belief.json.gz",
+    "original_sha256": "8bd879b9b4011dda7d6a44ccaf18b1c56b83774c7cc7a447b0a163c1850a080a",
+    "compressed_sha256": "e2cded005851c95533419f71afc1d05767b6bfb5735a7022d8b1b561d2529d96"
+  },
+  {
+    "original_path": "episodes/S0_p05_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p05_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "57de3dd502d8566dad3384e4cf77150c1422a99a770ac03a30f740d6fdaa6eee",
+    "compressed_sha256": "328cc97c0566eac25c449721eb8e5051fd14e0bea99314ac5c3a10429c40e959"
+  },
+  {
+    "original_path": "episodes/S0_p05_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p05_G-A/joint_policy.json.gz",
+    "original_sha256": "bc7cbe41daa9b06e75acf59f4c8c757314f667318e4099debfebf0a9955373ef",
+    "compressed_sha256": "7abc2ce1a9b40467c99cdb74a136f885bdae8ca439e1fb7f37179c9fb5cae3c4"
+  },
+  {
+    "original_path": "episodes/S0_p05_G-F/belief.json",
+    "archive_path": "episodes/S0_p05_G-F/belief.json.gz",
+    "original_sha256": "b00a04da3f3e196a4bef9fb750e9b93a1de8348048686760468c8c621c72097e",
+    "compressed_sha256": "4d460d20f34b7277b33093944cd8011e77c835863d8113f05d03cdb78e6d6a18"
+  },
+  {
+    "original_path": "episodes/S0_p05_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p05_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "a579b6c2430729114a5e9c670bb158da73b20923c5ebcdcc3bbf864ea46cb79f",
+    "compressed_sha256": "57bf39b408621e2de22062e664e7beb25563353d4ca7be6cdd2ea83308833081"
+  },
+  {
+    "original_path": "episodes/S0_p05_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p05_G-F/joint_policy.json.gz",
+    "original_sha256": "7584231988de7c9c03dcea4218f420bbb774b728efcb24ea4e826cb20a993678",
+    "compressed_sha256": "3529ad713ae36312c110b837c8b05da793df048b657057f9dd5f9fd95e157725"
+  },
+  {
+    "original_path": "episodes/S0_p06_G-A/belief.json",
+    "archive_path": "episodes/S0_p06_G-A/belief.json.gz",
+    "original_sha256": "0e123743c7ba8dd1cf0bbad698459dcf02be49fb8b60a0cdc8fdcafa34557087",
+    "compressed_sha256": "73cbf91c9776453ef3dbd34c7d6884a1952b5d9f9bd46cd0ff8c9046436073c6"
+  },
+  {
+    "original_path": "episodes/S0_p06_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p06_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "35f86be7fab7afd70077666d6e85599293e2382fdce4f0a3629296134c6af5c7",
+    "compressed_sha256": "c9d615a64de11dceeae59093987627622f8bb861061c296a22bf2bb3fa79fc40"
+  },
+  {
+    "original_path": "episodes/S0_p06_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p06_G-A/joint_policy.json.gz",
+    "original_sha256": "1f1cb38494d55f4692be57818ecd616b1b788d5f00513406c4b3d39a5a12f58f",
+    "compressed_sha256": "da1557953a5d35d06f361034c2098fd7e04f756de37f62d866c209cd27c94262"
+  },
+  {
+    "original_path": "episodes/S0_p06_G-F/belief.json",
+    "archive_path": "episodes/S0_p06_G-F/belief.json.gz",
+    "original_sha256": "61a9f0dd77ba93e2f47ad10dfb42e0c1a651e91dbac9bc2d9878204831d6df73",
+    "compressed_sha256": "1971c4b16e5fce5e40c2cefa53934831c09569426652201671e8689258b452c7"
+  },
+  {
+    "original_path": "episodes/S0_p06_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p06_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "2383ca659dd98746cd0bb7e0d9f28802bfd50a9576ab4dcec5182bef659a7dfd",
+    "compressed_sha256": "70712fe25cebc829ba5689e9e8e6cf28f517151a650eceefba70d43bf1d8da71"
+  },
+  {
+    "original_path": "episodes/S0_p06_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p06_G-F/joint_policy.json.gz",
+    "original_sha256": "3bfa76627f8a085f509ff9dbc0c96a7a30f2148d4824b94b2f7b157f52891f45",
+    "compressed_sha256": "c08986768f7e71a6c9edbcddd6925df86b1ec186231c036b0d665c1548a96a59"
+  },
+  {
+    "original_path": "episodes/S0_p07_G-A/belief.json",
+    "archive_path": "episodes/S0_p07_G-A/belief.json.gz",
+    "original_sha256": "0ef36bbe5bfe6a73ff81dbbeab3bb420f9ffad8a0dd284d32736f5a2d6c61d7e",
+    "compressed_sha256": "ea8f5489ecdc22fffc574475a2b6487e1a360b8ca7c2c87e20d4e07f1a3b9988"
+  },
+  {
+    "original_path": "episodes/S0_p07_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p07_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "f62f9b83a1d4760f7a4bbab56639b09a1fc6f83a527668d6358c343d76c72a71",
+    "compressed_sha256": "5fc6172c4e39dc8bd50d026eb85709ef3c418b90050ac8924a5e9a8da7ef6e50"
+  },
+  {
+    "original_path": "episodes/S0_p07_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p07_G-A/joint_policy.json.gz",
+    "original_sha256": "2f74969a95f24739b9b88dc476d34acbf01629822aa60c952f7f2d7c3b41d4f5",
+    "compressed_sha256": "3d42e614b277ba1dd8b3f809fdb9a8ac875ea4c9b1a2652e216c1d8c8c0fe0e5"
+  },
+  {
+    "original_path": "episodes/S0_p07_G-F/belief.json",
+    "archive_path": "episodes/S0_p07_G-F/belief.json.gz",
+    "original_sha256": "6c2845ed80e39f1ea6115c1ed470a797dfc174b74b56560fa15b19a7f9d6a881",
+    "compressed_sha256": "eb0c385d77b5fded3ece46e3004cc2332525eb3da841a02772106abd501dde7b"
+  },
+  {
+    "original_path": "episodes/S0_p07_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p07_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "249dfeb436f04de1f14180123f8758247d988d8fbea74044195e975cf8a8c551",
+    "compressed_sha256": "fc325b2d73f8cfce6a7ec0b4dcaa398056aa4e9ef0ecb2ae3dcc0b4ee7969984"
+  },
+  {
+    "original_path": "episodes/S0_p07_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p07_G-F/joint_policy.json.gz",
+    "original_sha256": "a227c824c0ef0bc0ca54518617b2f24133e1bdd33ffc1cc4595d32d11a9bfa08",
+    "compressed_sha256": "ce3bd350aadb15263dfffb285eed13a1fae515332afb80e085ff9d50dcb45312"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-A/belief.json",
+    "archive_path": "episodes/S0_p08_G-A/belief.json.gz",
+    "original_sha256": "20e2196befdd444a6b946e50f0f0c215608617ff0f6339ad315593758bc5099a",
+    "compressed_sha256": "7e3a0471fb92e8bf43e6d10665ac5d41c28c62577f1f8a85722a4b1ae2e4f011"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p08_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "e9bbba0770971786fc9fa927f22e4d3facbee5b0f3385c54052d36ad6813528b",
+    "compressed_sha256": "6513503430a0c6023a2056791e199092a1fd7d77d02a2f9f6ccce73a0651d8db"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p08_G-A/joint_policy.json.gz",
+    "original_sha256": "23c85a873fc4ea46ce9bb6d11903ff75da9aa943791b6ed14b304be961188475",
+    "compressed_sha256": "a84715e456ced56850ee6acfed7d360c45d34104091ec274af73b8a3a16d406d"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-A/recording/model.mjb",
+    "archive_path": "episodes/S0_p08_G-A/recording/model.mjb.gz",
+    "original_sha256": "56726d2432f0a5e5ef307d380858d920ecc48e10b4d7d2bdcf2e38aeb609298f",
+    "compressed_sha256": "4cc4d259e8e18e5d0e4bb579026be57b36a71c14845ba3118ad39fb3305a1fbf"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-A/recording/updates.json",
+    "archive_path": "episodes/S0_p08_G-A/recording/updates.json.gz",
+    "original_sha256": "2de3376242075d78ab2c018ab4e52b1e9d684b6aa9a367e464e0069bb8d97832",
+    "compressed_sha256": "e11663c1a52a9e13418f971e22b4beac34bee35e89205a033e762cb0473de807"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-F/belief.json",
+    "archive_path": "episodes/S0_p08_G-F/belief.json.gz",
+    "original_sha256": "4129aa6bdc70db265315a4531a4c605f6b6d7bf6c6864eb429527412e2586fea",
+    "compressed_sha256": "1abe942020a79b3b45767034c86ecf6d2e6bedda9dfc9fc7dc7a7d89273c33e5"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p08_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "dd5f75d89ce937f65056f48110793ab38eb7d1d11c7ee5d083a8776f404dcd6b",
+    "compressed_sha256": "7652060139c8bdc1b84f7171458908b39a756628506c2543cb1f157b86310b59"
+  },
+  {
+    "original_path": "episodes/S0_p08_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p08_G-F/joint_policy.json.gz",
+    "original_sha256": "850d77ecef1d3fa68b75ceed60c4cc4702b0680e9990c36a6c0d5dc38379c389",
+    "compressed_sha256": "7f39202efbceea3316000d40971fcd545dd26a4f4217e0ff22615ddd19c77c7f"
+  },
+  {
+    "original_path": "episodes/S0_p09_G-A/belief.json",
+    "archive_path": "episodes/S0_p09_G-A/belief.json.gz",
+    "original_sha256": "a88e7aacedc2386be322b7d3e2d5111d8addc653dfa33c83682adc24a5103a73",
+    "compressed_sha256": "22a73e8248b7223bfaaaeab006407a1b56dcb01f3e01477997bfe5993b0d71ea"
+  },
+  {
+    "original_path": "episodes/S0_p09_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p09_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "bacd322711739c3b12cf13107148f7bae7a7c257cce2a9f4e512bf217d82baf5",
+    "compressed_sha256": "d586322f3f7dbab50f26bcfe12b9bf5babd0ae0777c76f60308ff407b2b0af83"
+  },
+  {
+    "original_path": "episodes/S0_p09_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p09_G-A/joint_policy.json.gz",
+    "original_sha256": "db8ce3c2dd7a582f0ae7e70ea5c17bfd17004eacbd5906bb77f3a2b1e0237d26",
+    "compressed_sha256": "90cc57dd5fe64d8bcdfa23925600c0cbcd1d7d415b33c8c5a3b71749f6429aac"
+  },
+  {
+    "original_path": "episodes/S0_p09_G-F/belief.json",
+    "archive_path": "episodes/S0_p09_G-F/belief.json.gz",
+    "original_sha256": "03d1c2ef94f943ff37ddb410dc6e9e59463393795aef272c31c560ff4b0e6bcd",
+    "compressed_sha256": "ce8a2c641f29b87f3841c91d196360c085caaedd9175546c36753ea205d774ff"
+  },
+  {
+    "original_path": "episodes/S0_p09_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p09_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "0096cfa2323308414fef8b710404bd82d842f86dacdf6345a18f6df6ac80bb38",
+    "compressed_sha256": "e0a1f9bffbcb39fdc8abf6435b20a32c4dfb9d0b8379ec9b9565c2a7390e609e"
+  },
+  {
+    "original_path": "episodes/S0_p09_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p09_G-F/joint_policy.json.gz",
+    "original_sha256": "9a48b56ccb08b1dad3a4d18497a7be804c43d59ee0e6557a6abac7a8c8d5a7b9",
+    "compressed_sha256": "45e85eef2dec18539b250f16ca2a9564fc9ed6edd26913d4e0ef29ddffad1388"
+  },
+  {
+    "original_path": "episodes/S0_p10_G-A/belief.json",
+    "archive_path": "episodes/S0_p10_G-A/belief.json.gz",
+    "original_sha256": "6ca5de293bac01ba6fa5a489c398105787df4539cbdde14d4f6110e4e07e54cd",
+    "compressed_sha256": "137fc1732d409486d66de089c7fbd0a1e298869becccdc362deb17bb67b0f94c"
+  },
+  {
+    "original_path": "episodes/S0_p10_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p10_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "49eb4b77f8a8db4cc54026e844e4c5d05c19f2407ae59618aa9a64ac704148b3",
+    "compressed_sha256": "8ed219a78516dea7ef886c5a8162b14634ac5112f4a399c72fef20574a782ac6"
+  },
+  {
+    "original_path": "episodes/S0_p10_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p10_G-A/joint_policy.json.gz",
+    "original_sha256": "4756c9f85c3341911696bef240680196fcae9aa7098f4787b349ffba4b2e6059",
+    "compressed_sha256": "492aa39f490b534bbabacb0d4c4fe4c1ec176e847aa4291021cfba7d9b8050f1"
+  },
+  {
+    "original_path": "episodes/S0_p10_G-F/belief.json",
+    "archive_path": "episodes/S0_p10_G-F/belief.json.gz",
+    "original_sha256": "929c3ce66c3cbf7dc3a691398737776de30f4feedf7ffd99e18bf4b6db2b05db",
+    "compressed_sha256": "fd3127389dc52973c36e868db93b9e030697a7afd98dd2127e58927f0a4efe89"
+  },
+  {
+    "original_path": "episodes/S0_p10_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p10_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "6504822665f6d222c042cbdd9b18d199d54259620acc74ebd4d70f4e071d6a81",
+    "compressed_sha256": "3e9656f3e510b244d29a055842ce3b021290dc8ca7da1a1c028ec271f277f3db"
+  },
+  {
+    "original_path": "episodes/S0_p10_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p10_G-F/joint_policy.json.gz",
+    "original_sha256": "7fb6d952e42b772fcdd338b268c748e9e112874ea4849b7399473249cfed0542",
+    "compressed_sha256": "ddd2d0baba29eacfd57db672d492528f0e1cc5c2cc27a270bc8e914e5b3a65a4"
+  },
+  {
+    "original_path": "episodes/S0_p11_G-A/belief.json",
+    "archive_path": "episodes/S0_p11_G-A/belief.json.gz",
+    "original_sha256": "81fc0f7160e0ca24e295c6b56064811b913ef7dc66058db8c1575389662d78cd",
+    "compressed_sha256": "31601e39e1fd7b84f6a5ddbb4c4027d1b0d9571a0ff1913acf4bb7730733812e"
+  },
+  {
+    "original_path": "episodes/S0_p11_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p11_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "baa14e3e7bcde677950c56dfacc25fbdca4f8dbc7dabce23b3755d10bcf2ec8c",
+    "compressed_sha256": "7c3de0e8ff5a4d71dae131e91040e65914c1c9ed28fc352110f9ab3e36774c44"
+  },
+  {
+    "original_path": "episodes/S0_p11_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p11_G-A/joint_policy.json.gz",
+    "original_sha256": "d6ea84ee2ee94aa5fe6422d02d129cc33c2ecddabb16213ae485dc7e1d96c687",
+    "compressed_sha256": "d4bd8472f83f194c44294d93d44d8bf77c1191ba75150fad9a77023cad6fb1e6"
+  },
+  {
+    "original_path": "episodes/S0_p11_G-F/belief.json",
+    "archive_path": "episodes/S0_p11_G-F/belief.json.gz",
+    "original_sha256": "a2fb4edbd29c5df2e92f4c4f5690fa74da1128066e934a083e0f61e82c23179c",
+    "compressed_sha256": "a194c42a983bfa0a0258b1b06e1e3835bee9e020a1990097f0a83596e363afa6"
+  },
+  {
+    "original_path": "episodes/S0_p11_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p11_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "9168b042bbb3974258292c03fa69cbd7e4450af93fe36717521f3b3f36de7bdb",
+    "compressed_sha256": "0c23ee93cdc82693e1fc8eef3b273055273250c0a45ce806c0acac2df193d0d7"
+  },
+  {
+    "original_path": "episodes/S0_p11_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p11_G-F/joint_policy.json.gz",
+    "original_sha256": "df342b0568f4f5401f5b08de805300ffa42ff6902f9b611cd83715cf6fb162b9",
+    "compressed_sha256": "e55e69f417dc01647b34de9b892ed180f65241f8241a332b0b54525fc9ed0433"
+  },
+  {
+    "original_path": "episodes/S0_p12_G-A/belief.json",
+    "archive_path": "episodes/S0_p12_G-A/belief.json.gz",
+    "original_sha256": "e4843d8aaf254f394474a8b6a80368ebfd00bb592d7a0e26efa5510d0a1ee2e0",
+    "compressed_sha256": "9f0aba048a35695f54c3cbf4a59c6f087a19f4cc4095cd96a0f84a52c044aec7"
+  },
+  {
+    "original_path": "episodes/S0_p12_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p12_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "0aaebb39a177e80066374a69922fced1ca69eb996e9d763f03ce324e0043b721",
+    "compressed_sha256": "4a2589257b0e70cc7caffc86dad73a9235d767080db2dbf3adae00a9fe93fdaf"
+  },
+  {
+    "original_path": "episodes/S0_p12_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p12_G-A/joint_policy.json.gz",
+    "original_sha256": "b65569702d87517bb0902fac8b23f6a859ab5b104fb4abcef1d116d9e16177a5",
+    "compressed_sha256": "d28c3c1280630ef873d1b62ff3ed7c29f24e90b4bad4cdd6e52f921fa85c938e"
+  },
+  {
+    "original_path": "episodes/S0_p12_G-F/belief.json",
+    "archive_path": "episodes/S0_p12_G-F/belief.json.gz",
+    "original_sha256": "f08b226551aa7908388ae5a9808bf2ec283f59a74cb8bac36d5d87d1230c89fa",
+    "compressed_sha256": "064cb80bd65aa0d3faaeae71fc27fd4e9a154feff98f587ecfa9f031dd00988c"
+  },
+  {
+    "original_path": "episodes/S0_p12_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p12_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "4386fab9e540e0fb174f7a0d457b2b9ae37a40ea033cbceccd5e764af6db2742",
+    "compressed_sha256": "4aa6371b0dec1dfa8756ed2d5e67ee4c8c23bbb0981a19c64f84ae84fa2f97ab"
+  },
+  {
+    "original_path": "episodes/S0_p12_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p12_G-F/joint_policy.json.gz",
+    "original_sha256": "3a3f53fe531a8909595ee0fdf191d9e5e4af4269476a9ed467c6fbcf721c57b4",
+    "compressed_sha256": "a8dc9c3c4c903683cab30258477672d3319defc06b1fa4afe5fddf0909fd6fd4"
+  },
+  {
+    "original_path": "episodes/S0_p13_G-A/belief.json",
+    "archive_path": "episodes/S0_p13_G-A/belief.json.gz",
+    "original_sha256": "aeb409b43341d1e6b2ca7a275146b1b99cfac57baa2b68b502fb858beb80801d",
+    "compressed_sha256": "80bbb3a6ae6c531eab993c96539dd0d25d6304866c15c834752e050be806d037"
+  },
+  {
+    "original_path": "episodes/S0_p13_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p13_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "26a90b5b1dede219085372ffca595562db4b116a2010d7a8609675a49e4026cf",
+    "compressed_sha256": "ab2c11299ef87035c6299fbaf2e1bfc3ccdca99fccfca375057562e083291e89"
+  },
+  {
+    "original_path": "episodes/S0_p13_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p13_G-A/joint_policy.json.gz",
+    "original_sha256": "5858becb965f75ed289f39d8e5f87f8893adcdc14eb833b543ab9fdb277f8224",
+    "compressed_sha256": "60438d158396eb7891fa3ed0c0707ad698cd57665964837f54939ec0909197bb"
+  },
+  {
+    "original_path": "episodes/S0_p13_G-F/belief.json",
+    "archive_path": "episodes/S0_p13_G-F/belief.json.gz",
+    "original_sha256": "91b64459154a2d546b8b21dbce7add9f2ed9d86b69bfca5e129694a3fe65c976",
+    "compressed_sha256": "0c5aefda3c2fb0723c39e7eae91b795433dede67ac466cac358083da81d7e075"
+  },
+  {
+    "original_path": "episodes/S0_p13_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p13_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "40ea613670c68ea4e3a2eae2e5d9b7dc53aeabb187ec182438b6001d6f22ca35",
+    "compressed_sha256": "85caaab2f8e7d9ec2b6c1d210042c999d8bf1b107fbc7c560b195605ba5872dd"
+  },
+  {
+    "original_path": "episodes/S0_p13_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p13_G-F/joint_policy.json.gz",
+    "original_sha256": "03d9545f1b1e32131c85d1bce8cb0f1c92b086bc15a20674b40fd400c1b668b9",
+    "compressed_sha256": "04ffd369aece0ca246294fc4ecc22c2e719649e57cccfeeb98934d2548ce2a0e"
+  },
+  {
+    "original_path": "episodes/S0_p14_G-A/belief.json",
+    "archive_path": "episodes/S0_p14_G-A/belief.json.gz",
+    "original_sha256": "687992aceb18ecea2a67ebda27ef0475a586582ec7c4fa6bdc114f0ed15f55e7",
+    "compressed_sha256": "e9e870ad5f597176d0319b08e6b376e41ae12dcf524a0eaf641a5224dc262210"
+  },
+  {
+    "original_path": "episodes/S0_p14_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p14_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "e1e0eb0a2be7d64051d31e62e4a7617a1af6207bc727084cb88d6089bad9fb27",
+    "compressed_sha256": "1afb2b3c763bad40d2044e6c9b5c35488a5b9ce058ac3611b2e1519f21124d8a"
+  },
+  {
+    "original_path": "episodes/S0_p14_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p14_G-A/joint_policy.json.gz",
+    "original_sha256": "ecb8d3b2bfe247ba82ddf146554ffd65b7706472f843e04e62beb59724763f7f",
+    "compressed_sha256": "70dfde50db6014173e79658e4757e56eea8d0a8bc919ab2f70ca5bfad16ffbc6"
+  },
+  {
+    "original_path": "episodes/S0_p14_G-F/belief.json",
+    "archive_path": "episodes/S0_p14_G-F/belief.json.gz",
+    "original_sha256": "5d599976b2d8fded95bf138259795e75b44ced46873d9bb61fbf59c168484c20",
+    "compressed_sha256": "6fe75431b9313fddb607fc1f1a14823aecfeacb900eba78d30b02d0f2b301761"
+  },
+  {
+    "original_path": "episodes/S0_p14_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p14_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "f9c6bbe3f6da5c0f4e698671e8ad4fed2b138fce9a1fc937ce3d1cf09357190e",
+    "compressed_sha256": "34939f23ce185905866c43561c3c9467dfc5473f1611faafa71dc494f7d16902"
+  },
+  {
+    "original_path": "episodes/S0_p14_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p14_G-F/joint_policy.json.gz",
+    "original_sha256": "16d2c9f4057e598f1fdca956ddf302db44ec9fea4b506195c52ec5fca55fe06b",
+    "compressed_sha256": "9544c071c7b5435d456641947d6107c7d4fc7dbd387403e5c1afe3b175e3f134"
+  },
+  {
+    "original_path": "episodes/S0_p15_G-A/belief.json",
+    "archive_path": "episodes/S0_p15_G-A/belief.json.gz",
+    "original_sha256": "d50a5208b4753cfe6a27118c9fa55b58077a0d19f05fd7d14885e91f0059ddf9",
+    "compressed_sha256": "0796384316ae8ed6329aabe9401727ac08c4dbf0ecabdbb1376ec2a6ef888985"
+  },
+  {
+    "original_path": "episodes/S0_p15_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p15_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "1701de145dbf7d2ce2aef863a8a9905b30b3be1df59531886b505313e10a654f",
+    "compressed_sha256": "0ff28b760dd20f400bcfbe093ddce6431ede6551592241a8fa8791f846e15f86"
+  },
+  {
+    "original_path": "episodes/S0_p15_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p15_G-A/joint_policy.json.gz",
+    "original_sha256": "6b0b96e75f669ad52515f5d9034c351edcfcb348ab1c0a1f8f427a62c7ef3b95",
+    "compressed_sha256": "dcb40b85a139ec33efa5685d107b929b8cf1f3f60cb30e481c828ab1b75bc9c6"
+  },
+  {
+    "original_path": "episodes/S0_p15_G-F/belief.json",
+    "archive_path": "episodes/S0_p15_G-F/belief.json.gz",
+    "original_sha256": "68c6e47e6fe1995817bf20d3534aa702f9c775a70f3266804fac04892246d56b",
+    "compressed_sha256": "680f62a32d308b14732a5b9636b5c75137ace54b546f9d335629f1583d555b9f"
+  },
+  {
+    "original_path": "episodes/S0_p15_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p15_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "a90bbd2ab10bfcfc24054a608cb6ced4570ae92402e0cae71920c028e7ca32c0",
+    "compressed_sha256": "bc2ddd0646b969e8bbdc7108ccd790c3ea6c5e0d8df447bfd5ec7492b8d2dd21"
+  },
+  {
+    "original_path": "episodes/S0_p15_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p15_G-F/joint_policy.json.gz",
+    "original_sha256": "40e27d5e74c2ece82bc080991870198121793417153854ae079f97e9e1b5476b",
+    "compressed_sha256": "882f5aae43c30186e6f2c983a5149b6e804706bf5ce34236d97c97d5be077688"
+  },
+  {
+    "original_path": "episodes/S0_p16_G-A/belief.json",
+    "archive_path": "episodes/S0_p16_G-A/belief.json.gz",
+    "original_sha256": "1bbbd24a4f56e26351d2f3b99c0291bb5d6b636fa50cfc70c6fa3d23a2605965",
+    "compressed_sha256": "7e96f5df5abe4f4b62b118df640b75604add4ac0a97d4516b87cca6118048d04"
+  },
+  {
+    "original_path": "episodes/S0_p16_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p16_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "4bfd41a5197a818a06742530bec644b886f3ce9666f9aa9025d5d7bf8be617d2",
+    "compressed_sha256": "d5a917791e708663dfa7eb84b0b6c3f803b5c24ac8bc8eca6bf4301134ecc6c4"
+  },
+  {
+    "original_path": "episodes/S0_p16_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p16_G-A/joint_policy.json.gz",
+    "original_sha256": "a3b08a7a1681b7e37dff81ea410d919d1f4ece46549094d854b507b48a393320",
+    "compressed_sha256": "9e2f13840e22bbdeda2cf159397a68e4bdd2088452a11dfd5d84a140636ddffb"
+  },
+  {
+    "original_path": "episodes/S0_p16_G-F/belief.json",
+    "archive_path": "episodes/S0_p16_G-F/belief.json.gz",
+    "original_sha256": "e51f4837076ee4e66bf6b6ba7871048321a330d3cfd9e18e9a244990699707db",
+    "compressed_sha256": "96a50e1aa63377905e011063183ac8327ff7f5811d8765244ace2a173e3d5854"
+  },
+  {
+    "original_path": "episodes/S0_p16_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p16_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "0282ef09de9125f61be5b4ef3e4312737faa5cd4f54883ca2134b97274743fbb",
+    "compressed_sha256": "3e1d6b539733a5e12919fc4cc33b9e02805ab163686f3759d565f6dc4fc0f4a9"
+  },
+  {
+    "original_path": "episodes/S0_p16_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p16_G-F/joint_policy.json.gz",
+    "original_sha256": "75682008d958d4e5da8c7cad51a740ca44fc236d9bdf7393f7241d75b579acb0",
+    "compressed_sha256": "aa74d7ab7159987ad5038f0b65a8685bfc270b1207d8d02cd4f489e7a8dab354"
+  },
+  {
+    "original_path": "episodes/S0_p17_G-A/belief.json",
+    "archive_path": "episodes/S0_p17_G-A/belief.json.gz",
+    "original_sha256": "8f01c7d49208f7717d0b763ee8734771e20b022c1a3942b8910956ed4287986f",
+    "compressed_sha256": "4903e4a3b43f584823b5fa4b7eb5ba8e8de7c3da22affa5a7fcfd3a974f81468"
+  },
+  {
+    "original_path": "episodes/S0_p17_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p17_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "237df6e292a380c416360e3b5391d54c84a178fa081adf1b22b9f223b47fdca9",
+    "compressed_sha256": "7a975b1c87797c70e1213a039b6a9f1801e8e46bc3124cf8c7f47dcf442ecf5a"
+  },
+  {
+    "original_path": "episodes/S0_p17_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p17_G-A/joint_policy.json.gz",
+    "original_sha256": "63dabdab72f8680e0eb621b3f9db8578fa53507ce08df35d77984b57c6e319ce",
+    "compressed_sha256": "e9c42fe79dbf0a4c7c3610fcc0b4a3ecc54af98bf9e135c0cd8200aa8ea8f536"
+  },
+  {
+    "original_path": "episodes/S0_p17_G-F/belief.json",
+    "archive_path": "episodes/S0_p17_G-F/belief.json.gz",
+    "original_sha256": "c100366f44e64a6a30dc4ac1a2cadc841d70d0ce44a9a6b4e54a472a58da9882",
+    "compressed_sha256": "61d92db228c74095564995dd25ab1b03e69b20bcbcfadb81c9b52f909e3ab397"
+  },
+  {
+    "original_path": "episodes/S0_p17_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p17_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "4147490ecc2eac310249fd37b8c0141b474fc7ef28abc6547a98791ea5f089f6",
+    "compressed_sha256": "c6b437d36cb30adab82f30ba5a04d8243637c2a0636f1d0348df8bdbaadeffa6"
+  },
+  {
+    "original_path": "episodes/S0_p17_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p17_G-F/joint_policy.json.gz",
+    "original_sha256": "cdbef6229f16fb401f2612d2bc3f6662c9d4d1fa43fa7784df26134e80b107df",
+    "compressed_sha256": "6449b373249241f0469d75c1f571a68b2a37cb0b98b85eff3960b3a98bdeed03"
+  },
+  {
+    "original_path": "episodes/S0_p18_G-A/belief.json",
+    "archive_path": "episodes/S0_p18_G-A/belief.json.gz",
+    "original_sha256": "2ab6841fe9a4152882ced13794e3c86b454e8794de736e86fefd835f284297bd",
+    "compressed_sha256": "88369ba1117949bea311e6b5b5ca5f91cdb5545f944a6f3f8d7c4170488fa7e8"
+  },
+  {
+    "original_path": "episodes/S0_p18_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p18_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "ae127350736a9447037af0bb99726d4cd88887209821cdc20441beaaaa38fb85",
+    "compressed_sha256": "c978d713bb3be7ac7f64615f736ea005df5ba2d678f7dc7988a6b25b31c54361"
+  },
+  {
+    "original_path": "episodes/S0_p18_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p18_G-A/joint_policy.json.gz",
+    "original_sha256": "7cc4cc1e78b700241f934901969728b5d847222bff6d1659ccf64f7d75a8626d",
+    "compressed_sha256": "ccba141b026edb1999516ecf072aae446cd091ae8d46da931500b727e3f4e58f"
+  },
+  {
+    "original_path": "episodes/S0_p18_G-F/belief.json",
+    "archive_path": "episodes/S0_p18_G-F/belief.json.gz",
+    "original_sha256": "dfa04f5a5bd1cad1313de2ba3162e4e5168cb2a31c0542d90cb86e971d93885d",
+    "compressed_sha256": "1ed11df68361dd8e8ecf4f332d3f31eefe8d164d9ac774172dc40f5c43e796d5"
+  },
+  {
+    "original_path": "episodes/S0_p18_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p18_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "750f46c4cf6f599f92e2e3892d1c8c9c213a53957a60315158a1e3371d7b870a",
+    "compressed_sha256": "4e9dc06ddfac2693f73c36c5b63a2840141888a4da06eb0fdd03472a246f483f"
+  },
+  {
+    "original_path": "episodes/S0_p18_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p18_G-F/joint_policy.json.gz",
+    "original_sha256": "f1e505c6034a83eb88ee6f5e0c1cd2c28f251de32423982a37b016a781d8ddc5",
+    "compressed_sha256": "7ad6fe2b0c3e9616be2127ae76815b3561034b86f17d67492ddd5347610b97c1"
+  },
+  {
+    "original_path": "episodes/S0_p19_G-A/belief.json",
+    "archive_path": "episodes/S0_p19_G-A/belief.json.gz",
+    "original_sha256": "d5718b4dfd98a315088e08005fe6a3faea1d0a4df53528304bf8998976daa3ab",
+    "compressed_sha256": "a904264aaff01fe7dc011e3aae12cd02c540d7747a2cfa66a08b71d4dceeea96"
+  },
+  {
+    "original_path": "episodes/S0_p19_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p19_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "141f57a55e51a6a7eb27a3f832afc19de655f06c82432bc084fb62e4314686f5",
+    "compressed_sha256": "9dd21eefe8ffc14c36bf0eb6e73dc5a752cf5c06dbd7f1cf362b22354f35e899"
+  },
+  {
+    "original_path": "episodes/S0_p19_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p19_G-A/joint_policy.json.gz",
+    "original_sha256": "523dafccefee17c35d76f31050a5ac00784647517bbe7046caf60b6a2751bd71",
+    "compressed_sha256": "1b8c2ea75c8128055134a7c63b6459047c2c9ae3a344435d1a238b93e2e48855"
+  },
+  {
+    "original_path": "episodes/S0_p19_G-F/belief.json",
+    "archive_path": "episodes/S0_p19_G-F/belief.json.gz",
+    "original_sha256": "877dfff79aa662d06725eb5be8a86c59480752e8191228385539d460c6d1c033",
+    "compressed_sha256": "9df76acc570b84063d1aa2830fd01d6cecc2263335c869b69c5dbe24551c5cb1"
+  },
+  {
+    "original_path": "episodes/S0_p19_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p19_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "09a04c243de3ba17edf3deace5f77db76f176f8c8e692e7b6523e7dfd43f75d9",
+    "compressed_sha256": "f86e412be5bbaa13bb865c5b7541758fbde0294df738e9cad217b2a24835ac08"
+  },
+  {
+    "original_path": "episodes/S0_p19_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p19_G-F/joint_policy.json.gz",
+    "original_sha256": "ba665f6f0d99bfba44bd3ce60cc9cf84ce7da644764c7a59963587181599d577",
+    "compressed_sha256": "92d911d5e307b2e3cffaf644baac84449bbce37cd3aa7af863fbdecf7d4f0cf5"
+  },
+  {
+    "original_path": "episodes/S0_p20_G-A/belief.json",
+    "archive_path": "episodes/S0_p20_G-A/belief.json.gz",
+    "original_sha256": "86084b0394a9fb42feea510e323b6b575314a3397ab19b6ad95d30478023d866",
+    "compressed_sha256": "9f76a87374b3ef611af69829fec18f512ade8b354e797d000635df544eee568b"
+  },
+  {
+    "original_path": "episodes/S0_p20_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p20_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "1c4ecd3f1304f66d00037905b424c192f2cc9fdba5aade496431574049dfe1b9",
+    "compressed_sha256": "28833b63074bb3b70456fdabc4d77429f7e09aac5b78be48058637a324f6462a"
+  },
+  {
+    "original_path": "episodes/S0_p20_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p20_G-A/joint_policy.json.gz",
+    "original_sha256": "45bcfb215aaacbb811000920d6cdb67a284b12a8cc7b860013af14525c38ed54",
+    "compressed_sha256": "c9f80bcde8ec35c9408bf1f4e5e08a228c43fcfd80f27a96883d2fc0094adbca"
+  },
+  {
+    "original_path": "episodes/S0_p20_G-F/belief.json",
+    "archive_path": "episodes/S0_p20_G-F/belief.json.gz",
+    "original_sha256": "6262e978bbf5cff69ad2f0fdde063cf8ba666812bbaee05507d5a2fa96c8e42a",
+    "compressed_sha256": "24efb439c2f6329ffb62656ee3217e12367502ee737be4900955fa81d5843a03"
+  },
+  {
+    "original_path": "episodes/S0_p20_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p20_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "861481153bdf6ccfd624bbcc6883bedfb4b0a0e864843a1ca50510739259b231",
+    "compressed_sha256": "2b2a1afa3edefe30486daa447264a0b157d96add90372ce1d664d40984037e61"
+  },
+  {
+    "original_path": "episodes/S0_p20_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p20_G-F/joint_policy.json.gz",
+    "original_sha256": "30971b77d057b12f2e4b0dd0194f0b74c5f3a90252e90f2c417ae4895f7611b3",
+    "compressed_sha256": "9faf67601efead354b3c5199d0751dc40d19ce3955d8b1ba9ad744cb8621b77a"
+  },
+  {
+    "original_path": "episodes/S0_p21_G-A/belief.json",
+    "archive_path": "episodes/S0_p21_G-A/belief.json.gz",
+    "original_sha256": "422af93e7d8c86d66930ae9e2b5bb90c20b82c807dc320a3aee1e420330b4018",
+    "compressed_sha256": "ebfa917389c8df5d49820fe48a6833a0ab65d0962bb7877d43c8c6a60f697e83"
+  },
+  {
+    "original_path": "episodes/S0_p21_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p21_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "defda288ab147c189fe59c5725389ab2a303ba2d4c65301146e6bdd5f3567838",
+    "compressed_sha256": "ee2c9b2093c2fa4d0b028a58270a7ba2f7c9dc6ae6a51795deb458496266c5e7"
+  },
+  {
+    "original_path": "episodes/S0_p21_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p21_G-A/joint_policy.json.gz",
+    "original_sha256": "d1353a7ec3ba9348d517d2e1220f377b1b81854aa437bf350305ef8bc8923f50",
+    "compressed_sha256": "92db9dc6504c13b76b7fd8712cef8c9b134899ee750c5a5d6632dffeb76677f6"
+  },
+  {
+    "original_path": "episodes/S0_p21_G-F/belief.json",
+    "archive_path": "episodes/S0_p21_G-F/belief.json.gz",
+    "original_sha256": "2eca07720ca1fa97d9ce4028afd778c95dc1800c4645df7b796c13adb29bfdad",
+    "compressed_sha256": "d45f4edda10403a90bc369b5e7221f6b752e781f18cc6b5a30a359abfa7b1b6b"
+  },
+  {
+    "original_path": "episodes/S0_p21_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p21_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "5f0a9fe153b9b3be476ac0a930d9ca05922d682f1d67615431fe231cfbf393b1",
+    "compressed_sha256": "83ae56dfb57e9adf5b908cfc8774fa86b1536f5a158210146042b250d1f9cb8d"
+  },
+  {
+    "original_path": "episodes/S0_p21_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p21_G-F/joint_policy.json.gz",
+    "original_sha256": "d104f2074a37a5481642eb5d8ad3b6fc90f716b2ed88688a0f316cd5daecb22b",
+    "compressed_sha256": "0e0d729845eb976caeb45b97d16fa958e1bd9398e081f6760381d6137b1e12b6"
+  },
+  {
+    "original_path": "episodes/S0_p22_G-A/belief.json",
+    "archive_path": "episodes/S0_p22_G-A/belief.json.gz",
+    "original_sha256": "17a49d2b65bae8c1f3261ceb85361cb8b77503f6e6b63d335fb81fbb308722b9",
+    "compressed_sha256": "a932dbded953481960bc22e0a989cfa65a8c16bf9465ed75b2bb432342817d60"
+  },
+  {
+    "original_path": "episodes/S0_p22_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p22_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "ce09ce715b0efa7a1c7382e34e190d64a9023e7ac3d33774d68decc19ec105c3",
+    "compressed_sha256": "22fb46857421f93804c5f960c22aec828af29eb2cde8739cea0b9de5e9f7f604"
+  },
+  {
+    "original_path": "episodes/S0_p22_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p22_G-A/joint_policy.json.gz",
+    "original_sha256": "9f611e117d2bcd8db8cdb276b7bf9d3c24937537a4a6cef01573cd8371b7760e",
+    "compressed_sha256": "3195b8d35a91e87c1129e26972d1d06d8d484bf033d80d413ae47063d6822c88"
+  },
+  {
+    "original_path": "episodes/S0_p22_G-F/belief.json",
+    "archive_path": "episodes/S0_p22_G-F/belief.json.gz",
+    "original_sha256": "596880b10f5a9b191bb7b04b1695bbb1f5185bc6751b6b75ce2a16b3e7985d5a",
+    "compressed_sha256": "4874f347886deb76ccf390521372a80ea17f73fe935ccdc7cee790bdbb718628"
+  },
+  {
+    "original_path": "episodes/S0_p22_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p22_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "1cde4c46592e107a214cab69046deb272e6b2aec95cd5cdb3103df70d2976073",
+    "compressed_sha256": "414f8d3d8f67ef0a6a613cba1dd5233339b44a3f5c39f13d92f6ff933f40be2e"
+  },
+  {
+    "original_path": "episodes/S0_p22_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p22_G-F/joint_policy.json.gz",
+    "original_sha256": "ae55c99eb1c94cff8aaa65a653f25abd736f52845945816c8388952369f6687b",
+    "compressed_sha256": "1d7b36b4379ddcf95a02c878583c79e8a1f4461fa48b6d03ab6dc50763f34057"
+  },
+  {
+    "original_path": "episodes/S0_p23_G-A/belief.json",
+    "archive_path": "episodes/S0_p23_G-A/belief.json.gz",
+    "original_sha256": "2fe19f822e131138591b835c39a81eb8e8ff8c19d226894721d087f03936aba2",
+    "compressed_sha256": "5c79032f922b031b727016115e55d97eeae221d8d7e57a732f7657eaf76abc7d"
+  },
+  {
+    "original_path": "episodes/S0_p23_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p23_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "fda001fa65d638a0ae037d37a7633c302e75aad7575820a07f2f64ba37b5825d",
+    "compressed_sha256": "aa6674de2f46c8a2f58b5ecbd95cc13ca09d786789b2a527be9ba9049777c3d5"
+  },
+  {
+    "original_path": "episodes/S0_p23_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p23_G-A/joint_policy.json.gz",
+    "original_sha256": "4e90cf847a0c8b6964c055180c9c27baa804a4e9eab7b903fb68e50dde578627",
+    "compressed_sha256": "d81e2d5cd7610f38bec88bb021f19f7ead8ceb89b2583129d95d19ccdb9e3a30"
+  },
+  {
+    "original_path": "episodes/S0_p23_G-F/belief.json",
+    "archive_path": "episodes/S0_p23_G-F/belief.json.gz",
+    "original_sha256": "2bb167d389b3d20aa29b1ca23a1dd4f573958d354a5bcf65cda0b25f4068a5ca",
+    "compressed_sha256": "41c0628a952d6652655e10304b6984929e2dd409a3ea21201508e17b79f5b0b8"
+  },
+  {
+    "original_path": "episodes/S0_p23_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p23_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "f7a083d087e0cf9da22efb1493f32c467f4ad96f2df2b5e2a8c71eab9814e265",
+    "compressed_sha256": "0485ff1bbb3726fa68291aede345037b3872934dedae13a1ef4221c6ba71606f"
+  },
+  {
+    "original_path": "episodes/S0_p23_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p23_G-F/joint_policy.json.gz",
+    "original_sha256": "90bd5613be3e3662b7c4002d40a7b01ea140f8b855b1684ba4d3fb9ebe5e37bc",
+    "compressed_sha256": "e1c291684dab1a97c0b4dd0e82c8eb7bb0e45dae013d102ae7e1b057e1af14a9"
+  },
+  {
+    "original_path": "episodes/S0_p24_G-A/belief.json",
+    "archive_path": "episodes/S0_p24_G-A/belief.json.gz",
+    "original_sha256": "942141767b2661f0b070bf4ed99ca1bac7bc800b0a9360b0ae4f5ea0a4a94144",
+    "compressed_sha256": "1520307af92e8d24d531aff8342cdabc517f8c720368f07241720a66d22ff091"
+  },
+  {
+    "original_path": "episodes/S0_p24_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p24_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "684dd07a92417824411eafb3a8fed75700825030647e1db1c6582d26be809466",
+    "compressed_sha256": "a01363d20b31bee0b74a0fb45f4d433140a7450e05ddd126010601e9c3675b64"
+  },
+  {
+    "original_path": "episodes/S0_p24_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p24_G-A/joint_policy.json.gz",
+    "original_sha256": "65afaf31d02121235c4af99dce550abb7744dba798f9d2e3679c9ad2ec0adee0",
+    "compressed_sha256": "fe18ca62588dfe32a3b3d5af3e48313553375e0a0f34d670a5241510c8f1d251"
+  },
+  {
+    "original_path": "episodes/S0_p24_G-F/belief.json",
+    "archive_path": "episodes/S0_p24_G-F/belief.json.gz",
+    "original_sha256": "8a769afef9080c365767a9b3aa49796d8ce8473218ba7e79ef515d97ce1c6453",
+    "compressed_sha256": "07a4d05b38c4b6a34777cd69f821aa2257f6b0d5bdb2a6d9c2a1c62243434258"
+  },
+  {
+    "original_path": "episodes/S0_p24_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p24_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "684dd07a92417824411eafb3a8fed75700825030647e1db1c6582d26be809466",
+    "compressed_sha256": "a01363d20b31bee0b74a0fb45f4d433140a7450e05ddd126010601e9c3675b64"
+  },
+  {
+    "original_path": "episodes/S0_p24_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p24_G-F/joint_policy.json.gz",
+    "original_sha256": "e7d2067b99aeab3bf45c0e171741bfd4f8a53acd3bc65e1e6e12ff93e02a2b66",
+    "compressed_sha256": "8e5a96d80fab435128c3bbc09e3facf950da253daa73b61534266f81f76145d7"
+  },
+  {
+    "original_path": "episodes/S0_p25_G-A/belief.json",
+    "archive_path": "episodes/S0_p25_G-A/belief.json.gz",
+    "original_sha256": "0b833397b884c30477bd54005211429c9f032ec34ac052759c4657d3ee9c5227",
+    "compressed_sha256": "5aa90edac67ab038b5373979c9c0677bb65ddc58df92c1cfcd5e0e9f1e07cb99"
+  },
+  {
+    "original_path": "episodes/S0_p25_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p25_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "fc1b001404accd6d246159c8ad0b148755e1fd6936f86a03dfda3c0f281327ed",
+    "compressed_sha256": "03eba423ecf372119e64ff899b9dbfb4e6baa7bff5f0dd0547a7870170f21619"
+  },
+  {
+    "original_path": "episodes/S0_p25_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p25_G-A/joint_policy.json.gz",
+    "original_sha256": "7f8116c8c514d3230a4b2fab8573d4c65b6756dd80c1d68ccdfa6bb6f7110c59",
+    "compressed_sha256": "9465f9e4c4a56a50988733a7199db77aa0d2728f221790798d17936cff71b867"
+  },
+  {
+    "original_path": "episodes/S0_p25_G-F/belief.json",
+    "archive_path": "episodes/S0_p25_G-F/belief.json.gz",
+    "original_sha256": "00af7e9372a441ac3d0b03673aedeb6a10fb762af3ad1c63636f760b7f23622d",
+    "compressed_sha256": "8b6fd0258e5ee2bbec03ae23f8f5a759ec805bb424176d97ef4761ddd2f2dcae"
+  },
+  {
+    "original_path": "episodes/S0_p25_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p25_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "6278506431d808b0476dab6bf8c07670a3d2d95d7ebe05f5ce7746c6a0275ad9",
+    "compressed_sha256": "e64f20796f6c61f251d1e6b8584776124db093eb9f878cdb6730814e4f8dedc0"
+  },
+  {
+    "original_path": "episodes/S0_p25_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p25_G-F/joint_policy.json.gz",
+    "original_sha256": "b74d1d402b7aa1f0a46b6a2a9d3aa70e138cc2b6bd82b8c49a5af0310dc68bf3",
+    "compressed_sha256": "7b5e2df8608264fb4f013a30f893be7852912615c961b7bce336b858eeb78c29"
+  },
+  {
+    "original_path": "episodes/S0_p26_G-A/belief.json",
+    "archive_path": "episodes/S0_p26_G-A/belief.json.gz",
+    "original_sha256": "686c139fbd5551d052119948d28b03cce9e506080b54b824274652014e1e61d4",
+    "compressed_sha256": "b6cfb3c9f61b241b1e9af31597d462222c8b171e818a17cafbb7c62cf15b9cc6"
+  },
+  {
+    "original_path": "episodes/S0_p26_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p26_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "585b829c4d0d359e2f472d8d7c68b69fbedb0f10229fbf8a4001eaa23eaec6b3",
+    "compressed_sha256": "838f673206520ba28f730077bfac6de0de84a2540380f9df7e6c3f8f41514271"
+  },
+  {
+    "original_path": "episodes/S0_p26_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p26_G-A/joint_policy.json.gz",
+    "original_sha256": "dd7298db400e72afa72c7de7d0a7746ea92f13e3ee21b9dd62dd7e46dfa82222",
+    "compressed_sha256": "b978d3cf60e02d6dc8e20250b3cade0ea97ec781768efe6955034a999801368b"
+  },
+  {
+    "original_path": "episodes/S0_p26_G-F/belief.json",
+    "archive_path": "episodes/S0_p26_G-F/belief.json.gz",
+    "original_sha256": "ff81df033e4361dada9e3bf6bb3e3b61fb41a10f1c76528190aa53c9fe8f4d95",
+    "compressed_sha256": "3cc748846aa137d6dbb1447de36b0a313142e6e45cf5688a6ed8adb7f2af1287"
+  },
+  {
+    "original_path": "episodes/S0_p26_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p26_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "50d48ed54f4948c300ab070b3f685d8bffb0ef86c1dfd0819acdd5c4bb45fc4c",
+    "compressed_sha256": "942a09874a958d912bbcdcb2009b0a01b991989d32d1716eb9bdc779e8a49afd"
+  },
+  {
+    "original_path": "episodes/S0_p26_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p26_G-F/joint_policy.json.gz",
+    "original_sha256": "fcb089c8eb50e7b095deb38fb973f10c5e0ab4ac8f24c5ced558dd53a20a4b60",
+    "compressed_sha256": "180ef01a06788da69b36e619676838566fe363b662d542d20e2cca8798f69f41"
+  },
+  {
+    "original_path": "episodes/S0_p27_G-A/belief.json",
+    "archive_path": "episodes/S0_p27_G-A/belief.json.gz",
+    "original_sha256": "204525621be635ae08aa509f40749eb81f58b7b3bcdd88178e51998aa1121c9d",
+    "compressed_sha256": "fa4d4ab0a488a5a2b47c7d7716d41c3326dc56ce2d3a1306f5f2579252f9d670"
+  },
+  {
+    "original_path": "episodes/S0_p27_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p27_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "1281c9141bb49aadf89f8532b34a936fba59bd1dc5c63ad6fe07f706f45c6e80",
+    "compressed_sha256": "218f7ad21186767627b09b382556477661dd9d0a3f23cce64ac3da7317d30e16"
+  },
+  {
+    "original_path": "episodes/S0_p27_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p27_G-A/joint_policy.json.gz",
+    "original_sha256": "461597dac2c0f8a93ce8684f1895bff4344b57fda48d02921b1ea0d83110851a",
+    "compressed_sha256": "0db334541783292b10f814606081c5b81b1643d700af5651180bd54ee6ce84fb"
+  },
+  {
+    "original_path": "episodes/S0_p27_G-F/belief.json",
+    "archive_path": "episodes/S0_p27_G-F/belief.json.gz",
+    "original_sha256": "780a7a0db9295b8fa4c84cf4bf50f74c016a0ff0c0dcf47cd4cd64f2b346b692",
+    "compressed_sha256": "7b36a0973178c52b699a1ad778a29a5d2ed4551596821397dc5200502d602348"
+  },
+  {
+    "original_path": "episodes/S0_p27_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p27_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "18bde073eee79fb7c93cce4fe252de9d3ed528bafc2b9cf04c8a676bf07c2c0f",
+    "compressed_sha256": "79a9977403569de15629d868ed9ec50ad1dfd71cf393e4dfe1a81699fb4fb2f0"
+  },
+  {
+    "original_path": "episodes/S0_p27_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p27_G-F/joint_policy.json.gz",
+    "original_sha256": "80e00e2af0f3b7d78cfd05ba625fed15655330359b497f6f5c1435041b1b611c",
+    "compressed_sha256": "c5907bd6c2ebee287947ea8b2bfd344683a890cad6a322ce58e4cc989b712c2e"
+  },
+  {
+    "original_path": "episodes/S0_p28_G-A/belief.json",
+    "archive_path": "episodes/S0_p28_G-A/belief.json.gz",
+    "original_sha256": "c8f87d3e4af0e3f03097b15553d5941cdadb9b9eaa70931e32b86d4faa7ada77",
+    "compressed_sha256": "0d524da5fef1af52ed027b0f5a6a8462844ed545790be9c482f20ce8cdfc635b"
+  },
+  {
+    "original_path": "episodes/S0_p28_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p28_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "2841de8adfdc10398f420c0361c53145357bdcd60efe0f264be3bfaecd0de8b1",
+    "compressed_sha256": "9da59fa97f36450ff61c935a18d23ddee81ccd7ffe8231034dabd74daf2c638e"
+  },
+  {
+    "original_path": "episodes/S0_p28_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p28_G-A/joint_policy.json.gz",
+    "original_sha256": "dc3ae0cb29d864961fec7b39e457c6020e195c122eb9d27db7a04a203f079a95",
+    "compressed_sha256": "f5fe80fdb7a9c6c8224e88f42d7cea9c4000091fe9b4b80c85879ea6b54247a9"
+  },
+  {
+    "original_path": "episodes/S0_p28_G-F/belief.json",
+    "archive_path": "episodes/S0_p28_G-F/belief.json.gz",
+    "original_sha256": "1ee037c2ae5badf3b28d82ffbf41592f4d6ef129601ce8b8e2356ec44219644b",
+    "compressed_sha256": "56a939ea48021892bdd1fbc86c50c1e9be01dc8755be11bea0f5a7b4a179cd33"
+  },
+  {
+    "original_path": "episodes/S0_p28_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p28_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "2cab953156e5c497eed6eeb3d81be68c84a9cc6278a1f9493e0edfb4db1046f7",
+    "compressed_sha256": "92f1d110e697c795eeab6129164b51305bcfdfa71faa228dee6192a54b65b1e0"
+  },
+  {
+    "original_path": "episodes/S0_p28_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p28_G-F/joint_policy.json.gz",
+    "original_sha256": "5b9f0225bcc20c0d61068bbd3b2f59261eb782a5d0ed8a7e00706fd85d45eeed",
+    "compressed_sha256": "be103c85011a9e24cc2633772b1cbe73f7d2b519a41cadcd34205912e55d8f14"
+  },
+  {
+    "original_path": "episodes/S0_p29_G-A/belief.json",
+    "archive_path": "episodes/S0_p29_G-A/belief.json.gz",
+    "original_sha256": "35304f7e2cf32f7d9f4a5efde85b923c2381590a38ce0838120ea5bb7d152f1b",
+    "compressed_sha256": "03638739ac332cf63f1cc52e69d77ba0154c5f7e16acef1feadb548733075c62"
+  },
+  {
+    "original_path": "episodes/S0_p29_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p29_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "ff2da0f501463d12335a5d24d1b57b83a56fa8e0a66c0adf155d30898acc3e16",
+    "compressed_sha256": "455abc2ce3610dee21c78a99cf51611e593318998e6048259adee8bb864f2b52"
+  },
+  {
+    "original_path": "episodes/S0_p29_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p29_G-A/joint_policy.json.gz",
+    "original_sha256": "3dded84053737ffb9c30a65d3e29940c15c63ea52d615fec6618b83eda2ffe55",
+    "compressed_sha256": "60a12b7f8ad98327df6a056b4634fe256b3aead5bec6ea0ce45d5a3673de410c"
+  },
+  {
+    "original_path": "episodes/S0_p29_G-F/belief.json",
+    "archive_path": "episodes/S0_p29_G-F/belief.json.gz",
+    "original_sha256": "390f9a4d1c6404d619edabcab8242ef62ba5d4545540b4f5f99cbf222597b65c",
+    "compressed_sha256": "09122a0a19adcf721534538be4ba49849844a2ebdb2796041c89fb8913ccf43d"
+  },
+  {
+    "original_path": "episodes/S0_p29_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p29_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "ec019ba85fa3a11922cb7b8965ca0de18f7cfcb59c122d8c3c54e31c997ecc67",
+    "compressed_sha256": "43e9d7957e521963265d55d5b68a0f93f287f67c5b45bd37b77a6d90e36e8259"
+  },
+  {
+    "original_path": "episodes/S0_p29_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p29_G-F/joint_policy.json.gz",
+    "original_sha256": "e3007a6183e3f015a0e6157007fffad85256f0914087079b600c37c36f9396dc",
+    "compressed_sha256": "e15fe166e471500c28265923fec3073b95b11eeaa3a1b489f987dccb832f8a76"
+  },
+  {
+    "original_path": "episodes/S0_p30_G-A/belief.json",
+    "archive_path": "episodes/S0_p30_G-A/belief.json.gz",
+    "original_sha256": "e1ac5710150b46bfc969e7e6a485f7c4a7bce0b52f53013020323030ad40febf",
+    "compressed_sha256": "9ed2a5bb70be9fc4b963944dd061330c3f1554d8d560e6fe869d4b2570ccd303"
+  },
+  {
+    "original_path": "episodes/S0_p30_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p30_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "fc3ec8085aa2cb872b82460179bd8bee4160314d56083acd48a4a3da2e87e803",
+    "compressed_sha256": "b9900f74770c70ea465e167f14309193f0eb3c3016b24136bc1c1d06ddd61cc4"
+  },
+  {
+    "original_path": "episodes/S0_p30_G-A/joint_policy.json",
+    "archive_path": "episodes/S0_p30_G-A/joint_policy.json.gz",
+    "original_sha256": "a898aa9ddc80bee449c1367d5e78884e4ab330bddcd3939bb5aea3e891d74acc",
+    "compressed_sha256": "91641b196b08e8a99b932acbf28a94330ebe4d81c04f38f245ec757778711d11"
+  },
+  {
+    "original_path": "episodes/S0_p30_G-F/belief.json",
+    "archive_path": "episodes/S0_p30_G-F/belief.json.gz",
+    "original_sha256": "d1e8d7e4b82b52fbd6557df37d345a89c4d4a53a2ce68daf7e2ba82694fca542",
+    "compressed_sha256": "d588eaab91013d8052dbc8567b03b2b89ae810c8e67b626951ce32dce20582bd"
+  },
+  {
+    "original_path": "episodes/S0_p30_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S0_p30_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "213381c84af08e23748d8cc7ca31e74c1323da68200e8c9d255111688ca9c5c9",
+    "compressed_sha256": "91ca65786b051aca22a963071a50bdce6685e883b6d1d6940db948b86cee0082"
+  },
+  {
+    "original_path": "episodes/S0_p30_G-F/joint_policy.json",
+    "archive_path": "episodes/S0_p30_G-F/joint_policy.json.gz",
+    "original_sha256": "79ee2d95949c194be911a4a22b9b226b052f31d31a8bc38f0fe25ac950ab41d0",
+    "compressed_sha256": "bc2276cabb818eb1f98b74b83158e1a30435a906bf1a60930bc41101a8f30a4a"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-A/belief.json",
+    "archive_path": "episodes/S2_p01_G-A/belief.json.gz",
+    "original_sha256": "e8512c0672b8074ffcb45df8fb6b4e66f305f13f10b443cbd1896f591cd5ecea",
+    "compressed_sha256": "d20d3a6d6f62265d4eeedd19aa3571c7389299ada22c2f4c840690a1477a590a"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p01_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "537f50f31d74e7b2773201d947b75c48a2a8e99db627d86590ed650d914081f1",
+    "compressed_sha256": "8d19afc89ea1696eba611baed544e4a213609d7626076e2b77c1c2f0800d1f6a"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p01_G-A/joint_policy.json.gz",
+    "original_sha256": "b7ec4354042d09b9da90b4f8f3ccabd85855c2470d598aff375334e63e145b75",
+    "compressed_sha256": "fac6b9f3673eab0dc0ab4b74af6f74bcbd42884406a14ea115a34d54ec95f4a1"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-A/recording/model.mjb",
+    "archive_path": "episodes/S2_p01_G-A/recording/model.mjb.gz",
+    "original_sha256": "4b9b8c523bf68f909f5934524c392d33159ee7639540e689b0f8234b713f6ff3",
+    "compressed_sha256": "595f348d7880c8077fe2cda40b62fda6d293bc596a4d0378777268fcb2dde72f"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-A/recording/updates.json",
+    "archive_path": "episodes/S2_p01_G-A/recording/updates.json.gz",
+    "original_sha256": "84c06fd78fcc6c9e060af4cdbec8fb6c14b28280c0f328595540c6575c691be0",
+    "compressed_sha256": "525985ead42ada2ac5c87df068d75eb92cee6aaec38051f33f70f2d7585819b1"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-F/belief.json",
+    "archive_path": "episodes/S2_p01_G-F/belief.json.gz",
+    "original_sha256": "f5afc597c2784b8c5170e0bdff241b6af27f4f8ac97349b21d434ece2986f26a",
+    "compressed_sha256": "c31f0011ac79b53a4ed8a050587e07008ae2ae1b1f792362c250c388c689cfce"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p01_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "630b091761c9d0ac6e8ee3a8d15074d9085a29483db925b55537b2d2bc0bbe24",
+    "compressed_sha256": "d9e1d113017bc585e8fa968bbce33a1892c16f6ef4d3b97ac954307e287b7016"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p01_G-F/joint_policy.json.gz",
+    "original_sha256": "45a1de856005e5a6d5fea5e441f81a65814c58738763a374840cc15d697bdde4",
+    "compressed_sha256": "15a2f374812609f5504e897fa9e258689d3d90c38c13e61a84030ac733ac1e4b"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-F/recording/model.mjb",
+    "archive_path": "episodes/S2_p01_G-F/recording/model.mjb.gz",
+    "original_sha256": "4b9b8c523bf68f909f5934524c392d33159ee7639540e689b0f8234b713f6ff3",
+    "compressed_sha256": "595f348d7880c8077fe2cda40b62fda6d293bc596a4d0378777268fcb2dde72f"
+  },
+  {
+    "original_path": "episodes/S2_p01_G-F/recording/updates.json",
+    "archive_path": "episodes/S2_p01_G-F/recording/updates.json.gz",
+    "original_sha256": "9f63d9d366424dfdcac12e490e35f3b42d421f39b01807eeaa101725cf9f6dfa",
+    "compressed_sha256": "54c18c43c942fdfba4cdf32b32f69d56ad7a9f5837e358460f1955898a3d74c7"
+  },
+  {
+    "original_path": "episodes/S2_p02_G-A/belief.json",
+    "archive_path": "episodes/S2_p02_G-A/belief.json.gz",
+    "original_sha256": "7054b728c8e8e6b43741471cdc6046baa2aae121cd291e4a196686c970334fb1",
+    "compressed_sha256": "dd938e113df030a3ee4edf17d11b4d133e25d58600c58c255a04493cd045aa7f"
+  },
+  {
+    "original_path": "episodes/S2_p02_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p02_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "6c7d4327cf1d4877bcb69ea2fdd500fb7097e8a10b9c0e12aa30586ca61c5672",
+    "compressed_sha256": "39ee4ef04371fe4c63da9030c71f75023863a4144d5241fe21b181bbe8e37291"
+  },
+  {
+    "original_path": "episodes/S2_p02_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p02_G-A/joint_policy.json.gz",
+    "original_sha256": "01cff70ab266685d944b4de9e1813c75500ef68e8002dd352bda38c75f48aa0b",
+    "compressed_sha256": "1c9adf9ba622e4887df930c9bb061694ef99e0488cf9d82c0d12cabbfd4ab3da"
+  },
+  {
+    "original_path": "episodes/S2_p02_G-F/belief.json",
+    "archive_path": "episodes/S2_p02_G-F/belief.json.gz",
+    "original_sha256": "33b0323b543ada4556ac64a12cb431e0d2cee45ee6e162d8077492de169a7a31",
+    "compressed_sha256": "dddb7425388467876ae3a81b9d9a7d6d2e8c2859f48663391bb1aabc22e0de52"
+  },
+  {
+    "original_path": "episodes/S2_p02_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p02_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "34a30767ac4407b8e02769add5aa3375789a984ef93d447023ed62875f4ca5e2",
+    "compressed_sha256": "7f99e0aa89e76ec141ec655401438de6389cd27501e81ac9b8e36d0a50830f83"
+  },
+  {
+    "original_path": "episodes/S2_p02_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p02_G-F/joint_policy.json.gz",
+    "original_sha256": "636810893d91b5d70835fbe11fb28054ba961f6a8cc48f4f91affc842882de07",
+    "compressed_sha256": "227245ee1e2ab8ea7c6d7ef9bbb83156f611e42891b930fde44ce8ce2294ecae"
+  },
+  {
+    "original_path": "episodes/S2_p03_G-A/belief.json",
+    "archive_path": "episodes/S2_p03_G-A/belief.json.gz",
+    "original_sha256": "1a5361203f3d611554f94b903b329459b37bd36d674a0f725c20e27bbc753a77",
+    "compressed_sha256": "605b0e69d69a51c501938dc14c846754a6e6ad4a03cae7ded3561e94eaa6d8fc"
+  },
+  {
+    "original_path": "episodes/S2_p03_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p03_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "8c58a583ed96c4190b8aaa22c66716a636477d19292fc40070a359af7721888b",
+    "compressed_sha256": "3aabd8169c83c062b6f3452f79b44c2e17646f8db5c78d70d3a0c47129e4e6a6"
+  },
+  {
+    "original_path": "episodes/S2_p03_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p03_G-A/joint_policy.json.gz",
+    "original_sha256": "790e468ab5e9f8b03080c25e7d23af1f212b29e33b015d59daff5a5945146f6e",
+    "compressed_sha256": "698b4614d99b59fe9ad15272e83443c65baa58f5c091bfaf871be669f175ac4c"
+  },
+  {
+    "original_path": "episodes/S2_p03_G-F/belief.json",
+    "archive_path": "episodes/S2_p03_G-F/belief.json.gz",
+    "original_sha256": "0ba4cffc30bf2f4b06005194922da7316201281e12c8d823f5e530752bfabe9d",
+    "compressed_sha256": "72aee03d185caa820033d51c4e370b55f356c31e29315adc5080e428138303f8"
+  },
+  {
+    "original_path": "episodes/S2_p03_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p03_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "58268567f0859383c8eca3054f870c1c49c656c697215e3e4657c84439528e05",
+    "compressed_sha256": "b7a8214c9fc86db9ce0b27ef2e86fc7782fa6d862718ec7d94294a398ce7c383"
+  },
+  {
+    "original_path": "episodes/S2_p03_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p03_G-F/joint_policy.json.gz",
+    "original_sha256": "037eabf008686b6c5e9650936273465b80fe31ba4790affef6615b0c942b49ec",
+    "compressed_sha256": "e789c1fa10578e975597afd68d834b1ee2dcea794a3b7cfb6005268480dcddd9"
+  },
+  {
+    "original_path": "episodes/S2_p04_G-A/belief.json",
+    "archive_path": "episodes/S2_p04_G-A/belief.json.gz",
+    "original_sha256": "7a5d3be1c227a52ba2c53b5f441d2688ade5fef7f3c7d8873b2bc349ec788157",
+    "compressed_sha256": "1cf659cd5c2580da86bafc46d476670285af331799a8e129c164e68dfca324ed"
+  },
+  {
+    "original_path": "episodes/S2_p04_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p04_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "3ce04061a7a918d4774aad9d2a4b20392c2c907eaa48ab33f455f84277d021fa",
+    "compressed_sha256": "c9d9f968c233bb3d0ea82407938c4fa2ca1271c0093c611e1c1bf7693ed25e7c"
+  },
+  {
+    "original_path": "episodes/S2_p04_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p04_G-A/joint_policy.json.gz",
+    "original_sha256": "c39dd83ccc89554e82c774da0327698e052b02b801718c8391ca891c39e41b31",
+    "compressed_sha256": "edb519465a2b0bee59fba42eba45c64e7ae10933613d450be8b8123052911b6a"
+  },
+  {
+    "original_path": "episodes/S2_p04_G-F/belief.json",
+    "archive_path": "episodes/S2_p04_G-F/belief.json.gz",
+    "original_sha256": "58ab712fcd491f2080408b885a8224392b53689105a765a78cfe42b26f9dee8d",
+    "compressed_sha256": "b547950848748dea273738c8fdca13b859cc7f49c6cba6d79cedbc50410d27df"
+  },
+  {
+    "original_path": "episodes/S2_p04_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p04_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "85e335f53036ebbc28f67a410eab88e78ef26fd23d5e180d775928eed993244c",
+    "compressed_sha256": "bed5497be36aaf2edee2f7c300e7a1639f0780e21c6b2528cc8c2a7378c3059b"
+  },
+  {
+    "original_path": "episodes/S2_p04_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p04_G-F/joint_policy.json.gz",
+    "original_sha256": "7486b410bb4d1f27a7a5ab756ce21e48a0a5c052ebda6a01853fe272fb40fffd",
+    "compressed_sha256": "6caf131947c0f54dd98ba7d667c6da3dc10fd467d826fb1a4a80a394de345170"
+  },
+  {
+    "original_path": "episodes/S2_p05_G-A/belief.json",
+    "archive_path": "episodes/S2_p05_G-A/belief.json.gz",
+    "original_sha256": "8cbebe3d88f4cc85d6a87f23feabdb06efa769e3b85311a09895579723b5ed15",
+    "compressed_sha256": "f462a028691bdbf547046accc5cdc1e52fc5b4b3d386c07aa1c4604c71fd6eda"
+  },
+  {
+    "original_path": "episodes/S2_p05_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p05_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "2f1c4fc9c6bdd80d7ab47055a105ed5afb5594cb84cf91049d3d50184ab63295",
+    "compressed_sha256": "71ebdecd2db87b5ab2ade71067b7f88188940e95d30c16b23e78f357e35054ee"
+  },
+  {
+    "original_path": "episodes/S2_p05_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p05_G-A/joint_policy.json.gz",
+    "original_sha256": "666062a4d330e7484c67fee1b27396cc7307c47790c1c3e50f3115201bd8a87d",
+    "compressed_sha256": "2b7d220685527a4326487b769de5e1243d497d61b26758dadc0690cf4ae44d14"
+  },
+  {
+    "original_path": "episodes/S2_p05_G-F/belief.json",
+    "archive_path": "episodes/S2_p05_G-F/belief.json.gz",
+    "original_sha256": "0c5183103de75bed9eb1a0009c0d3372e0915891cca61bd9359201abc75cc187",
+    "compressed_sha256": "ade45056d2dc67930218d123eaee4845b8e2ea356124675b2f94d29ee554c338"
+  },
+  {
+    "original_path": "episodes/S2_p05_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p05_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "5c37d0903f6cd7fb8107ba2aaa0c004b3cf1afd68e38fb0b40fbaa8fc552ecba",
+    "compressed_sha256": "647b3d820c332f3a8487f5c817bb7a8c9c0f08c779cac2c812be26e28f055991"
+  },
+  {
+    "original_path": "episodes/S2_p05_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p05_G-F/joint_policy.json.gz",
+    "original_sha256": "5aac4f547bf2c9199404239810e5ac889e363af6320c8fade68e6b766c8cb2ec",
+    "compressed_sha256": "8252c78d44257bf75882086ec1811bac02127bd32d5a42bc762237bb18549608"
+  },
+  {
+    "original_path": "episodes/S2_p06_G-A/belief.json",
+    "archive_path": "episodes/S2_p06_G-A/belief.json.gz",
+    "original_sha256": "90bcc6adba7071f4ff4f04d2ee3f38792382970872f9ec86bc91ea8b41e013f6",
+    "compressed_sha256": "3263657eae116f1126bb7fbb24e2268a8723a1f4f59cfa418c4f3b76e5a02337"
+  },
+  {
+    "original_path": "episodes/S2_p06_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p06_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "f0caed47372687082ada50a9e66646f01992c139bfde72246887018e2612a287",
+    "compressed_sha256": "d76241886daa63b96ccd884e4ac5df2f7297a2f8b4a0bcfbbfbaaf9e8e12e980"
+  },
+  {
+    "original_path": "episodes/S2_p06_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p06_G-A/joint_policy.json.gz",
+    "original_sha256": "1a92abddddc98ed8e7fec078c819c4a900b81a5fbb1e7d5feb73aa2b7f95500f",
+    "compressed_sha256": "80854597e56a137340b8852a5fb5d88c9990510b3bdc3abb305d2cbaae005cea"
+  },
+  {
+    "original_path": "episodes/S2_p06_G-F/belief.json",
+    "archive_path": "episodes/S2_p06_G-F/belief.json.gz",
+    "original_sha256": "6704b7c915d6e6c7670c3700deb558291b951d9189cdb92296692b20501663ea",
+    "compressed_sha256": "6b18a021c25e97c1021ebca459b8aa4a4b17f34ae1e7d3483a3dee2d8a1b9c48"
+  },
+  {
+    "original_path": "episodes/S2_p06_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p06_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "5248fb30a49dfc2f154435a5052e6069c6b16bde0e2dd1446267f58d99f1a457",
+    "compressed_sha256": "e88c8dd2b5c6497f6a92b8f70a03ba0833e8a981a09c2b9b9ee43b93fbfe924b"
+  },
+  {
+    "original_path": "episodes/S2_p06_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p06_G-F/joint_policy.json.gz",
+    "original_sha256": "7c76bd86a41834d98feca7917087d4519fcfad09a195f3262c308d9b8d40b456",
+    "compressed_sha256": "e1bf01831519a52f924719e118f08a099389f66d739ff3878fd3e0671f51dbb0"
+  },
+  {
+    "original_path": "episodes/S2_p07_G-A/belief.json",
+    "archive_path": "episodes/S2_p07_G-A/belief.json.gz",
+    "original_sha256": "2fa190d4164890e635b2efd497d8dd36c41b94e3d67db3c649dcc4961335992f",
+    "compressed_sha256": "2a63a2ed1c0d0b49481256299f3bdb84a78466dc1feb538c7f8d617156ab855b"
+  },
+  {
+    "original_path": "episodes/S2_p07_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p07_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "64dcefe15aa3bb539bb21863f920eb52a4e39f7fa4b23824068971b7177e2246",
+    "compressed_sha256": "37ec0dd9a276ab5ebac5e30b5668b3bc4a094b63eeaa144fa29ee7a63d0aa312"
+  },
+  {
+    "original_path": "episodes/S2_p07_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p07_G-A/joint_policy.json.gz",
+    "original_sha256": "cbf89433c3569b3ce10eba1091e215810de3028c5896cfb5a88c8b2a864958f8",
+    "compressed_sha256": "9031461b0cc4b402226f2b1f7016dda47729139fff1d7d4baacc2bfcd529ce99"
+  },
+  {
+    "original_path": "episodes/S2_p07_G-F/belief.json",
+    "archive_path": "episodes/S2_p07_G-F/belief.json.gz",
+    "original_sha256": "d208cd801c621a246147c18bb36d7b1c2dfacdf695776d656f496ac40486789e",
+    "compressed_sha256": "e32e44da3fe89d92f0eb9b05469151ba1a4d00b4437299e368f9072f220a6042"
+  },
+  {
+    "original_path": "episodes/S2_p07_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p07_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "4c3a1551098813bae3885f96d456800bd97d9a6cf9860861d238fb4987539a30",
+    "compressed_sha256": "33f094c2db66799a9dda65d31e61cd1d7dbef4e8ccbcb55eea44855e40ca1dc4"
+  },
+  {
+    "original_path": "episodes/S2_p07_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p07_G-F/joint_policy.json.gz",
+    "original_sha256": "c9372bfce5e01b7781314b5a32a1d38ab6b14d9d26cb8d8e3b9c74dfe27e739e",
+    "compressed_sha256": "5edcff09ad56a808df3f1fd884be855ce9928f673d474a3d550b14d3c52ebe21"
+  },
+  {
+    "original_path": "episodes/S2_p08_G-A/belief.json",
+    "archive_path": "episodes/S2_p08_G-A/belief.json.gz",
+    "original_sha256": "ef450059bebfe4d56c459c7543326a61d7b1e0c1593be190d84c2dd6ffa7c3f7",
+    "compressed_sha256": "6792bc224c9f046ec2b91a590470390306b2bc17dfcf26fd86b7f762190236fd"
+  },
+  {
+    "original_path": "episodes/S2_p08_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p08_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "34d36e5ce4337f5e5d678c85e7f366ae2ad7469e2b61ec1ae05df6596cf8a032",
+    "compressed_sha256": "28eb1d96498070729b2b972d891b5356985d105d8c74c080986d81acfa31a8df"
+  },
+  {
+    "original_path": "episodes/S2_p08_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p08_G-A/joint_policy.json.gz",
+    "original_sha256": "646538eff626e6328fe35319db489c2927c2b8a8d62019d9a415e2951dc559ad",
+    "compressed_sha256": "50b661a5624acdea7361bba0397cca160c51010681ad9a59f653677e7c325c7a"
+  },
+  {
+    "original_path": "episodes/S2_p08_G-F/belief.json",
+    "archive_path": "episodes/S2_p08_G-F/belief.json.gz",
+    "original_sha256": "89e0c36b81aeb41afbfc4d18f233c4c2512644d0a91a83c8520cfa8a3ecb83e2",
+    "compressed_sha256": "85413f0aacc6f3c1c3ed1a9322a78b5a7a420aea6efc334400de392593c40194"
+  },
+  {
+    "original_path": "episodes/S2_p08_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p08_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "da8677f43e8971ed49c923ba4f35d21a5b5ff4a0f43b838a8f52b73f99384cb6",
+    "compressed_sha256": "5031a63a8ffc265cfd165f5b3558c4c6ae8461d68fd5496d9cf2d6614f97c4d8"
+  },
+  {
+    "original_path": "episodes/S2_p08_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p08_G-F/joint_policy.json.gz",
+    "original_sha256": "42e1ab01afc4288167d63afe18d8c7f0d90a7abb5d4b6bbf71d262eb8ce3ce4f",
+    "compressed_sha256": "ace6684ffb9d37e6a056124e39316a8fae73659eb1dc301b43460a9c346b1812"
+  },
+  {
+    "original_path": "episodes/S2_p09_G-A/belief.json",
+    "archive_path": "episodes/S2_p09_G-A/belief.json.gz",
+    "original_sha256": "d52cee8dd891406a4e4fd1997edc7ecb617840e6016b6752398ee9b9df3d8ee2",
+    "compressed_sha256": "2f5f5e9aaad97b206c980239e313c81d5dbebf367d52d863d97bc59228d96128"
+  },
+  {
+    "original_path": "episodes/S2_p09_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p09_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "cc18f7cbe450f8017eb76d76e9785517313e8754e2300146ab7cb8f9020dbe5c",
+    "compressed_sha256": "335598aea21c6c1fb102b206c7aa60f08ac6ae6de2915cbae18ba1391a59043a"
+  },
+  {
+    "original_path": "episodes/S2_p09_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p09_G-A/joint_policy.json.gz",
+    "original_sha256": "7a44944479c9d0fda9ddb65560a59b4f2c473a33b7d3e8b840faac0974cfcd27",
+    "compressed_sha256": "e4eb040f48fdddad9bb1f060c7635d248e7cfad664b97186935073f444fd82a7"
+  },
+  {
+    "original_path": "episodes/S2_p09_G-F/belief.json",
+    "archive_path": "episodes/S2_p09_G-F/belief.json.gz",
+    "original_sha256": "854be58e5074ed01541c501d8d716bed15d01311707b014e59cb4465721ef338",
+    "compressed_sha256": "1b81fdbf6785bae31fe0e4231d0b58061221b24a4d2c53999216d156aa54f978"
+  },
+  {
+    "original_path": "episodes/S2_p09_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p09_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "507b43ca129c3d22b9a54104b4ae598abcfeaa696564096ec8cfe3ac68d8e1f9",
+    "compressed_sha256": "42f7be32606ff94007f4bbe8d687bf4ff8e72374e2763d646dd4598fe948ef46"
+  },
+  {
+    "original_path": "episodes/S2_p09_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p09_G-F/joint_policy.json.gz",
+    "original_sha256": "074a31d9f591c50c555ac074a21ee62da0f3b52e1f1c62cb9dfd4c8ae63ba272",
+    "compressed_sha256": "c7f59973dbb6f048942ac769fb9b5b40c521690cf44ac795be8e6b9a7a7b6854"
+  },
+  {
+    "original_path": "episodes/S2_p10_G-A/belief.json",
+    "archive_path": "episodes/S2_p10_G-A/belief.json.gz",
+    "original_sha256": "fd6592e94ca725f3cd29ee549511ac5004a76458272d64a4f985bedb9ae79fe6",
+    "compressed_sha256": "8f4e5f7a8e770ce707f07af2222b0a44c2ab10ad52d1d56cd65748808868a677"
+  },
+  {
+    "original_path": "episodes/S2_p10_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p10_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "eab47f8852fc2bbabdde9ce9c3105955695aae7e81fab9d75525790c3b4d743f",
+    "compressed_sha256": "4f03a4df184640d0427bf4f8eeafcd98d9c5079132dee5a9650294f14c76bce3"
+  },
+  {
+    "original_path": "episodes/S2_p10_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p10_G-A/joint_policy.json.gz",
+    "original_sha256": "0e503dbb2294574ef92c57757f2e4984dadb8a27d7b5636e8f3751fbdcd022d4",
+    "compressed_sha256": "07ce840987ce7617ca9e073b71dbc7f639c7f8d3461a69ce1dc99b1fd021e540"
+  },
+  {
+    "original_path": "episodes/S2_p10_G-F/belief.json",
+    "archive_path": "episodes/S2_p10_G-F/belief.json.gz",
+    "original_sha256": "2f56a910a5054463d7503ed26691fd5f58d5b1cb5b9aaa6ddd8b9b2d213ca86c",
+    "compressed_sha256": "9487d24c26d5ee47ba59c732dd7be7cdfa8a6ca1c4ca6ab2729f5a278a21214e"
+  },
+  {
+    "original_path": "episodes/S2_p10_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p10_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "a714c1fcfd3930ac092d5f549d42d5a65e84434b009f82123733af8243b7c6b6",
+    "compressed_sha256": "6e5015de620559cb3c059c3b0c2d3ced97b3cf03392e49e2a2ed97fa04809774"
+  },
+  {
+    "original_path": "episodes/S2_p10_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p10_G-F/joint_policy.json.gz",
+    "original_sha256": "1d3ec8a9458884008fc2fedfc3e34c7d3e93c7eb4a4520e5a4b394cd67d2e9b5",
+    "compressed_sha256": "33c87b429e1013704bfbad4d38eab936465073378c7f92ba9226141b08722228"
+  },
+  {
+    "original_path": "episodes/S2_p11_G-A/belief.json",
+    "archive_path": "episodes/S2_p11_G-A/belief.json.gz",
+    "original_sha256": "03b0ac02633fbd3b2c69c255c281e03efafc7a8f06faf2f03565429049741020",
+    "compressed_sha256": "1e1c64b8b5795ce4b9dfbd92bfb03cfe0ab26e872c8d0b1c2ef9669b846ca041"
+  },
+  {
+    "original_path": "episodes/S2_p11_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p11_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "e24e25406be220b57905064c316a0b4b21dc45c5f0a232d7c8fb83f5a499d22d",
+    "compressed_sha256": "fca3dea3f653b3ec8f7ce1dadecee408b5bd8ad5a6b2351956312a3355853f7a"
+  },
+  {
+    "original_path": "episodes/S2_p11_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p11_G-A/joint_policy.json.gz",
+    "original_sha256": "588328e46155c42277f0597668151d023231fb7c12e033868f6fb21c3620df9e",
+    "compressed_sha256": "27fddb80e29b65aca7260f3189e378748cab0c44550be52085e8a8d34bb80e22"
+  },
+  {
+    "original_path": "episodes/S2_p11_G-F/belief.json",
+    "archive_path": "episodes/S2_p11_G-F/belief.json.gz",
+    "original_sha256": "165e384701c998c1e086f866066aa2a9870314e55ea695cac1eee5480deb0c92",
+    "compressed_sha256": "8e2f02693e1f9d84b5d06ac85c7e881c135c5866922ef53002e1de59c6413ee8"
+  },
+  {
+    "original_path": "episodes/S2_p11_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p11_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "400994d8fa7ffbfb24498a36ee52bd91d9ddb3d0c7474735c76355570d82cf05",
+    "compressed_sha256": "726d9fde4be2ef81441d07c53803a7b94edbef8dbfa3f266eb35e9fe727371b0"
+  },
+  {
+    "original_path": "episodes/S2_p11_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p11_G-F/joint_policy.json.gz",
+    "original_sha256": "aad2959da63294d3e1984e4427da61f5e31b9c4d9819ef5b079bb12ebfc3e7f8",
+    "compressed_sha256": "b3958df75b3159daeadb81bf5f0ae30946171120f70e4ea508c8924c6f62f841"
+  },
+  {
+    "original_path": "episodes/S2_p12_G-A/belief.json",
+    "archive_path": "episodes/S2_p12_G-A/belief.json.gz",
+    "original_sha256": "218d660e3f0355d7270d8ce6d2bb0e92e9594e25bb6432527dfce89d2260578b",
+    "compressed_sha256": "094255c1bd65d9ea1e6a68c2ea85d368d882e0742e1ceef2e06405e38091202d"
+  },
+  {
+    "original_path": "episodes/S2_p12_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p12_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "3bf5edd4d701a07de1a0fc51980e0955fda5d66df09f4b005070ecba98799d51",
+    "compressed_sha256": "ac276973cd3706fa84ddf258acd173eb65f4bc58f916dc8f863d3310f59766ea"
+  },
+  {
+    "original_path": "episodes/S2_p12_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p12_G-A/joint_policy.json.gz",
+    "original_sha256": "b819fb2ec15d9400ed106e3cce467c8e9184907699735dcbcbd36a0ce06c2ce4",
+    "compressed_sha256": "ca0ad78b99389feda2ae310b017fb80b0dc8aa4f443b273ecfd1ea0344962d93"
+  },
+  {
+    "original_path": "episodes/S2_p12_G-F/belief.json",
+    "archive_path": "episodes/S2_p12_G-F/belief.json.gz",
+    "original_sha256": "28a46114b8da1e876db3b8ff481ef6204efbc10671a68e538769793b5fff1324",
+    "compressed_sha256": "9126db4a7983983fcdb608bb7a7507425dfa4ed7d643c0584b217645d9f0bf05"
+  },
+  {
+    "original_path": "episodes/S2_p12_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p12_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "5a16688c2d4cdf8ca8e339ef12288dbf5adad7ea5dc9442514e78759b25c137c",
+    "compressed_sha256": "0dfec4f3d222948644918b8df0bb9a2786a915b0b7e515b7ec9d8c17d888abe4"
+  },
+  {
+    "original_path": "episodes/S2_p12_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p12_G-F/joint_policy.json.gz",
+    "original_sha256": "24500fe2c805198cd4439ebb039f1ba54e6d87bce5e20a1d5e6e480f44d2c7b8",
+    "compressed_sha256": "8bbe687545d5b9148de0ba1df93e49b678b602e1f47091d754916b8afd4e024c"
+  },
+  {
+    "original_path": "episodes/S2_p13_G-A/belief.json",
+    "archive_path": "episodes/S2_p13_G-A/belief.json.gz",
+    "original_sha256": "68d08c02d328cce984af61ab276a39de084cf8105e30bf368f0e37b3de5c3c79",
+    "compressed_sha256": "3ca0f20b85b40c4d3e9979c6107d6ee3573159453d6bbf0ec4afd7459e2fe53f"
+  },
+  {
+    "original_path": "episodes/S2_p13_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p13_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "fb5d41405dee729d57677d563f5c709d9f6bffc2bf9a3d2bc99a845660218f6c",
+    "compressed_sha256": "8d6a8abef726158678f6643767393442bbb1f2d1c56973271c9655fe6f93ecec"
+  },
+  {
+    "original_path": "episodes/S2_p13_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p13_G-A/joint_policy.json.gz",
+    "original_sha256": "a890558107ce104601900877054f5582930cba40589272cf3afab402a4172bfb",
+    "compressed_sha256": "5f0e0754c940d451b00630d15cab66ac584e9633d5703dc774f79c8cbc7db960"
+  },
+  {
+    "original_path": "episodes/S2_p13_G-F/belief.json",
+    "archive_path": "episodes/S2_p13_G-F/belief.json.gz",
+    "original_sha256": "cb8a43174319e2b6e70546c21676d5d915de487a7f7106534405a0810b04355c",
+    "compressed_sha256": "6ba932a54d48d5287908d26eb629d955894ac486d8d23694d6a3d89871828d3b"
+  },
+  {
+    "original_path": "episodes/S2_p13_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p13_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "211cb3471bc6e6208335b955587675957a90b16ea7c31846e37b767836c3c231",
+    "compressed_sha256": "b49cdeea7bccd1e5fbde504101aa712ffaffb45d910893e3b5d3d5c6af1ed332"
+  },
+  {
+    "original_path": "episodes/S2_p13_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p13_G-F/joint_policy.json.gz",
+    "original_sha256": "5050cf0ced3c943dd04c353d69bfc341d7975a791f228733d120389a04955d89",
+    "compressed_sha256": "d836fa9fb63800b86b202623b1b783b26b536233fe03f97ff514c73357f1af8a"
+  },
+  {
+    "original_path": "episodes/S2_p14_G-A/belief.json",
+    "archive_path": "episodes/S2_p14_G-A/belief.json.gz",
+    "original_sha256": "6101fcc8850b313b6420221ea41f05ba0c7fdd734a0054783150fb102738081b",
+    "compressed_sha256": "40768960ff70576ca071c126fb7ff30805091e0e833f7b003fdd53bf93e5d485"
+  },
+  {
+    "original_path": "episodes/S2_p14_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p14_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "0d0b5d6927b8a82603ef37e5ab0636b5d8cdf1ef2af821b4b9de27b4d3ef0d86",
+    "compressed_sha256": "e4507a8b9b31486e521c30880b4c17e7a8599158d804d7224485c8f8eadfc705"
+  },
+  {
+    "original_path": "episodes/S2_p14_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p14_G-A/joint_policy.json.gz",
+    "original_sha256": "4906a771a0b650c375cf231699725abbc18e319a66893fe351a1e646d2bda5a9",
+    "compressed_sha256": "e56272b79985276ae248b08ab9c06aeb1079630ded9851ba08ddcd07c6a9ad34"
+  },
+  {
+    "original_path": "episodes/S2_p14_G-F/belief.json",
+    "archive_path": "episodes/S2_p14_G-F/belief.json.gz",
+    "original_sha256": "28f5878c830bc4826d486cb942bc002e299b91c5a9141b0286564f2ee31cc487",
+    "compressed_sha256": "bba8f66939d495802a4f6a2899ec9defe5f3a8306b13affe041a81e539072b33"
+  },
+  {
+    "original_path": "episodes/S2_p14_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p14_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "f8477a837aa24c49599ef3a9666d5cc51b357fc45a94303f025eb2bcc0ac4c02",
+    "compressed_sha256": "3cc93e837929d1dfdfec1f42ff3213d7a914a1a3fc4fcd2d02fd996e0cb21a28"
+  },
+  {
+    "original_path": "episodes/S2_p14_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p14_G-F/joint_policy.json.gz",
+    "original_sha256": "a8e435f2758e9fe2be98065135225c6562f023d413c8ad315ac29be0513a947a",
+    "compressed_sha256": "ba8bf8ce480f7e35c863e49df3381d64a01f71c2497c42f00afdb4ece3d3d559"
+  },
+  {
+    "original_path": "episodes/S2_p15_G-A/belief.json",
+    "archive_path": "episodes/S2_p15_G-A/belief.json.gz",
+    "original_sha256": "8b3ef68a9eff5adb5c86e83bb910a718f3d8941a403ca2b07ebd34851fe3e889",
+    "compressed_sha256": "a1f81df9a1d08bb51f797717c62970df2e21377172a5de26f08e637f8a2db2ce"
+  },
+  {
+    "original_path": "episodes/S2_p15_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p15_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "6cc779b51532ec7dfd83d58932b77abfd680a94d55374473f06fbc56ccea0073",
+    "compressed_sha256": "2641602f954a3689f73e19f19d6824e0ce407b15159b076d80dda6c2aaeed360"
+  },
+  {
+    "original_path": "episodes/S2_p15_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p15_G-A/joint_policy.json.gz",
+    "original_sha256": "90fccd88dac3824d18bae5d18336f26fcd4f75a844e0c1b7b96a6248c603b042",
+    "compressed_sha256": "d2fcfe37fc57da049d8de05bd5a1c114a120fcc881b479d5634a49e5daff52a3"
+  },
+  {
+    "original_path": "episodes/S2_p15_G-F/belief.json",
+    "archive_path": "episodes/S2_p15_G-F/belief.json.gz",
+    "original_sha256": "3645b8f653f9a59ac29bf341e6465b3f43bf9e8f418ec9f1c078ee76f8a8bb6f",
+    "compressed_sha256": "41a2424da6da87c08467940b4453e39a780cf51d2af3cf935e4d516b0e21a377"
+  },
+  {
+    "original_path": "episodes/S2_p15_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p15_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "efff169221e9df11b33580b650a265a9abcca6d894062d234c7ffec19a0e957b",
+    "compressed_sha256": "fb9c9f0213dba8abb3fa847b544527e3455f217538c7ad3adeb8e582ed9e9172"
+  },
+  {
+    "original_path": "episodes/S2_p15_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p15_G-F/joint_policy.json.gz",
+    "original_sha256": "7de39cf37089323c4a12c3619d7ddbd090ccae645e3564c1be32ea6baa02824e",
+    "compressed_sha256": "554606d2a1e823e82b88439646892fb4b57971ad841d6ea262e157b05ab4f3b7"
+  },
+  {
+    "original_path": "episodes/S2_p16_G-A/belief.json",
+    "archive_path": "episodes/S2_p16_G-A/belief.json.gz",
+    "original_sha256": "bb65dc493533238bb6d401a6dff2e11d2173a5b5531da1b975a1057563243fd0",
+    "compressed_sha256": "142cef089cb81f08167e2ee632047f257bd1a975080e62a5caa2e5da3ff3b386"
+  },
+  {
+    "original_path": "episodes/S2_p16_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p16_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "a7655286a3372946ffb22cefc955f11e9960de2eef0e76a5986f3b1c0d2e3112",
+    "compressed_sha256": "3737b45f1498502e4d123ac0c80b2432dc889917f65bc5ad943bdc287de6e80e"
+  },
+  {
+    "original_path": "episodes/S2_p16_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p16_G-A/joint_policy.json.gz",
+    "original_sha256": "c387acb22d62c8ffe87638d94f24f08f358087807fa811785388f6882010a230",
+    "compressed_sha256": "ca287cdd97f1a720fa43fed6413eeac6c555138eb1173c7dca6fd7a203c060b8"
+  },
+  {
+    "original_path": "episodes/S2_p16_G-F/belief.json",
+    "archive_path": "episodes/S2_p16_G-F/belief.json.gz",
+    "original_sha256": "f642f46fe9313da15f3b56cb4ffefba48c3098aade9f53a630565af35ac89be9",
+    "compressed_sha256": "ce77e509e6905869043eeb3df8aac2513bfb34f884912adc8a1a04c043fc8198"
+  },
+  {
+    "original_path": "episodes/S2_p16_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p16_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "fb7d86fa1b2ef56f0b2e1ab74fa34c980acd0248ce7a059a71591fac051f16bd",
+    "compressed_sha256": "c8b8cd5ba8e6bef335262a10b56ea65371d78245fe118cf19dfafec70fd12dec"
+  },
+  {
+    "original_path": "episodes/S2_p16_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p16_G-F/joint_policy.json.gz",
+    "original_sha256": "238b8d4cebc88adb76cd01ad17cb6f26b79c697e8e8ec756466f6e60f92bc8ae",
+    "compressed_sha256": "d52b03d72f1d881fa8e1b5889ec8aede538290bb064f0abd7db0626ec4131f37"
+  },
+  {
+    "original_path": "episodes/S2_p17_G-A/belief.json",
+    "archive_path": "episodes/S2_p17_G-A/belief.json.gz",
+    "original_sha256": "5ad281a3e393757a9a176ef88b562ac742121f21302c1551abbf2d1a33afccec",
+    "compressed_sha256": "ea3895b5758a167fdff537095da230944f4c6ecb7b4016b10cac1c3581bb964a"
+  },
+  {
+    "original_path": "episodes/S2_p17_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p17_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "59dbe2c0d9bfc25f0f1d93fc89274e1d66d243353976d17a2968321f1896ce18",
+    "compressed_sha256": "aae4f6a8ed23c1dc590eed216be16cff45ce57cb2ecc548cb273e624d95d24ea"
+  },
+  {
+    "original_path": "episodes/S2_p17_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p17_G-A/joint_policy.json.gz",
+    "original_sha256": "9c022ae91acbd84832d9bf76f02a9c13d5c46dddd0c512b412a8c93304ad8944",
+    "compressed_sha256": "3b36cf203cde5017419cece93231f11fdc541e2215144332655f6cd36afe42ac"
+  },
+  {
+    "original_path": "episodes/S2_p17_G-F/belief.json",
+    "archive_path": "episodes/S2_p17_G-F/belief.json.gz",
+    "original_sha256": "2b1704a4a6c14a4afc11c09a9fd1b8928416e7bc1791e9be82e1a12bf0213266",
+    "compressed_sha256": "c5252194e4e2e56ffcea759368511945154fb7150df5bb4b7bb5d3bc1b1847f5"
+  },
+  {
+    "original_path": "episodes/S2_p17_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p17_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "40edbd9c60126a9099553f6843dacd9480fd47a9c535d9c4d864f422a0f82f42",
+    "compressed_sha256": "eaea3347e0ba35c457d235f6730ca98a161a11583cc72e6037e4b6250efff6ec"
+  },
+  {
+    "original_path": "episodes/S2_p17_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p17_G-F/joint_policy.json.gz",
+    "original_sha256": "72fb2f0b039c28e7c2b043f4bfce2c256e84b42def1b110744b4cefa5e9f580f",
+    "compressed_sha256": "41798eb45d28fd034027c00693f82f241a3b5d3171453f4711516c5461de8763"
+  },
+  {
+    "original_path": "episodes/S2_p18_G-A/belief.json",
+    "archive_path": "episodes/S2_p18_G-A/belief.json.gz",
+    "original_sha256": "44c65a54dd9c79e625c6f2b0f9e922d72da71dc6b67cfe77003a30c8ebb5ed37",
+    "compressed_sha256": "640a0a32fe4c5053a02cff21cfa693588391fd80cf23a08ba69c96a7bbdd6810"
+  },
+  {
+    "original_path": "episodes/S2_p18_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p18_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "a272bba2aa475ac6ac25aebdbd105cc8fc740d792c6cd8e0e7b73de2c1261034",
+    "compressed_sha256": "e7e1bba0cfd1a25733829fbab907f36d20f08e286cbce93b8d609541bba1bc92"
+  },
+  {
+    "original_path": "episodes/S2_p18_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p18_G-A/joint_policy.json.gz",
+    "original_sha256": "544c36aa3f7b3a567b20dde3570e41c7e27b2e82c1e2bfde849b8e3b8fd28855",
+    "compressed_sha256": "dc70c25c0271ee843fc6fda4ff6d618bcf45458b448d4c6147fc9c157c463a8a"
+  },
+  {
+    "original_path": "episodes/S2_p18_G-F/belief.json",
+    "archive_path": "episodes/S2_p18_G-F/belief.json.gz",
+    "original_sha256": "7eb5d9a901eb024b1fd529290f42c8a31b4105b629c5d4d67b7edc5c69712cd1",
+    "compressed_sha256": "832d9d96fa600135fa42a7d95f84ae27cf90d138d9f4a8cdd720fd50195c779d"
+  },
+  {
+    "original_path": "episodes/S2_p18_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p18_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "bc7f2e70f6e6f70d094d3a16fedaa972cbc6df8629c8c0d4cf942f22e1f21fd4",
+    "compressed_sha256": "382ac69b4f78e0cd47531209447528fa00d9cd1f6c357d42ff8782c4afe3fec2"
+  },
+  {
+    "original_path": "episodes/S2_p18_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p18_G-F/joint_policy.json.gz",
+    "original_sha256": "86498026ad871def707248a828e6b35272216f32a1dcf33c10f0bdfcc51bab63",
+    "compressed_sha256": "e979e1635cc7480d65974f5c030590b1de0e9dfe3b6bc87d8f96f90f731b6d79"
+  },
+  {
+    "original_path": "episodes/S2_p19_G-A/belief.json",
+    "archive_path": "episodes/S2_p19_G-A/belief.json.gz",
+    "original_sha256": "7dd8460145b004cd2593dbea079f4cce7d0096816057cf19f8bede9c94113e5c",
+    "compressed_sha256": "4756e6f575b22dd7358958ef38affbdb260372b910d1f72b34014a01b2c9cbe0"
+  },
+  {
+    "original_path": "episodes/S2_p19_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p19_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "5dfa5b0fd0ddb573912f2d92b15f9ea529922ca1b39999615fa68b025b62aa2c",
+    "compressed_sha256": "134ece31c7bc0a5615e56ec2adf7355d5175167f723ca8a2f46ba547b7bcfa27"
+  },
+  {
+    "original_path": "episodes/S2_p19_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p19_G-A/joint_policy.json.gz",
+    "original_sha256": "129e7c585f8d255105fb8bfd23f1cc7f11c76f3ab88a40380aa5298de88f2ee0",
+    "compressed_sha256": "d8be349d436f09a8fe895183f5c7921df3dd458d49b601729c2735c3d43e1d03"
+  },
+  {
+    "original_path": "episodes/S2_p19_G-F/belief.json",
+    "archive_path": "episodes/S2_p19_G-F/belief.json.gz",
+    "original_sha256": "a1d1fe65da786a863b1a5c1dd85abfaf8949ddd7890f5904314c4a66f01fe53d",
+    "compressed_sha256": "44160e72b87f8264018f95374e1eae60ee488870c0eba7b26cb9a0ff0ae61d41"
+  },
+  {
+    "original_path": "episodes/S2_p19_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p19_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "1c00928be119e5fcb47121297127f4e3bf9014de54230bfb62824cf16b8a0398",
+    "compressed_sha256": "79ba626e069cbb203e43b2e045c46a33310e1740510d2e181901458debc5b093"
+  },
+  {
+    "original_path": "episodes/S2_p19_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p19_G-F/joint_policy.json.gz",
+    "original_sha256": "63d5f5fa3e2020158e7b375343558c884770eb9b3b7745d98ece116b46457ca1",
+    "compressed_sha256": "b1bb74f1d854f23f4cbe3973e8a268f67ce081fde6c8d1ac401acec2e3cc438f"
+  },
+  {
+    "original_path": "episodes/S2_p20_G-A/belief.json",
+    "archive_path": "episodes/S2_p20_G-A/belief.json.gz",
+    "original_sha256": "297b304d6a1203b3eb7b300b382056b9587acf6c15d6c0fb359bfef8a221ca8d",
+    "compressed_sha256": "8995b9207873c22cee5eefcecf7bcae9b4a769b11be044982bf8193a064d2694"
+  },
+  {
+    "original_path": "episodes/S2_p20_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p20_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "efe501535571f5dc5687ae7b6377a7f3e190bb7fbaf4ab90505df8af2895861f",
+    "compressed_sha256": "5e73ff8d55952fa3e7f11c0985590187449bda99938ce9926568345e6c2b028c"
+  },
+  {
+    "original_path": "episodes/S2_p20_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p20_G-A/joint_policy.json.gz",
+    "original_sha256": "4296fc45ba05487e562c956c868de47d38aa0693b2b7a63b8eb4f50398884afb",
+    "compressed_sha256": "69d659a717da9e92f918f7c2d66b3c1cdb43e5b2c4d9acc9c33dd05985e30092"
+  },
+  {
+    "original_path": "episodes/S2_p20_G-F/belief.json",
+    "archive_path": "episodes/S2_p20_G-F/belief.json.gz",
+    "original_sha256": "311d0723feda42ea520665bd1bd522fdc50f8037f1ba184249d0dbe48a983783",
+    "compressed_sha256": "e45fff785c079c3de06d1a5aaf0a18af5e56c053537383ccbe57d7deef83a6d9"
+  },
+  {
+    "original_path": "episodes/S2_p20_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p20_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "87414e3efcb8ba74dba53d87d32398083a89886b2ff47f15c8f27230509d5324",
+    "compressed_sha256": "a281730e9d80e25d2ed17f892843ccefdddc26caa9c0d5aede42bce10af24aa0"
+  },
+  {
+    "original_path": "episodes/S2_p20_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p20_G-F/joint_policy.json.gz",
+    "original_sha256": "43cb38d1a4fde48e43bf9529c2795bf6469880f1c219457c11d3415a56bc581c",
+    "compressed_sha256": "a2a86d26ff338ae21807ea378d5893e0bbea3c99d6be50daa22a9a83a1134935"
+  },
+  {
+    "original_path": "episodes/S2_p21_G-A/belief.json",
+    "archive_path": "episodes/S2_p21_G-A/belief.json.gz",
+    "original_sha256": "5a0047ed6698a7b19364f504359d17a32da15d9cfbfb584ed6cb89ce53997798",
+    "compressed_sha256": "6c49c13a431c710c113072e8519379823588ab39a9d6339dad6f2f7ed5ef6ba9"
+  },
+  {
+    "original_path": "episodes/S2_p21_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p21_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "bf7d1fc91daad5450489256bd07bcb96edb6faa0f3f45f78974e1a5ebd1a1b41",
+    "compressed_sha256": "15801f1016d41020ae59b6675254638954463f2a329343d90f6086a02445035d"
+  },
+  {
+    "original_path": "episodes/S2_p21_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p21_G-A/joint_policy.json.gz",
+    "original_sha256": "7594b8a75a9092b4f029784cbc8283070cc996472fe3b7ce6ad90ed126d28b18",
+    "compressed_sha256": "3e7abd3f0e96c861aa53e440b38ee0cbc759824e978cdb2f35808955bf431fe2"
+  },
+  {
+    "original_path": "episodes/S2_p21_G-F/belief.json",
+    "archive_path": "episodes/S2_p21_G-F/belief.json.gz",
+    "original_sha256": "99c24c78354bfe938f3ada4ac1fe9a4bc948873047d1f592cbe3fcfbdd35b999",
+    "compressed_sha256": "bd15e67ecdc8220eb8c0a8f16dc4b184fbe112513fff70f560115cde3259c494"
+  },
+  {
+    "original_path": "episodes/S2_p21_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p21_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "3d939515eb572f542bcd3ac152bfaf9345cc4374926c1c8911b0bef1789947ae",
+    "compressed_sha256": "bc15c884cc005511c5dbb06e673d84b430e0e715f0db35612e72b13a373c8b34"
+  },
+  {
+    "original_path": "episodes/S2_p21_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p21_G-F/joint_policy.json.gz",
+    "original_sha256": "383bf8d67f4ca718cbe510396ebbebd0759b2766f397ed2171164e2f6c017ee8",
+    "compressed_sha256": "fb39c4681410ff9772ce78d1ba6cc9a223738de8fb93a58bf2aa45c2669d7deb"
+  },
+  {
+    "original_path": "episodes/S2_p22_G-A/belief.json",
+    "archive_path": "episodes/S2_p22_G-A/belief.json.gz",
+    "original_sha256": "d3e1cdc80a274925e286162521d41eaa820fc38fec3eaf3f2ad7c3763cf771b5",
+    "compressed_sha256": "4e45605fadaae857f0b144a44615c17331c887dc9fe29aa8e0e4ce0e4751fdc5"
+  },
+  {
+    "original_path": "episodes/S2_p22_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p22_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "89bcf011a2f756330d0023144114f705b298ef3b3d8886012d9696d1e8b16bba",
+    "compressed_sha256": "695380625d851bed13b06732883c140f4ce345d2d88f20d2ad5772f3f1374cc9"
+  },
+  {
+    "original_path": "episodes/S2_p22_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p22_G-A/joint_policy.json.gz",
+    "original_sha256": "3b3dbc6fe0235ee979aba3d851593731cbcd9c372970c4625901ee1ccdc37b18",
+    "compressed_sha256": "c5a32c6965be928277a1b5b4fbaaf07c18ed04f112d93ab83605a8f58d8361a3"
+  },
+  {
+    "original_path": "episodes/S2_p22_G-F/belief.json",
+    "archive_path": "episodes/S2_p22_G-F/belief.json.gz",
+    "original_sha256": "d9a0a1c4efb6aa9880bd6f1e9df35024eb21e8a9c1511e16a9cfd6fa19bd823e",
+    "compressed_sha256": "0ea7a9c79a1a0c526784faba04d60209c20c148502bc790b2cbdabff661cc4fd"
+  },
+  {
+    "original_path": "episodes/S2_p22_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p22_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "9cdde524a2a64d5fe72b2fc7a46c3ff577cc4182369c31d6a0ebe40aa1355528",
+    "compressed_sha256": "ff42f319f6dd1b276025153649b84981771020941684ad67a099bea23d540c98"
+  },
+  {
+    "original_path": "episodes/S2_p22_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p22_G-F/joint_policy.json.gz",
+    "original_sha256": "6e0ccd5917192c6421a527e281db5b7ebd820d12e517d297ef8ec462808a4666",
+    "compressed_sha256": "382acd8b493a90866991c11e0497f0f0aa18d351d00c56ba2871dfe39f908cb7"
+  },
+  {
+    "original_path": "episodes/S2_p23_G-A/belief.json",
+    "archive_path": "episodes/S2_p23_G-A/belief.json.gz",
+    "original_sha256": "d894e8c0ed4b5d1c89bd193f9e2d3adb05cb35e7e85f0480998588002bc8f1d1",
+    "compressed_sha256": "a932e75c21a604b7a235ded5659f340ddcd9d39ff3d4fd497a2e182baa1e6419"
+  },
+  {
+    "original_path": "episodes/S2_p23_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p23_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "dde28cf316c80cf7d4b92dd3304afc1f223363e215ebabf1e49fbab91f0d1ea2",
+    "compressed_sha256": "3332c9995a1e66fae925cb29312817aff0d8b444fa1a88a20c0de6e326ccd0fa"
+  },
+  {
+    "original_path": "episodes/S2_p23_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p23_G-A/joint_policy.json.gz",
+    "original_sha256": "890eea9e01a6634eaa7f8912344c894c95f83511355e304fdee8bdc9e5c0a2a2",
+    "compressed_sha256": "f12df84a43621fca5adb9b554439e5472f745024feb39e46f0ff87775ce4c5c1"
+  },
+  {
+    "original_path": "episodes/S2_p23_G-F/belief.json",
+    "archive_path": "episodes/S2_p23_G-F/belief.json.gz",
+    "original_sha256": "c410fecff1b3b81b239bf4e850e36572f31fc79df2fcc32468935534fecbedc6",
+    "compressed_sha256": "bf416c915683c81075b3029b6c6b65b1ca666651db8a311aa960f7420e121cfa"
+  },
+  {
+    "original_path": "episodes/S2_p23_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p23_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "ec1e120314748446e70be3a049e3bd825d7a09bb9c2925e31b77e58bcba1630c",
+    "compressed_sha256": "b9f32deb3bab984ca6cbe1271ef994303ef90689325a4c8a93d74a812f668ca7"
+  },
+  {
+    "original_path": "episodes/S2_p23_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p23_G-F/joint_policy.json.gz",
+    "original_sha256": "30e8e67049921129de1995db64dc8f7870242fee00c3a2b648bbe89ecbeffcee",
+    "compressed_sha256": "14395df52710522fb91810339d12a12962875b7f87844ce64c13f77029917596"
+  },
+  {
+    "original_path": "episodes/S2_p24_G-A/belief.json",
+    "archive_path": "episodes/S2_p24_G-A/belief.json.gz",
+    "original_sha256": "5cfb4bd76bf075502a3be7029bde9c35a3775f480a8df7b1447228e285da36dd",
+    "compressed_sha256": "5a8443bb3d7de1ddb0df247cc46150dcf072a1fc74d82563cb220875070f2f73"
+  },
+  {
+    "original_path": "episodes/S2_p24_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p24_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "b1b7de700f11852a60880d29d2ea71121b8a568b6033fed6c8ba96843bc6e3b2",
+    "compressed_sha256": "1bf6d08b7159ef3a2b388699c93515aad910ac4e5df0430834cf6acf54dd39f9"
+  },
+  {
+    "original_path": "episodes/S2_p24_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p24_G-A/joint_policy.json.gz",
+    "original_sha256": "30bafc9c67cdf788969bc7e23460f5f66a18a1acb89596e731e105a87d4fd665",
+    "compressed_sha256": "f26e6a8441fda3c475c17151ace2735f1b4cafc5bbae45ba4457e228103d9172"
+  },
+  {
+    "original_path": "episodes/S2_p24_G-F/belief.json",
+    "archive_path": "episodes/S2_p24_G-F/belief.json.gz",
+    "original_sha256": "13d01a09cd1b7d2f7d2536801eaf7b8d085fdaaae5fc9f40058e7c2b6813ac94",
+    "compressed_sha256": "fc2c612ec521ce02b751ea4c12e47801e6e58081515d237ace6fa3811f2218cc"
+  },
+  {
+    "original_path": "episodes/S2_p24_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p24_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "b1b7de700f11852a60880d29d2ea71121b8a568b6033fed6c8ba96843bc6e3b2",
+    "compressed_sha256": "1bf6d08b7159ef3a2b388699c93515aad910ac4e5df0430834cf6acf54dd39f9"
+  },
+  {
+    "original_path": "episodes/S2_p24_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p24_G-F/joint_policy.json.gz",
+    "original_sha256": "9b450ed1b77820d93fe817f5f3a36a5d2302366beaaaa5eb1f3206ea39d9af56",
+    "compressed_sha256": "2b8a7339158653da2a387492f10bac7d65562340e6da2bc8f871050fd1ce2ed0"
+  },
+  {
+    "original_path": "episodes/S2_p25_G-A/belief.json",
+    "archive_path": "episodes/S2_p25_G-A/belief.json.gz",
+    "original_sha256": "36a79c1fdeaca16ae15d78988e049050b3b16026eb027435ae03a0821fdb9bfd",
+    "compressed_sha256": "32f60b9d38df925013688c80902ad6c7d4d23b4bde30d5730b5f511e06456dca"
+  },
+  {
+    "original_path": "episodes/S2_p25_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p25_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "5391d3de2b181ced0173d846b39434ef3cb2c52fae42cd2cdb817c0008b2ed9d",
+    "compressed_sha256": "2c95d677d18b40ea5815da73ccc01ea01400a11aeea1ac66c3caac40755b7675"
+  },
+  {
+    "original_path": "episodes/S2_p25_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p25_G-A/joint_policy.json.gz",
+    "original_sha256": "4bd2f409bdf920121e10c85cc68cf11a86221ea68e56bf93c07e0fc9480e08ef",
+    "compressed_sha256": "8d07238edc090bdb157f3cc9d9dfa2250c228416baa6d23ea5af3b7cb9e68bab"
+  },
+  {
+    "original_path": "episodes/S2_p25_G-F/belief.json",
+    "archive_path": "episodes/S2_p25_G-F/belief.json.gz",
+    "original_sha256": "1e9a8c51ff050cd2c438e22d7bc0ac8036fdbba68499402f5407a232ce8ec614",
+    "compressed_sha256": "1ead736f035a2b4b0dacad13ad7d2604d18d92801532f471c8efd1f81b4a5b16"
+  },
+  {
+    "original_path": "episodes/S2_p25_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p25_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "d8ae9492d5a6fa86f1d083a0ece36ecf2992982a07c2878cb2162dc948d5cdd7",
+    "compressed_sha256": "70c5134091c11a4e164989827e9ca9661ed51245a3051f3b0ccdd4aa67acdcd8"
+  },
+  {
+    "original_path": "episodes/S2_p25_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p25_G-F/joint_policy.json.gz",
+    "original_sha256": "e261dae3d9b395223f1a775060dc09cea676743106c0e85c0cfa7b386b87a817",
+    "compressed_sha256": "38f1d7b77b400965b8edc66cbd4718d9efacf5462ce64944e272fd583f1a4fa9"
+  },
+  {
+    "original_path": "episodes/S2_p26_G-A/belief.json",
+    "archive_path": "episodes/S2_p26_G-A/belief.json.gz",
+    "original_sha256": "8c98a813f09d7373e7638279e6d7428b61e9f5f27f41f9963a97cfc5a790fb82",
+    "compressed_sha256": "75f53240462f715c5da6195f9c351da149d25f0e10d92b63d7e036e9b3ab596b"
+  },
+  {
+    "original_path": "episodes/S2_p26_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p26_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "453eba10461dedb1f5884562fb995e0f936c3553e5a13fcf3a06c46cebd9b8ee",
+    "compressed_sha256": "fa352e9728433c98794a61411d88eb97bdd767c26353069c92e1ed538aac0eca"
+  },
+  {
+    "original_path": "episodes/S2_p26_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p26_G-A/joint_policy.json.gz",
+    "original_sha256": "e31bb3be7a33bfcb7209713f7d1a9018e42b6f563d77d6896f8b1feba218f42d",
+    "compressed_sha256": "1d70681e8c4e3f65e92c79627ef2b5a9d481bf1e1c3ae2309449c131c40eb2e8"
+  },
+  {
+    "original_path": "episodes/S2_p26_G-F/belief.json",
+    "archive_path": "episodes/S2_p26_G-F/belief.json.gz",
+    "original_sha256": "f775c0e27e26fbef44559f8a3812721afe91a5eb811d0a9c823ca637a86c1662",
+    "compressed_sha256": "27e8588cbd3450ea0615a04bde4e28a339506ba296a326c67a577dd35f944ad2"
+  },
+  {
+    "original_path": "episodes/S2_p26_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p26_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "18e08a8f8788459fd4e7888e0610a1030c0e84f28a2795ff3d551d924cb804a5",
+    "compressed_sha256": "7e2d38ac53ef16510ab5671944550c28eb2ee763f076fd82ed2369abb0fdce25"
+  },
+  {
+    "original_path": "episodes/S2_p26_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p26_G-F/joint_policy.json.gz",
+    "original_sha256": "bc9d661f833626eccc7ee194a9987cd7f77112028bc4713739b69f3e11474d23",
+    "compressed_sha256": "3ca7d054743081e3fbb9e4f7362f4c3aebfb244e4e61497962b8daa2ce7d29ea"
+  },
+  {
+    "original_path": "episodes/S2_p27_G-A/belief.json",
+    "archive_path": "episodes/S2_p27_G-A/belief.json.gz",
+    "original_sha256": "0737697401beaebad2f542881adb878b481956db653c8367cae0d7de09148810",
+    "compressed_sha256": "5e5c4db9244c03c6f03bad2375f93b7b5ce3d2716a27cfcdaa20cb89f9a62d2f"
+  },
+  {
+    "original_path": "episodes/S2_p27_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p27_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "f318d75533918d3b3f90433f4be91711ec9e34733dfe4ef61c97967f386b6932",
+    "compressed_sha256": "73d5e78fabc2e02f35574e4a9c9014dbdde2864f15de36fcffc6d44e22d44320"
+  },
+  {
+    "original_path": "episodes/S2_p27_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p27_G-A/joint_policy.json.gz",
+    "original_sha256": "b82dda299938511f0218f30a02de1c1e093442453f339d7cf8aeec02bee7ac9f",
+    "compressed_sha256": "b8cc46a1ce06e91ed4ccff4372fe78117115a77766a332fd703d0fa0284d88a2"
+  },
+  {
+    "original_path": "episodes/S2_p27_G-F/belief.json",
+    "archive_path": "episodes/S2_p27_G-F/belief.json.gz",
+    "original_sha256": "22697e99b0a049bcd9b6c2606be62fc9aabe2262a33431cabcd70909798d79e9",
+    "compressed_sha256": "4207253e681763fcceca67a30bab7228c50d576324fe95633b58e0ab1f35b087"
+  },
+  {
+    "original_path": "episodes/S2_p27_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p27_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "be7ffb868dbf970c81dd1682d4b2db3b08cc66f2f601c31e10c1912f3d407668",
+    "compressed_sha256": "1fca5671fdccdf47d374d31cbdcd4eef0f6972a93faf9f61fe093ac0d21f4cae"
+  },
+  {
+    "original_path": "episodes/S2_p27_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p27_G-F/joint_policy.json.gz",
+    "original_sha256": "2720ddfa92533c52a492f9c4759b65bb660ec4c4d4bc40c83edfc93128a69f86",
+    "compressed_sha256": "b09441367216a2e9a53430324158e33c4a5a0ac626ff33393acfee514addc2e3"
+  },
+  {
+    "original_path": "episodes/S2_p28_G-A/belief.json",
+    "archive_path": "episodes/S2_p28_G-A/belief.json.gz",
+    "original_sha256": "8d6c79fdd2836496dc22e7f418c2d6c87c45039288d33d5617254d906fb4e51a",
+    "compressed_sha256": "b10ee8a746f3692fe4808cfc21989ba60eed0542aebb7d35e98b465c683e8def"
+  },
+  {
+    "original_path": "episodes/S2_p28_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p28_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "b9eba1f06e044f34b51e3cd5338fb2453f2bc1e10fdb6f57aa3011fc6d39ce9a",
+    "compressed_sha256": "57b8b86c903c62f59014970a0f4011fa1abd5916bb6b2346e75600b944ad1903"
+  },
+  {
+    "original_path": "episodes/S2_p28_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p28_G-A/joint_policy.json.gz",
+    "original_sha256": "c4539a82df76e4261021b2b6616ab15b6426dcba7f974467bfa90447a118e26e",
+    "compressed_sha256": "c77af9304e95b5de3b48e55b202f441b30588b38864d0d7ebad782112ccbb700"
+  },
+  {
+    "original_path": "episodes/S2_p28_G-F/belief.json",
+    "archive_path": "episodes/S2_p28_G-F/belief.json.gz",
+    "original_sha256": "d83d8dc81344a6e6473578d65f11b3c88eaf095b6d60c4af169061dc40c01dcb",
+    "compressed_sha256": "e259bdd99b2ea3f34c9c34479d4145872f95d51be13cbf2aafbe30e133927639"
+  },
+  {
+    "original_path": "episodes/S2_p28_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p28_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "9fc7e7d18d7d987593445515bda149f016aa6679f6e853a0233712b8ba947de4",
+    "compressed_sha256": "341683c3971eeda4c1096d2ed105ea3b2fa42356407b816fa0f5ef3ec7471e95"
+  },
+  {
+    "original_path": "episodes/S2_p28_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p28_G-F/joint_policy.json.gz",
+    "original_sha256": "7b04422ef46d50535c574b7400fdc1aafe25dad4c68f83ec47f58282553d2d47",
+    "compressed_sha256": "5eaae55afc4649195cec5d387189f142a3b19d8ce96edd3c4dded0e3958a4689"
+  },
+  {
+    "original_path": "episodes/S2_p29_G-A/belief.json",
+    "archive_path": "episodes/S2_p29_G-A/belief.json.gz",
+    "original_sha256": "3114adfde1b5b5f55fdb647f79c70ad47e794952e1fd1952e625320db04d4cd0",
+    "compressed_sha256": "f3975dd04af6327e2406e46f35a0c153d399aba91d3b7da72eb3f8e064d39fbe"
+  },
+  {
+    "original_path": "episodes/S2_p29_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p29_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "261d2ec8f9ba9723953c12b6f830bf3f19015621dfec7562f1bb773a8f1c8d5c",
+    "compressed_sha256": "751dfa5d601b02fa123a210a535ec9937cd325bc26a04c9a2bc8bae406b5d757"
+  },
+  {
+    "original_path": "episodes/S2_p29_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p29_G-A/joint_policy.json.gz",
+    "original_sha256": "da9d42a47a92e56c09a8e1639ee21f5d819dda8fd0cdff60dfdb79b4d35537fa",
+    "compressed_sha256": "e89a49af3a9c17e6e46dd220c2d461ad9b4a4e1634d8c8384c023ab73bbb55a5"
+  },
+  {
+    "original_path": "episodes/S2_p29_G-F/belief.json",
+    "archive_path": "episodes/S2_p29_G-F/belief.json.gz",
+    "original_sha256": "75f3b7f713c97e057dafe20e7dc690f142917a25534f631df2757cc87db7aa09",
+    "compressed_sha256": "14312fb0365deb6421053fca9cdfd02b00a897e903babd23820b0d84f7684a0f"
+  },
+  {
+    "original_path": "episodes/S2_p29_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p29_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "f46336af6b5871307ce85efda2a86592050d2915e991020e24cb40005967c80d",
+    "compressed_sha256": "5d395a746212d415198e01e3ebb9047bcf45058b37c7f19dd552304609ceac04"
+  },
+  {
+    "original_path": "episodes/S2_p29_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p29_G-F/joint_policy.json.gz",
+    "original_sha256": "030830ed85f4525a91ee31e89b27a1345824f7c0b69a4c799553bff99343b4be",
+    "compressed_sha256": "541b0134ce2f648f6f21b658c5bcf91915c60d4402ddb0e5a539daf1f4064273"
+  },
+  {
+    "original_path": "episodes/S2_p30_G-A/belief.json",
+    "archive_path": "episodes/S2_p30_G-A/belief.json.gz",
+    "original_sha256": "5349bc30c0848e6f1fe39144acc2621b5c52155157c845c634495ead02b67aae",
+    "compressed_sha256": "e066e014a4f0a2926dae900fd589e92712877a58bedff89e851e5097f46e8b06"
+  },
+  {
+    "original_path": "episodes/S2_p30_G-A/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p30_G-A/clearance/minimum_trace.json.gz",
+    "original_sha256": "3c8ee979bcf45aa2eabb8d57e017d208e6488846fe648b6fc32f8fc5e8b62fa8",
+    "compressed_sha256": "bd28c5ca81f8a8b31804787c583012c8404982b3764f8080210ae205babb2d9c"
+  },
+  {
+    "original_path": "episodes/S2_p30_G-A/joint_policy.json",
+    "archive_path": "episodes/S2_p30_G-A/joint_policy.json.gz",
+    "original_sha256": "bb6d5be2a24c5acbb087f6738cbd116916bae589f8c19506b965628da507d99b",
+    "compressed_sha256": "ea95599ef37dd1238d7cb5c57d0fc1f657ea4ed9acd59b6783af82be30686a73"
+  },
+  {
+    "original_path": "episodes/S2_p30_G-F/belief.json",
+    "archive_path": "episodes/S2_p30_G-F/belief.json.gz",
+    "original_sha256": "e5b2c81241ed620d4f4c250658ad9dafe6bb54fb454bbfaa9cb7b17d56bc88d4",
+    "compressed_sha256": "03b30c6a4f674a6e785f934df95932b776c0efcd58fe325ef6141fb7b811a236"
+  },
+  {
+    "original_path": "episodes/S2_p30_G-F/clearance/minimum_trace.json",
+    "archive_path": "episodes/S2_p30_G-F/clearance/minimum_trace.json.gz",
+    "original_sha256": "e70adfc92ee5934dbb33651c99d7ed6b5013768ef2b5277cc2de7f79b2c9e424",
+    "compressed_sha256": "b860dbaff8a1980828175c0438fe129d04000fe30554f6bca7d57aa959bef0bb"
+  },
+  {
+    "original_path": "episodes/S2_p30_G-F/joint_policy.json",
+    "archive_path": "episodes/S2_p30_G-F/joint_policy.json.gz",
+    "original_sha256": "fb5cdb543e5b6c33e74363f261783f82de6aad06231f76985ae69b98b6170a06",
+    "compressed_sha256": "875d63c728af94c11ef77aadff14d1dabb29cc99da9855a870825e9c1bb5e94b"
+  }
+]

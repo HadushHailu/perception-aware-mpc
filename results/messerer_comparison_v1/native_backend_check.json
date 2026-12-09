@@ -1,0 +1,14 @@
+[
+  {
+    "method": "author_nominal",
+    "native_vs_headless_first_control_max_abs_difference": 0.0
+  },
+  {
+    "method": "author_open_loop",
+    "native_vs_headless_first_control_max_abs_difference": 0.0
+  },
+  {
+    "method": "author_output_feedback",
+    "native_vs_headless_first_control_max_abs_difference": 0.0
+  }
+]

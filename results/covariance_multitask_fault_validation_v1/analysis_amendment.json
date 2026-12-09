@@ -1,0 +1,13 @@
+{
+  "reason": "Offline exposure analysis treated [None,None] as an available frame list. Corrected to test non-None entries. Controller, geometry, seeds, observations, solver output and physics recordings unchanged.",
+  "original_reports_preserved": true,
+  "new_robot_episodes_for_correction": 0,
+  "changed_executed_sources": [
+    {
+      "path": "perception_mpc/analysis/multitask_fault_exposure.py",
+      "executed_sha256": "9fe301d69c5e0dabb928cda012902d14a7f37cc480a30735f21f3c65ff0b5848",
+      "corrected_sha256": "f99378866210baf6bdd59e83ba220d9c4824c844908941ec1e43b722774843a2"
+    }
+  ],
+  "tests_passed": 6
+}

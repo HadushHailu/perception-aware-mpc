@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-08T22:23:08.054339+00:00",
+  "kind": "saved_numerical_validation_not_robot_performance",
+  "version": 2,
+  "validation_passed": false,
+  "full_replay_status": "numerical_failure",
+  "tests_passed": 53,
+  "saved_stage_solves": 1,
+  "full_saved_problem_replays": 1,
+  "new_robot_episodes": 0,
+  "robot_commands_applied": 0,
+  "physical_settings_or_outer_budgets_changed": false,
+  "comparator_admitted": false
+}

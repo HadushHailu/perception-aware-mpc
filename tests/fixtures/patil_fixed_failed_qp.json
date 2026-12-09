@@ -1,0 +1,9 @@
+{
+  "kind": "captured_degenerate_convex_QP_regression_fixture",
+  "origin": "results/patil_native_reconstruction_v1/qp_diagnostics/fixed_failed_qp.npz",
+  "source_configuration": "configs/patil_2014_reconstruction_v1.json",
+  "sha256": "e3e07cc5575e1de12270e40f108e4a29017914b2e4e4b582a618727f76b5af7c",
+  "source_configuration_sha256": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+  "contains_hidden_truth": false,
+  "note": "Numerical optimizer input only; no sensor observations or task-success evidence."
+}

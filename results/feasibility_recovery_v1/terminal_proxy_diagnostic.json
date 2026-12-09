@@ -1,0 +1,162 @@
+{
+  "scope": "Post-hoc replay of terminal current-state proxy constraints using the final physics-step CSV encoders, terminal estimated grasp and posterior covariance. Frozen nominal arm planes are reconstructed from the logged seed. This does not replay recovery alternatives or certify contact clearance/braking; a positive current slack does not imply a feasible future plan.",
+  "runs": [
+    {
+      "scenario": "nominal",
+      "controller": "belief-grasp-feasible-solver",
+      "grasp_seed": 1201,
+      "termination_time_s": 4.800000000000001,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -0.0010352505531761851,
+      "minimum_current_proxy_constraint": "hand_wall_left",
+      "violated_current_proxies": [
+        {
+          "constraint": "hand_wall_left",
+          "slack_m": -0.0010352505531761851
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "controller": "belief-grasp-feasible",
+      "grasp_seed": 1201,
+      "termination_time_s": 8.9,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -0.003470792185254784,
+      "minimum_current_proxy_constraint": "object_table",
+      "violated_current_proxies": [
+        {
+          "constraint": "object_table",
+          "slack_m": -0.003470792185254784
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "controller": "belief-grasp-feasible-solver",
+      "grasp_seed": 1202,
+      "termination_time_s": 8.700000000000001,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -0.003278189731868081,
+      "minimum_current_proxy_constraint": "object_table",
+      "violated_current_proxies": [
+        {
+          "constraint": "object_table",
+          "slack_m": -0.003278189731868081
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "controller": "belief-grasp-feasible",
+      "grasp_seed": 1202,
+      "termination_time_s": 8.700000000000001,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -0.0032541211954592864,
+      "minimum_current_proxy_constraint": "object_table",
+      "violated_current_proxies": [
+        {
+          "constraint": "object_table",
+          "slack_m": -0.0032541211954592864
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "controller": "belief-grasp-feasible-solver",
+      "grasp_seed": 1203,
+      "termination_time_s": 4.4,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -0.0015762616712266652,
+      "minimum_current_proxy_constraint": "hand_wall_right",
+      "violated_current_proxies": [
+        {
+          "constraint": "hand_wall_right",
+          "slack_m": -0.0015762616712266652
+        }
+      ]
+    },
+    {
+      "scenario": "nominal",
+      "controller": "belief-grasp-feasible",
+      "grasp_seed": 1203,
+      "termination_time_s": 4.2,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -9.790326502115594e-05,
+      "minimum_current_proxy_constraint": "arm_obstacle/link7/wall_right",
+      "violated_current_proxies": [
+        {
+          "constraint": "arm_obstacle/link7/wall_right",
+          "slack_m": -9.790326502115594e-05
+        }
+      ]
+    },
+    {
+      "scenario": "combined",
+      "controller": "belief-grasp-feasible-solver",
+      "grasp_seed": 1201,
+      "termination_time_s": 5.300000000000001,
+      "termination_reason": "observation_hold_not_validated",
+      "replay_unavailable": "Observation-hold posterior not saved in belief.json; do not substitute the last optimization posterior.",
+      "logged_minimum_recovery_slack_m": -0.0013317748440293247
+    },
+    {
+      "scenario": "combined",
+      "controller": "belief-grasp-feasible",
+      "grasp_seed": 1201,
+      "termination_time_s": 5.6000000000000005,
+      "termination_reason": "observation_hold_not_validated",
+      "replay_unavailable": "Observation-hold posterior not saved in belief.json; do not substitute the last optimization posterior.",
+      "logged_minimum_recovery_slack_m": -0.0010533704135909407
+    },
+    {
+      "scenario": "combined",
+      "controller": "belief-grasp-feasible-solver",
+      "grasp_seed": 1202,
+      "termination_time_s": 5.1000000000000005,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": 0.002675496061084236,
+      "minimum_current_proxy_constraint": "hand_wall_right",
+      "violated_current_proxies": []
+    },
+    {
+      "scenario": "combined",
+      "controller": "belief-grasp-feasible",
+      "grasp_seed": 1202,
+      "termination_time_s": 5.6000000000000005,
+      "termination_reason": "observation_hold_not_validated",
+      "replay_unavailable": "Observation-hold posterior not saved in belief.json; do not substitute the last optimization posterior.",
+      "logged_minimum_recovery_slack_m": -0.0002429675718853188
+    },
+    {
+      "scenario": "combined",
+      "controller": "belief-grasp-feasible-solver",
+      "grasp_seed": 1203,
+      "termination_time_s": 4.9,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -0.0018944998728742234,
+      "minimum_current_proxy_constraint": "hand_wall_right",
+      "violated_current_proxies": [
+        {
+          "constraint": "hand_wall_right",
+          "slack_m": -0.0018944998728742234
+        }
+      ]
+    },
+    {
+      "scenario": "combined",
+      "controller": "belief-grasp-feasible",
+      "grasp_seed": 1203,
+      "termination_time_s": 4.800000000000001,
+      "termination_reason": "no_validated_recovery",
+      "minimum_current_proxy_slack_m": -0.0007998977980625353,
+      "minimum_current_proxy_constraint": "arm_obstacle/link7/wall_right",
+      "violated_current_proxies": [
+        {
+          "constraint": "arm_obstacle/link7/wall_right",
+          "slack_m": -0.0007998977980625353
+        }
+      ]
+    }
+  ]
+}

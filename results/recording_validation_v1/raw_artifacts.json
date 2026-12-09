@@ -1,0 +1,26 @@
+[
+  {
+    "path": "outputs/runs/recording_validation_v1/nominal/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/recording_validation_v1/nominal/recording/states.npz",
+    "bytes": 6117051,
+    "sha256": "f076faa46b49bf64c4d051513d5fb7ff8e217cd2980dc6c9f1b8de12b10f6906",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/recording_validation_v1/combined/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/recording_validation_v1/combined/recording/states.npz",
+    "bytes": 6949948,
+    "sha256": "ed0af976b73d1c9c620b684774b569f6f740f3544d528d00d564f45a53f0b188",
+    "included_in_git_archive": false
+  }
+]

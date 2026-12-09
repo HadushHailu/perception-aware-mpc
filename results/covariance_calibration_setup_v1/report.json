@@ -1,0 +1,111 @@
+{
+  "status": "setup_checks_passed",
+  "execution_admitted": false,
+  "manipulation_episodes": 0,
+  "MPC_calls": 0,
+  "physics_fixture_checks": 1,
+  "sensor_wiring_streams": 3,
+  "physics": {
+    "passed": true,
+    "simulated_seconds": 1.0000000000000007,
+    "fixed_base": true,
+    "grasp_weld_active": true,
+    "maximum_arm_drift_rad": 0.00806785677772992,
+    "maximum_grasp_offset_change_m": 3.342745931966279e-05,
+    "initial_minimum_forbidden_clearance": {
+      "time_s": 0.0,
+      "group": "gripper",
+      "body": "hand",
+      "environment": "obstacle",
+      "distance_m": 0.07941267791740858,
+      "distance_censored": false,
+      "geom_id": 71,
+      "target_geom_id": 90,
+      "geom_name": "geom_71",
+      "target_geom_name": "wall_left_geom",
+      "nearest_points_m": [
+        0.2699999999999999,
+        0.009999999999999995,
+        0.9510152927703017,
+        0.1975839122961393,
+        -0.02259269328669901,
+        0.951015292770302
+      ]
+    },
+    "sampled_minimum_forbidden_clearance": {
+      "time_s": 0.0,
+      "group": "gripper",
+      "body": "hand",
+      "environment": "obstacle",
+      "distance_m": 0.07941267791740858,
+      "distance_censored": false,
+      "geom_id": 71,
+      "target_geom_id": 90,
+      "geom_name": "geom_71",
+      "target_geom_name": "wall_left_geom",
+      "nearest_points_m": [
+        0.2699999999999999,
+        0.009999999999999995,
+        0.9510152927703017,
+        0.1975839122961393,
+        -0.02259269328669901,
+        0.951015292770302
+      ]
+    },
+    "clearance_sampling_period_s": 0.1,
+    "queried_geometry_pairs": 70,
+    "contact_exclusions": [
+      "base-table mount",
+      "object-table support",
+      "robot-object grasp",
+      "self-collision",
+      "floor and table legs"
+    ],
+    "warnings": {},
+    "scope": "One stationary fixture check; no trajectory, MPC, admission or evaluation episode"
+  },
+  "sensors": {
+    "passed": true,
+    "conditions": {
+      "S0": {
+        "capture_ticks": 120,
+        "received_observations": 240,
+        "outage_ticks": 0,
+        "delay_s": 0.0
+      },
+      "S1": {
+        "capture_ticks": 120,
+        "received_observations": 240,
+        "outage_ticks": 0,
+        "delay_s": 0.0
+      },
+      "S2": {
+        "capture_ticks": 120,
+        "received_observations": 216,
+        "outage_ticks": 12,
+        "delay_s": 0.0
+      }
+    },
+    "maximum_matched_position_error_m": 2.609024107869118e-15,
+    "timestamps_s": [
+      0.0,
+      11.9
+    ],
+    "synthetic_streams": 3,
+    "scope": "Frozen-pose sensor wiring only; no calibration estimate or manipulation outcome"
+  },
+  "rendering": {
+    "passed": true,
+    "object_visible_pixels": {
+      "overview": 173,
+      "wrist_rgbd": 79770
+    },
+    "preview": "setup_views.png",
+    "depth": "wrist_depth_m.npy",
+    "renderer_backend": "egl",
+    "image_based_estimation": false,
+    "scope": "Rendered visibility at one held pose; sensor uses geometric FoV, not image occlusion inference"
+  },
+  "mujoco_version": "3.2.7",
+  "scope": "Stationary setup and sensor wiring only; estimator baselines and full closed-loop completion remain unvalidated"
+}

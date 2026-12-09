@@ -1,0 +1,21 @@
+{
+  "study_id": "covariance_manipulation_admission_v1",
+  "scope": "retired-seed engineering admission; no fresh evaluation or estimator tuning",
+  "planning_manifest": "configs/covariance_calibration_study_v1.json",
+  "protocol": "docs/COVARIANCE_MANIPULATION_ADMISSION_V1.md",
+  "prior_estimator_results": "results/covariance_estimator_study_v2",
+  "maximum_robot_episodes": 12,
+  "grasp_seed": 901,
+  "sensor_seed": 1001,
+  "case_order": [
+    ["S0", "D-F"], ["S0", "D-A"], ["S0", "G-F"], ["S0", "G-A"],
+    ["S1", "D-F"], ["S1", "D-A"], ["S1", "G-F"], ["S1", "G-A"],
+    ["S2", "D-F"], ["S2", "D-A"], ["S2", "G-F"], ["S2", "G-A"]
+  ],
+  "nominal_minimum_clearance_m": 0.001,
+  "activity_slack_threshold_m": 0.001,
+  "stop_after_first_nominal_admission_failure": true,
+  "fresh_evaluation_allowed": false,
+  "retry_failed_cases": false,
+  "solver_or_geometry_changes_allowed": false
+}

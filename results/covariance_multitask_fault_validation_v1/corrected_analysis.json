@@ -1,0 +1,667 @@
+{
+  "cases": [
+    {
+      "task": "precision",
+      "method": "G-F",
+      "exposure": {
+        "passed": true,
+        "outage_ticks": 8,
+        "outage_ticks_lowering_held_without_observations": 8,
+        "noisy_lowering_observed_ticks_before_outage": 12,
+        "first_observation_after_outage_s": 8.0,
+        "release_time_s": 10.100000000000001,
+        "outage_phases": [
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower"
+        ],
+        "outage_commands_constant": true
+      },
+      "task_success": false,
+      "placement_error_xy_mm": 13.202555230614557,
+      "optimizer_rejections": 0,
+      "minimum_forbidden_clearance_mm": 11.87749057719989,
+      "stack_stability": null,
+      "hold_ticks": 10,
+      "hold_times_s": [
+        7.2,
+        7.300000000000001,
+        7.4,
+        7.5,
+        7.6000000000000005,
+        7.7,
+        7.800000000000001,
+        7.9,
+        8.0,
+        8.1
+      ],
+      "max_measurement_variance_scale": 1.0,
+      "maximum_support_margin_mm": 5.668187637452601,
+      "replay_check_passed": true
+    },
+    {
+      "task": "precision",
+      "method": "G-A",
+      "exposure": {
+        "passed": true,
+        "outage_ticks": 8,
+        "outage_ticks_lowering_held_without_observations": 8,
+        "noisy_lowering_observed_ticks_before_outage": 12,
+        "first_observation_after_outage_s": 8.0,
+        "release_time_s": 10.100000000000001,
+        "outage_phases": [
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower"
+        ],
+        "outage_commands_constant": true
+      },
+      "task_success": false,
+      "placement_error_xy_mm": 7.640995103085175,
+      "optimizer_rejections": 0,
+      "minimum_forbidden_clearance_mm": 11.837946408691291,
+      "stack_stability": null,
+      "hold_ticks": 10,
+      "hold_times_s": [
+        7.2,
+        7.300000000000001,
+        7.4,
+        7.5,
+        7.6000000000000005,
+        7.7,
+        7.800000000000001,
+        7.9,
+        8.0,
+        8.1
+      ],
+      "max_measurement_variance_scale": 24.07150346459565,
+      "maximum_support_margin_mm": 6.6111360612951495,
+      "replay_check_passed": true
+    },
+    {
+      "task": "stack",
+      "method": "G-F",
+      "exposure": {
+        "passed": true,
+        "outage_ticks": 8,
+        "outage_ticks_lowering_held_without_observations": 8,
+        "noisy_lowering_observed_ticks_before_outage": 12,
+        "first_observation_after_outage_s": 8.0,
+        "release_time_s": 10.100000000000001,
+        "outage_phases": [
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower"
+        ],
+        "outage_commands_constant": true
+      },
+      "task_success": false,
+      "placement_error_xy_mm": 13.369930863050147,
+      "optimizer_rejections": 0,
+      "minimum_forbidden_clearance_mm": 11.91287931590128,
+      "stack_stability": {
+        "window_s": 1.0,
+        "samples": 500,
+        "passed": true
+      },
+      "hold_ticks": 10,
+      "hold_times_s": [
+        7.2,
+        7.300000000000001,
+        7.4,
+        7.5,
+        7.6000000000000005,
+        7.7,
+        7.800000000000001,
+        7.9,
+        8.0,
+        8.1
+      ],
+      "max_measurement_variance_scale": 1.0,
+      "maximum_support_margin_mm": 5.657690490844785,
+      "replay_check_passed": true
+    },
+    {
+      "task": "stack",
+      "method": "G-A",
+      "exposure": {
+        "passed": true,
+        "outage_ticks": 8,
+        "outage_ticks_lowering_held_without_observations": 8,
+        "noisy_lowering_observed_ticks_before_outage": 12,
+        "first_observation_after_outage_s": 8.0,
+        "release_time_s": 10.100000000000001,
+        "outage_phases": [
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower",
+          "lower"
+        ],
+        "outage_commands_constant": true
+      },
+      "task_success": true,
+      "placement_error_xy_mm": 7.708301935827791,
+      "optimizer_rejections": 0,
+      "minimum_forbidden_clearance_mm": 11.90410329206368,
+      "stack_stability": {
+        "window_s": 1.0,
+        "samples": 500,
+        "passed": true
+      },
+      "hold_ticks": 10,
+      "hold_times_s": [
+        7.2,
+        7.300000000000001,
+        7.4,
+        7.5,
+        7.6000000000000005,
+        7.7,
+        7.800000000000001,
+        7.9,
+        8.0,
+        8.1
+      ],
+      "max_measurement_variance_scale": 24.062777942400544,
+      "maximum_support_margin_mm": 6.608363768791465,
+      "replay_check_passed": true
+    }
+  ],
+  "paired": {
+    "precision": {
+      "ticks": 45,
+      "window_s": [
+        6.0,
+        10.5
+      ],
+      "mean_payload_separation_mm": 3.855012483774852,
+      "max_payload_separation_mm": 7.168340258520342,
+      "mean_joint_target_separation_rad": 0.012535712714927729,
+      "trace": [
+        {
+          "time_s": 6.0,
+          "payload_separation_mm": 0.44860080022950394,
+          "joint_target_separation_rad": 0.005806378736525789
+        },
+        {
+          "time_s": 6.1,
+          "payload_separation_mm": 0.5733663236771404,
+          "joint_target_separation_rad": 0.0009469684756857721
+        },
+        {
+          "time_s": 6.2,
+          "payload_separation_mm": 0.32356609586224094,
+          "joint_target_separation_rad": 0.003845095512861711
+        },
+        {
+          "time_s": 6.3,
+          "payload_separation_mm": 0.8391715718814535,
+          "joint_target_separation_rad": 0.01529549906174943
+        },
+        {
+          "time_s": 6.4,
+          "payload_separation_mm": 2.477672811928322,
+          "joint_target_separation_rad": 0.01129616946638635
+        },
+        {
+          "time_s": 6.5,
+          "payload_separation_mm": 3.248598874309182,
+          "joint_target_separation_rad": 0.015313381540070458
+        },
+        {
+          "time_s": 6.6,
+          "payload_separation_mm": 3.2978335719566165,
+          "joint_target_separation_rad": 0.014315373829770807
+        },
+        {
+          "time_s": 6.7,
+          "payload_separation_mm": 3.33496181500161,
+          "joint_target_separation_rad": 0.007008842436704739
+        },
+        {
+          "time_s": 6.8,
+          "payload_separation_mm": 3.464918606943788,
+          "joint_target_separation_rad": 0.006010446153786457
+        },
+        {
+          "time_s": 6.9,
+          "payload_separation_mm": 3.642048089662338,
+          "joint_target_separation_rad": 0.007000771222422585
+        },
+        {
+          "time_s": 7.0,
+          "payload_separation_mm": 3.137284848701304,
+          "joint_target_separation_rad": 0.010994580522423575
+        },
+        {
+          "time_s": 7.1,
+          "payload_separation_mm": 4.415100569151804,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.2,
+          "payload_separation_mm": 4.3639982305613,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.3,
+          "payload_separation_mm": 4.338009965961886,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.4,
+          "payload_separation_mm": 4.334759718301087,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.5,
+          "payload_separation_mm": 4.334105183152557,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.6,
+          "payload_separation_mm": 4.333856507429858,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.7,
+          "payload_separation_mm": 4.333743054946092,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.8,
+          "payload_separation_mm": 4.333692704137563,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 7.9,
+          "payload_separation_mm": 4.333671460545266,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 8.0,
+          "payload_separation_mm": 4.33366284793967,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 8.1,
+          "payload_separation_mm": 4.333659454151719,
+          "joint_target_separation_rad": 0.011898602884034762
+        },
+        {
+          "time_s": 8.2,
+          "payload_separation_mm": 4.333658143554872,
+          "joint_target_separation_rad": 0.009009716807750662
+        },
+        {
+          "time_s": 8.3,
+          "payload_separation_mm": 3.047270239755309,
+          "joint_target_separation_rad": 0.005235564477446575
+        },
+        {
+          "time_s": 8.4,
+          "payload_separation_mm": 2.7520921392017414,
+          "joint_target_separation_rad": 0.009146575292148825
+        },
+        {
+          "time_s": 8.5,
+          "payload_separation_mm": 1.8108812025354892,
+          "joint_target_separation_rad": 0.013233370099335761
+        },
+        {
+          "time_s": 8.6,
+          "payload_separation_mm": 2.0834072585770906,
+          "joint_target_separation_rad": 0.017617280472043702
+        },
+        {
+          "time_s": 8.7,
+          "payload_separation_mm": 3.4943802428211552,
+          "joint_target_separation_rad": 0.011653946195935334
+        },
+        {
+          "time_s": 8.8,
+          "payload_separation_mm": 2.6621146353619496,
+          "joint_target_separation_rad": 0.01665688240830849
+        },
+        {
+          "time_s": 8.9,
+          "payload_separation_mm": 3.610965519128682,
+          "joint_target_separation_rad": 0.020627227091993446
+        },
+        {
+          "time_s": 9.0,
+          "payload_separation_mm": 4.810679891954784,
+          "joint_target_separation_rad": 0.011803874441140227
+        },
+        {
+          "time_s": 9.1,
+          "payload_separation_mm": 5.491287136284742,
+          "joint_target_separation_rad": 0.010216017731629057
+        },
+        {
+          "time_s": 9.2,
+          "payload_separation_mm": 5.614485523520899,
+          "joint_target_separation_rad": 0.011026900717630666
+        },
+        {
+          "time_s": 9.3,
+          "payload_separation_mm": 5.788863075880429,
+          "joint_target_separation_rad": 0.009097192832534556
+        },
+        {
+          "time_s": 9.4,
+          "payload_separation_mm": 4.238299806552959,
+          "joint_target_separation_rad": 0.005089782518401849
+        },
+        {
+          "time_s": 9.5,
+          "payload_separation_mm": 3.0069516865091463,
+          "joint_target_separation_rad": 0.007442730359127788
+        },
+        {
+          "time_s": 9.6,
+          "payload_separation_mm": 3.4155937505124503,
+          "joint_target_separation_rad": 0.005103696915018581
+        },
+        {
+          "time_s": 9.7,
+          "payload_separation_mm": 2.976855171063841,
+          "joint_target_separation_rad": 0.007511807429433354
+        },
+        {
+          "time_s": 9.8,
+          "payload_separation_mm": 2.7195595539080806,
+          "joint_target_separation_rad": 0.043375204157654904
+        },
+        {
+          "time_s": 9.9,
+          "payload_separation_mm": 5.913138765848504,
+          "joint_target_separation_rad": 0.04235543977776165
+        },
+        {
+          "time_s": 10.0,
+          "payload_separation_mm": 6.9225138814122085,
+          "joint_target_separation_rad": 0.04088376526569438
+        },
+        {
+          "time_s": 10.1,
+          "payload_separation_mm": 7.168340258520342,
+          "joint_target_separation_rad": 0.014070209820102191
+        },
+        {
+          "time_s": 10.2,
+          "payload_separation_mm": 6.54719861407796,
+          "joint_target_separation_rad": 0.010241232977186513
+        },
+        {
+          "time_s": 10.3,
+          "payload_separation_mm": 6.3321845305024524,
+          "joint_target_separation_rad": 0.008059555570521147
+        },
+        {
+          "time_s": 10.4,
+          "payload_separation_mm": 6.158557635950937,
+          "joint_target_separation_rad": 0.005930960130178153
+        }
+      ],
+      "interpretation": "Full-pipeline paired differences; estimator means and covariance both differ"
+    },
+    "stack": {
+      "ticks": 45,
+      "window_s": [
+        6.0,
+        10.5
+      ],
+      "mean_payload_separation_mm": 3.8737027718853927,
+      "max_payload_separation_mm": 7.320077077055524,
+      "mean_joint_target_separation_rad": 0.012092719548633859,
+      "trace": [
+        {
+          "time_s": 6.0,
+          "payload_separation_mm": 0.44860535768319854,
+          "joint_target_separation_rad": 0.005806946681758564
+        },
+        {
+          "time_s": 6.1,
+          "payload_separation_mm": 0.5733661067217047,
+          "joint_target_separation_rad": 0.0009461042438666093
+        },
+        {
+          "time_s": 6.2,
+          "payload_separation_mm": 0.3235579034974768,
+          "joint_target_separation_rad": 0.0038543828564995566
+        },
+        {
+          "time_s": 6.3,
+          "payload_separation_mm": 0.8391257949909599,
+          "joint_target_separation_rad": 0.015250446058083733
+        },
+        {
+          "time_s": 6.4,
+          "payload_separation_mm": 2.472601896940993,
+          "joint_target_separation_rad": 0.0112112861192783
+        },
+        {
+          "time_s": 6.5,
+          "payload_separation_mm": 3.2470048924544495,
+          "joint_target_separation_rad": 0.015191056790594366
+        },
+        {
+          "time_s": 6.6,
+          "payload_separation_mm": 3.298511141323179,
+          "joint_target_separation_rad": 0.014091679039192792
+        },
+        {
+          "time_s": 6.7,
+          "payload_separation_mm": 3.3362774036742757,
+          "joint_target_separation_rad": 0.006777854968654265
+        },
+        {
+          "time_s": 6.8,
+          "payload_separation_mm": 3.4643809874808644,
+          "joint_target_separation_rad": 0.005944275320160174
+        },
+        {
+          "time_s": 6.9,
+          "payload_separation_mm": 3.640047463500126,
+          "joint_target_separation_rad": 0.007395202503047618
+        },
+        {
+          "time_s": 7.0,
+          "payload_separation_mm": 3.1327558020520403,
+          "joint_target_separation_rad": 0.010842564131748113
+        },
+        {
+          "time_s": 7.1,
+          "payload_separation_mm": 4.41421628757576,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.2,
+          "payload_separation_mm": 4.369984717019373,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.3,
+          "payload_separation_mm": 4.3459270581391545,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.4,
+          "payload_separation_mm": 4.34326401381326,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.5,
+          "payload_separation_mm": 4.342829244507351,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.6,
+          "payload_separation_mm": 4.342664538912522,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.7,
+          "payload_separation_mm": 4.3425824478679305,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.8,
+          "payload_separation_mm": 4.342543522308671,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 7.9,
+          "payload_separation_mm": 4.342526356656355,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 8.0,
+          "payload_separation_mm": 4.342519176067367,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 8.1,
+          "payload_separation_mm": 4.342516278604615,
+          "joint_target_separation_rad": 0.011253414990544126
+        },
+        {
+          "time_s": 8.2,
+          "payload_separation_mm": 4.342515138181695,
+          "joint_target_separation_rad": 0.008808529414301342
+        },
+        {
+          "time_s": 8.3,
+          "payload_separation_mm": 3.054172484047162,
+          "joint_target_separation_rad": 0.005148545534214332
+        },
+        {
+          "time_s": 8.4,
+          "payload_separation_mm": 2.757290080873589,
+          "joint_target_separation_rad": 0.009102706846719844
+        },
+        {
+          "time_s": 8.5,
+          "payload_separation_mm": 1.8156721327597327,
+          "joint_target_separation_rad": 0.012653961022616561
+        },
+        {
+          "time_s": 8.6,
+          "payload_separation_mm": 2.0933112030132612,
+          "joint_target_separation_rad": 0.016059279733579117
+        },
+        {
+          "time_s": 8.7,
+          "payload_separation_mm": 3.5088087477001797,
+          "joint_target_separation_rad": 0.01067244400135021
+        },
+        {
+          "time_s": 8.8,
+          "payload_separation_mm": 2.6692870896496994,
+          "joint_target_separation_rad": 0.01565292447467169
+        },
+        {
+          "time_s": 8.9,
+          "payload_separation_mm": 3.616754547014552,
+          "joint_target_separation_rad": 0.019479792552133057
+        },
+        {
+          "time_s": 9.0,
+          "payload_separation_mm": 4.818938618949718,
+          "joint_target_separation_rad": 0.011791936867830874
+        },
+        {
+          "time_s": 9.1,
+          "payload_separation_mm": 5.497357181464548,
+          "joint_target_separation_rad": 0.010240567315015534
+        },
+        {
+          "time_s": 9.2,
+          "payload_separation_mm": 5.622478211149573,
+          "joint_target_separation_rad": 0.010922294178659508
+        },
+        {
+          "time_s": 9.3,
+          "payload_separation_mm": 5.7915520313671776,
+          "joint_target_separation_rad": 0.009261318678595537
+        },
+        {
+          "time_s": 9.4,
+          "payload_separation_mm": 4.234534117175687,
+          "joint_target_separation_rad": 0.005108404790593989
+        },
+        {
+          "time_s": 9.5,
+          "payload_separation_mm": 3.0036185110884386,
+          "joint_target_separation_rad": 0.007465925504553061
+        },
+        {
+          "time_s": 9.6,
+          "payload_separation_mm": 3.3624459095451344,
+          "joint_target_separation_rad": 0.005144327677944157
+        },
+        {
+          "time_s": 9.7,
+          "payload_separation_mm": 2.9428419858631982,
+          "joint_target_separation_rad": 0.00791191470733095
+        },
+        {
+          "time_s": 9.8,
+          "payload_separation_mm": 2.6525040570925786,
+          "joint_target_separation_rad": 0.0421254762978077
+        },
+        {
+          "time_s": 9.9,
+          "payload_separation_mm": 6.084905650899529,
+          "joint_target_separation_rad": 0.04082364924163308
+        },
+        {
+          "time_s": 10.0,
+          "payload_separation_mm": 7.031144192433899,
+          "joint_target_separation_rad": 0.03983437323297464
+        },
+        {
+          "time_s": 10.1,
+          "payload_separation_mm": 7.320077077055524,
+          "joint_target_separation_rad": 0.01293463943808954
+        },
+        {
+          "time_s": 10.2,
+          "payload_separation_mm": 6.741650825240528,
+          "joint_target_separation_rad": 0.009310760295850554
+        },
+        {
+          "time_s": 10.3,
+          "payload_separation_mm": 6.472044053903015,
+          "joint_target_separation_rad": 0.006854817730284088
+        },
+        {
+          "time_s": 10.4,
+          "payload_separation_mm": 6.234912496582608,
+          "joint_target_separation_rad": 0.005764426542904771
+        }
+      ],
+      "interpretation": "Full-pipeline paired differences; estimator means and covariance both differ"
+    }
+  },
+  "scope": "One development seed, descriptive only; no efficacy inference"
+}

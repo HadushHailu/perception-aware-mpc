@@ -1,0 +1,28 @@
+{
+  "study_id": "patil_directional_audit_v1",
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "rows": 5,
+      "maximum_independent_loss_error": 1.7763568394002505e-15,
+      "maximum_saved_line_search_actual_error": 0.0,
+      "maximum_saved_line_search_prediction_error": 6.9389210089615405e-15
+    },
+    {
+      "case_id": "rotating_camera",
+      "rows": 5,
+      "maximum_independent_loss_error": 1.7763568394002505e-15,
+      "maximum_saved_line_search_actual_error": 0.0,
+      "maximum_saved_line_search_prediction_error": 4.1579153314819095e-15
+    }
+  ],
+  "wall_s": 4.95821679099754,
+  "production_rollouts": 290,
+  "independent_information_rollouts": 290,
+  "independent_distance_sensitivity_rollouts": 144,
+  "optimizer_calls": 0,
+  "new_robot_episodes": 0,
+  "commands_applied": 0,
+  "controller_or_numerical_settings_changed": false,
+  "scope": "saved_directions_value_and_forecast_checks_not_an_independent_nonlinear_optimizer_solution"
+}

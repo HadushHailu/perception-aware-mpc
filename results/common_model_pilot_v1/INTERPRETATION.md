@@ -1,0 +1,1 @@
+Harness diagnostic only. Combined gate ended before the first delayed delivery and made no optimizer calls. No fresh full trials started. Per-update inherited joint-mechanism flags in deterministic/frozen modes are superseded by explicit comparison_mode and the corrected v2 logging. Original source and raw logs are preserved.

@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "last_model_reduction": -1.626317915106811e-05,
+      "last_direction_norm_inf_rad_s": 0.002901057555965727,
+      "last_cut_weight_simplex_error": 2.2115368219832732e-05,
+      "required_cut_weight_simplex_tolerance": 1e-06,
+      "last_QP_backend": "qrqp",
+      "last_QP_reported_success": true,
+      "last_recomputed_residual_using_invalid_cut_weights": 0.0008126682623317695,
+      "last_recomputed_residual_is_valid_stationarity_certificate": false,
+      "retained_noncenter_feature_models": 3,
+      "complete_terminal_QP_primal_dual_data_captured": false,
+      "forecast_errors": {
+        "objective": 8.881784197001252e-16,
+        "covariance": 1.8431436932253575e-18,
+        "constraints": 2.220446049250313e-16,
+        "mean_dynamics": 2.220446049250313e-16,
+        "distances": 2.220446049250313e-16
+      },
+      "physical_constraints_and_recorded_sample_locality_passed": true
+    },
+    {
+      "case_id": "rotating_camera",
+      "last_model_reduction": -1.5841982190866453e-05,
+      "last_direction_norm_inf_rad_s": 0.002901057552441716,
+      "last_cut_weight_simplex_error": 2.211595013124068e-05,
+      "required_cut_weight_simplex_tolerance": 1e-06,
+      "last_QP_backend": "qrqp",
+      "last_QP_reported_success": true,
+      "last_recomputed_residual_using_invalid_cut_weights": 0.0008210783506338933,
+      "last_recomputed_residual_is_valid_stationarity_certificate": false,
+      "retained_noncenter_feature_models": 1,
+      "complete_terminal_QP_primal_dual_data_captured": false,
+      "forecast_errors": {
+        "objective": 0.0,
+        "covariance": 2.168404344971009e-19,
+        "constraints": 8.881784197001252e-16,
+        "mean_dynamics": 8.881784197001252e-16,
+        "distances": 6.38378239159465e-16
+      },
+      "physical_constraints_and_recorded_sample_locality_passed": true
+    }
+  ],
+  "saved_stage_solves": 2,
+  "new_optimizer_calls_in_this_postprocessing": 0,
+  "conclusion": "The bounded correction is insufficient. Both terminal QRQP calls report success, but cut weights fail the simplex gate and the returned direction increases the local merit model. Full QP data are needed before attributing the failure to a specific backend defect.",
+  "closed_loop_or_published_method_performance_claim": false
+}

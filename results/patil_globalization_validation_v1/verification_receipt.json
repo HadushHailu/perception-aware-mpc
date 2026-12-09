@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-08T23:54:51.005429+00:00",
+  "checks": {
+    "original_source_snapshots_match_freeze": true,
+    "numerical_sources_and_original_inputs_unchanged": true,
+    "amended_reporting_sources_match": true,
+    "first_completed_stage_preserved_without_rerun": true,
+    "exactly_two_saved_stage_results": true,
+    "base_configuration_unchanged": true,
+    "zero_full_plan_episode_command_or_sensor_calls": true
+  },
+  "all_checks_passed": true,
+  "new_optimizer_or_plant_calls": 0
+}

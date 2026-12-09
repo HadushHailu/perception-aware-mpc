@@ -1,0 +1,14 @@
+{
+  "source_episode": "outputs/runs/passage_width_v2/width_0.140/nominal/grasp_901/belief-grasp-calibrated",
+  "time_s": 5.299999999999638,
+  "encoder_q": [
+    0.03274046323291346,
+    0.9030798802984625,
+    -0.07272972898471255,
+    -0.9220519802636411,
+    0.05210756548742308,
+    1.7284703140522426,
+    0.754974755390496
+  ],
+  "purpose": "Development regression: unmodeled link6/wall contact, not held-out evidence."
+}

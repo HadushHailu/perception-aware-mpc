@@ -1,0 +1,27 @@
+{
+  "linear_predicted_derivative": -9.140980207149823e-08,
+  "finite_line_probes": [
+    {
+      "fraction": 0.001,
+      "forward": 2.2539348165651063e-07,
+      "backward": -8.605921530957517e-08
+    },
+    {
+      "fraction": 0.0001,
+      "forward": 2.2539248245578847e-07,
+      "backward": -3.790023850314128e-08
+    },
+    {
+      "fraction": 1e-05,
+      "forward": 2.25386376229153e-07,
+      "backward": 2.2539747845939925e-07
+    },
+    {
+      "fraction": 1e-06,
+      "forward": 2.2531976284767552e-07,
+      "backward": 2.254862963013693e-07
+    }
+  ],
+  "states_with_feature_ties": [],
+  "new_optimizer_calls": 0
+}

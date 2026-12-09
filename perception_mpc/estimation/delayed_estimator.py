@@ -58,8 +58,10 @@ class FixedLagPoseEstimator:
         for index,(stamp,batch) in enumerate(self.frames):
             if previous is not None:
                 self.filter.predict(stamp-previous)
-            for obs in batch:
-                self.filter.update(obs)
+            if hasattr(self.filter,'update_batch'):
+                self.filter.update_batch(batch)
+            else:
+                for obs in batch:self.filter.update(obs)
             previous=stamp
             if stamp<now-self.lag-1e-8:
                 self.base=copy.deepcopy(self.filter.__dict__)

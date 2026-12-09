@@ -3,6 +3,7 @@
 The MuJoCo plant retains its full dynamics and position servos. This predictor is
 an explicitly approximate outer-loop model, not a torque-level dynamics model.
 """
+from perception_mpc.simulation.placement_support import support_height
 import time
 
 import mujoco
@@ -24,6 +25,11 @@ class KinematicNMPC:
         if self.n < 1 or self.dt <= 0:
             raise ValueError("NMPC horizon and prediction step must be positive")
         self.site = model.site("grasp_site").id
+        # Private nominal kinematics must not retain an evaluator's hidden weld
+        # displacement. FK only needs the robot tree, not the grasp equality.
+        grasp = self.model.equality("transport_grasp").id
+        self.model.eq_data[grasp, 3:6] = self.model.site_pos[self.site]
+        self.model.eq_active0[grasp] = 0
         self.hand = model.body("hand").id
         self.jp = np.zeros((3,model.nv))
         self.jr = np.zeros_like(self.jp)
@@ -60,6 +66,20 @@ class KinematicNMPC:
         grad[axis] = 1 if delta[axis] >= 0 else -1
         return excess[axis],grad
 
+    def object_center(self, position, rotation, position_jacobian, rotation_jacobian):
+        """Object center and Jacobian; subclasses may estimate a local grasp."""
+        return position+self.object_offset, position_jacobian
+
+    def obstacle_tightening(self, step, point, center, half_size, direction):
+        """Object clearance margin and its derivative with respect to point."""
+        return self.clearance_tightening[step], np.zeros(3)
+
+    def table_tightening(self, step):
+        return self.clearance_tightening[step]
+
+    def additional_constraints(self, step, q, mapping):
+        return [], []
+
     def problem(self, elapsed, q0):
         s = self.settings
         refs = np.array([self.reference.command(elapsed+(k+1)*self.dt,
@@ -80,7 +100,7 @@ class KinematicNMPC:
             for k,q in enumerate(qs):
                 mapping = self.integrator[k*7:(k+1)*7]
                 p,r,jp,jr,hand,jhand = self.geometry(q)
-                p = p+self.object_offset
+                p,jp = self.object_center(p,r,jp,jr)
                 pr,rr = ref_geometry[k]
                 ep,eq = p-pr,q-refs[k]
                 ori = sum(np.cross(rr[:,i],r[:,i]) for i in range(3))
@@ -92,18 +112,41 @@ class KinematicNMPC:
                 values.extend(self.limits[:,1]-.005-q)
                 jacobians.extend(-mapping)
                 # Conservative object sphere, hand sphere, against known boxes.
-                for point,jpoint,radius in [(p,jp,np.linalg.norm(self.scene["object"]["size"])/2+self.clearance_tightening[k]),(hand,jhand,.055)]:
+                for is_object,point,jpoint,base_radius in [(True,p,jp,np.linalg.norm(self.scene["object"]["size"])/2),(False,hand,jhand,.055)]:
+                    if not is_object and not getattr(self,"use_hand_proxy",True):
+                        continue
                     for obstacle in self.scene["obstacles"]:
                         center=np.r_[obstacle["position_xy"],self.scene["table"]["height"]+obstacle["size"][2]/2]
-                        distance,direction=self.box_distance(point,center,np.array(obstacle["size"])/2)
+                        half_size=np.array(obstacle["size"])/2
+                        distance,direction=self.box_distance(point,center,half_size)
+                        margin,margin_gradient=self.obstacle_tightening(k,point,center,half_size,direction) if is_object else (0.,np.zeros(3))
+                        radius=base_radius+margin
                         values.append(distance-radius-s["obstacle_margin_m"])
-                        jacobians.append(direction@jpoint@mapping)
-                values.append(p[2]-self.scene["table"]["height"]-self.scene["object"]["size"][2]/2-self.clearance_tightening[k])
+                        jacobians.append((direction-margin_gradient)@jpoint@mapping)
+                values.append(p[2]-support_height(self.scene)-self.scene["object"]["size"][2]/2-self.table_tightening(k))
                 jacobians.append(jp[2]@mapping)
+                ceiling=self.scene.get("workspace",{}).get("object_center_max_z_m")
+                if ceiling is not None:
+                    values.append(ceiling-p[2])
+                    jacobians.append(-jp[2]@mapping)
+                extra,extra_jac=self.additional_constraints(k,q,mapping)
+                values.extend(extra)
+                jacobians.extend(extra_jac)
             result=(float(loss),grad,np.asarray(values),np.asarray(jacobians))
             cache["x"],cache["value"]=flat.copy(),result
             return result
         return evaluate,uref
+
+    def initial_guess(self, evaluate, uref):
+        limit=self.settings["joint_velocity_limit_rad_s"]
+        return np.clip(.5*self.plan+.5*uref,-limit,limit).reshape(-1)
+
+    def optimize(self, evaluate, guess):
+        limit=self.settings["joint_velocity_limit_rad_s"]
+        return minimize(lambda x:evaluate(x)[0],guess,jac=lambda x:evaluate(x)[1],
+                        method="SLSQP",bounds=[(-limit,limit)]*(self.n*7),
+                        constraints=[{"type":"ineq","fun":lambda x:evaluate(x)[2],"jac":lambda x:evaluate(x)[3]}],
+                        options={"maxiter":self.settings["max_iterations"],"ftol":self.settings["ftol"]})
 
     def command(self, elapsed, observation):
         if set(observation) != {"joint_position","joint_velocity"}:
@@ -113,11 +156,8 @@ class KinematicNMPC:
         evaluate,uref=self.problem(elapsed,q0)
         limit=self.settings["joint_velocity_limit_rad_s"]
         # Recenter the previous horizon on the moving reference at every solve.
-        guess=np.clip(.5*self.plan+.5*uref,-limit,limit).reshape(-1)
-        result=minimize(lambda x:evaluate(x)[0],guess,jac=lambda x:evaluate(x)[1],
-                        method="SLSQP",bounds=[(-limit,limit)]*(self.n*7),
-                        constraints=[{"type":"ineq","fun":lambda x:evaluate(x)[2],"jac":lambda x:evaluate(x)[3]}],
-                        options={"maxiter":self.settings["max_iterations"],"ftol":self.settings["ftol"]})
+        guess=self.initial_guess(evaluate,uref)
+        result=self.optimize(evaluate,guess)
         violation=max(0.,-float(np.min(evaluate(result.x)[2])))
         accepted=bool(result.success and np.isfinite(result.x).all() and violation<=self.settings["feasibility_tolerance"])
         if accepted:

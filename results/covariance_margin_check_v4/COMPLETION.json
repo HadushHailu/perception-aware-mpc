@@ -1,0 +1,12 @@
+{
+  "status": "bounded_checks_complete",
+  "independent_audit_passed": true,
+  "video_decode_passed": true,
+  "robot_episodes": 2,
+  "probe_solves": 2,
+  "closed_loop_solves": 280,
+  "optimizer_rejections": 0,
+  "nominal_v3_gate_reclassified": false,
+  "fresh_evaluation_started": false,
+  "report_sha256": "b4bea3ffbfcbe14ffd111738dca0df43ce948d7172828622008c95649e7d6457"
+}

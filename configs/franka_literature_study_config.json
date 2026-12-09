@@ -1,0 +1,12 @@
+{
+  "study": "franka_literature_v1",
+  "grasp_seeds": [1601, 1602, 1603],
+  "sensor_seeds": [1701, 1702, 1703],
+  "scenarios": ["nominal", "combined"],
+  "methods": ["belief-grasp-directional", "belief-grasp-author-of"],
+  "width_m": 0.18,
+  "workers": 3,
+  "worker_timeout_s": 3000,
+  "passage_config": "configs/passage_study_config.json",
+  "reference_config": "configs/franka_reference_config.json"
+}

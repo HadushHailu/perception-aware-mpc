@@ -1,0 +1,197 @@
+{
+  "rule": "First tested x with >=0.01 m robot/wall reset clearance at every width. Initial range failed; extended by 0.02 m increments, before any corrected controller run.",
+  "rows": [
+    {
+      "center_x_m": 0.3,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": -0.06655271334336033,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.3,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": -0.05358709299358999,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.3,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": -0.036661515521944965,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.32,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": -0.05358709299358999,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.32,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": -0.036661515521944965,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.32,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": -0.017872423820562755,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.34,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": -0.036661515521944965,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.34,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": -0.017872423820562755,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.34,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": 0.0021033105539842722,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.36,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": -0.017872423820562755,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.36,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": 0.0021033105539842722,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.36,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": 0.02342324255511996,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.38,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": 0.0021033105539842722,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.38,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": 0.02342324255511996,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.38,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": 0.04578305126612203,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.4,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": 0.02342324255511996,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.4,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": 0.04578305126612203,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.4,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": 0.06289304777468885,
+      "robot_body": "link6",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.42,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": 0.04578305126612203,
+      "robot_body": "link5",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.42,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": 0.06289304777468885,
+      "robot_body": "link6",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.42,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": 0.07956939431532506,
+      "robot_body": "link6",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.44,
+      "width_m": 0.22,
+      "minimum_robot_wall_distance_m": 0.06289304777468885,
+      "robot_body": "link6",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.44,
+      "width_m": 0.18,
+      "minimum_robot_wall_distance_m": 0.07956939431532506,
+      "robot_body": "link6",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    },
+    {
+      "center_x_m": 0.44,
+      "width_m": 0.14,
+      "minimum_robot_wall_distance_m": 0.09701632842145114,
+      "robot_body": "link6",
+      "wall": "wall_left_geom",
+      "robot_geom_count": 23
+    }
+  ]
+}

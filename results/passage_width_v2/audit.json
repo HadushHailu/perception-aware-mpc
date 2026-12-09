@@ -1,0 +1,12 @@
+{
+  "episodes": 36,
+  "matched_pairs": 18,
+  "source_hashes_checked": 59,
+  "recorded_margins_checked": 58320,
+  "report_reconstructed_from_raw_logs": true,
+  "identical_initial_pair_beliefs_and_forecasts": true,
+  "reset_preflight_cases": 9,
+  "minimum_accepted_plan_slack_m": -6.532207131367679e-07,
+  "unit_tests_passed": 81,
+  "clearance_diagnostic": "Rotated-box engine distance discrepancy retained separately; aperture clearance uses independent projected footprint."
+}

@@ -1,0 +1,34 @@
+{
+  "status": "Exploratory diagnostic of an already observed null task contrast; not a new confirmatory endpoint",
+  "source": "results/covariance_payload_evaluation_complete_v1",
+  "population": "All 120 frozen episodes; 30 paired blocks per sensing condition; failures retained",
+  "alignment": "Exact 100 ms simulation tick; assert equal reference time, task phase and guard status within each pair. Do not interpolate across holds.",
+  "windows": {
+    "primary": [
+      1.5,
+      7.0
+    ],
+    "before_hold": [
+      1.5,
+      4.4
+    ],
+    "hold": [
+      4.4,
+      5.4
+    ],
+    "resumed": [
+      5.4,
+      7.0
+    ],
+    "recovery": [
+      7.0,
+      8.5
+    ]
+  },
+  "stage": "Stage 1 is the applied joint target; stage 3 is a future unexecuted plan point. Compare world-frame grasp-site FK; never call stage 3 executed motion.",
+  "execution": "Compare actual grasp-site and payload positions at the next control boundary. Also retain interval-minimum independently sampled clearance.",
+  "guard": "Verify commands remain unchanged within each method during recorded holds; measure remaining physical motion instead of assuming the arm stops instantly.",
+  "statistics": "Summarize paired differences within each block, then across 30 blocks. Signed effects use descriptive whole-block bootstrap intervals; position norms describe separation, not benefit. No frame-level significance tests.",
+  "attribution": "Fixed vs adaptive changes estimated means and covariance as well as subsequent state and observations. This observational audit cannot isolate a covariance-only causal effect.",
+  "decision": "Locate attenuation in the observed chain. Do not tune geometry, change guard, rerun controller, select successful trials, or interpret absence of significance as equivalence."
+}

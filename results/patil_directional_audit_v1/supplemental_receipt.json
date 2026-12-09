@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-08T23:37:54.750403+00:00",
+  "captured_after_value_audit": true,
+  "purpose": "derived_findings_plot_source_written_report_and_updated_registries",
+  "source_sha256": {
+    "perception_mpc/analysis/plot_patil_directional.py": "3e78f86b283a133df028e161674d8f3d979f67717f971999a35f3bc631851e77",
+    "docs/PATIL_DIRECTIONAL_AUDIT.md": "393ff5d0a881c1171bbfd58f611d5b4daa4492ed48f264c4fd3a7a5d35261efa",
+    "configs/patil_2014_admission.json": "9875258c640cd3460507514cd8f0a0dece55bd098813b9308ea5ec0575f98091",
+    "configs/independent_comparator_admission.json": "afd2111ebd4eca985f38b2faf98210af282ce0db8366fcb5bdaf04e895034600"
+  },
+  "plot_layout_revision_before_delivery": "Shortened legend labels to fit; no numeric results changed."
+}

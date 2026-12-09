@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-12-08T21:05:08.868046+00:00",
+  "before_first_case": true,
+  "source_sha256": {
+    "configs/patil_2014_reconstruction_v1.json": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "perception_mpc/benchmarks/patil_geometry.py": "f92988d3410075c0fa65a8f3e5755343b006210f104d182d484d121aa5badcb3",
+    "perception_mpc/benchmarks/patil_mpc.py": "8e8d101364d84ca643cbead60910f46578a7b5c3f3c3c263685868118a9ab087",
+    "perception_mpc/experiments/validate_patil_reconstruction.py": "70c1321da219a00071a7037d31059101a07f72c01cce92905a41d0ea1640d780",
+    "tests/test_patil_belief.py": "450a58f01cca03a5ad06778e2e4a3f7c72b4b54afc05a73c98e57198fa0d1677",
+    "tests/test_patil_reconstruction.py": "b5657d09d79231e886ecc5e18843ed0391c30f1b5ec5996daacf338eef768754",
+    "tests/fixtures/patil_fixed_failed_qp.npz": "e3e07cc5575e1de12270e40f108e4a29017914b2e4e4b582a618727f76b5af7c"
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "casadi": "3.7.2"
+  }
+}

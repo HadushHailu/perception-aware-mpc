@@ -1,0 +1,50 @@
+[
+  {
+    "path": "outputs/runs/deadline_admission_v1/nominal/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/deadline_admission_v1/nominal/recording/states.npz",
+    "bytes": 6169853,
+    "sha256": "958f13a8105b65073ebe7e1ea23430aecac285a7aba03051395be1e9f4b6ad70",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/deadline_admission_v1/combined/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/deadline_admission_v1/combined/recording/states.npz",
+    "bytes": 7045666,
+    "sha256": "47ca859ee0a8d50512a41d29062f66905b5cf5c07d27d6998a0d0f8ea804a912",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/deadline_admission_v1/injected_overrun/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/deadline_admission_v1/injected_overrun/recording/states.npz",
+    "bytes": 447821,
+    "sha256": "86bf0549670c3d0d313971f9e5ae64e0f4b690c30d62e01e06bc3b51c21822a1",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/deadline_admission_v1/joint_short/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "included_in_git_archive": false
+  },
+  {
+    "path": "outputs/runs/deadline_admission_v1/joint_short/recording/states.npz",
+    "bytes": 447821,
+    "sha256": "86bf0549670c3d0d313971f9e5ae64e0f4b690c30d62e01e06bc3b51c21822a1",
+    "included_in_git_archive": false
+  }
+]

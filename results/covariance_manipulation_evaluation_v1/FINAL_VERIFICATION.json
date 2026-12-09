@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-09T03:45:56.348222+00:00",
+  "initial_archive_integrity": {
+    "passed": true,
+    "files": 2536,
+    "inventory_sha256": "0c54464595277773a6f876c10ead743b70a91c41534817f5a1ef33c5e2adc06c"
+  },
+  "original_preparation_unchanged": {
+    "passed": true,
+    "files": 199,
+    "inventory_sha256": "c0b3f2c83003c0d84d276f68c50fa450a2cb453659c67efc23aedcd82e2addb0"
+  },
+  "frozen_inputs_unchanged": true,
+  "analysis_reproduced_from_compact_archive": true,
+  "analysis_sha256": "f7274cd6dd1e19e904881a5ba1365a6dd6d7754e1adf745517177dffc49a03e0",
+  "supporting_logs_decompressed_and_hashed": 1080,
+  "postprocessing_source_receipts_match": true,
+  "scientific_figures_visually_inspected": 6,
+  "replay_stills_visually_inspected": true,
+  "both_MP4s_fully_decoded_with_ffmpeg": true,
+  "results_document_sha256": "5b877ff06fdfc31393c29678e6b74521c09ccbc44c259b53a4b876d1e1821122",
+  "results_document_local_links_checked": 11,
+  "additional_robot_episodes": 0,
+  "archive_inventory_covers_every_other_file": true,
+  "final_archive_files_hashed": 2537
+}

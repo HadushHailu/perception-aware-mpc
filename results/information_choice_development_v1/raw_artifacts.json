@@ -1,0 +1,47 @@
+[
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/joint/recording/states.npz",
+    "sha256": "472ab52d94d6e129bb2da5b7b0226ebb61d5f0c473ed832f63aba27734d3b0d0",
+    "bytes": 470216
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/joint/recording/model.mjb",
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "bytes": 32846780
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/joint/clearance/clearance.csv.gz",
+    "sha256": "376b7a6f95cac6f323ab00ec0f8f475b3de9336ef38fe213a87c10cb04562118",
+    "bytes": 455712
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/frozen_gaussian/recording/states.npz",
+    "sha256": "b20aebcc8ebf0ece9821adf00ff74469f85617816eed56953be3831b0c537ca0",
+    "bytes": 470128
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/frozen_gaussian/recording/model.mjb",
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "bytes": 32846780
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/frozen_gaussian/clearance/clearance.csv.gz",
+    "sha256": "84d6a244dd0c6004fdc68c26ad16e1763f6edf5401b2908aa4406ad82178abd6",
+    "bytes": 455591
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/deterministic/recording/states.npz",
+    "sha256": "c5dc251ead61b6fe26aa3a5d512f228fd543054af67c3952625504884a232860",
+    "bytes": 471280
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/deterministic/recording/model.mjb",
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a",
+    "bytes": 32846780
+  },
+  {
+    "path": "outputs/runs/information_choice_development_v1/gate/delay/deterministic/clearance/clearance.csv.gz",
+    "sha256": "89020db183ec430d47496b6c9358c137efc8f1ec64b375ffeb3953b37d1c1f42",
+    "bytes": 455619
+  }
+]

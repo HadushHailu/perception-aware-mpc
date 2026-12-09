@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-12-09T03:44:19.946004+00:00",
+  "robot_episodes": 240,
+  "independent_seed_pairs": 20,
+  "replacement_episodes": 0,
+  "frozen_sha256": "66797a411830cb2c0732bef63fcb95c3e96bc85fc1af47c496f662206b5909ed",
+  "analysis_sha256": "f7274cd6dd1e19e904881a5ba1365a6dd6d7754e1adf745517177dffc49a03e0",
+  "independent_audit_sha256": "3031f2513308c4d5e0e99db5ec9a634eee9e4a9a5c48e983c6a598b4d61d74b4",
+  "strict_physical_successes": 216,
+  "optimizer_rejections": 0,
+  "raw_recordings_local_only": "/home/hadush/Desktop/Diagnosing_RL_Simulator_Faults/perception_mpc/outputs/covariance_manipulation_study_v1/episodes",
+  "note": "STATUS.json retains the original collection-stage receipt. COMPLETION.json records completed analysis, audit and curation. No cases were replaced."
+}

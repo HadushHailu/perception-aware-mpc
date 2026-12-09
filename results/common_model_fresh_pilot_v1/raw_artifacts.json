@@ -1,0 +1,326 @@
+[
+  {
+    "episode": "combined/grasp_73001/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "edfad6139bfbbc47d69c1741ee2bc09bb9bdd43521f259b6562391b671572fef"
+  },
+  {
+    "episode": "combined/grasp_73001/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/deterministic/recording/states.npz",
+    "bytes": 6963604,
+    "sha256": "199c0c834deb833505941433b057cfaaac2dc3f249f9c7c76ffc5444c42ad3a5"
+  },
+  {
+    "episode": "combined/grasp_73001/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/deterministic/clearance/clearance.csv.gz",
+    "bytes": 7107815,
+    "sha256": "be8ec6606f0088712c7ce0c135e6c3c4240dbab4bfad51c4a791f876d0c01187"
+  },
+  {
+    "episode": "combined/grasp_73001/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "edfad6139bfbbc47d69c1741ee2bc09bb9bdd43521f259b6562391b671572fef"
+  },
+  {
+    "episode": "combined/grasp_73001/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/frozen_gaussian/recording/states.npz",
+    "bytes": 6954803,
+    "sha256": "4298192655484aa80f37f8d99110cd3e1468340681a7a2d6b145875892e332ff"
+  },
+  {
+    "episode": "combined/grasp_73001/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 7106981,
+    "sha256": "be543d747e48658fbc57b00fc1c74bb3848da659b0a73ea60836d7f8d214ea5a"
+  },
+  {
+    "episode": "combined/grasp_73001/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "edfad6139bfbbc47d69c1741ee2bc09bb9bdd43521f259b6562391b671572fef"
+  },
+  {
+    "episode": "combined/grasp_73001/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/joint/recording/states.npz",
+    "bytes": 6957999,
+    "sha256": "3851253059da6045d3438ff81243f54a2a9ad97b15aa7a10dcf6ee682f858f6b"
+  },
+  {
+    "episode": "combined/grasp_73001/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73001/joint/clearance/clearance.csv.gz",
+    "bytes": 7104944,
+    "sha256": "003dce9cf5bd5e19a323abafa245c70f6f0e4acc9d77355224115bc46d446012"
+  },
+  {
+    "episode": "combined/grasp_73002/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "76dc77f84291066b4bbc5e20f5c34f6b1810296bb443fb2945ef87d7901cc823"
+  },
+  {
+    "episode": "combined/grasp_73002/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/deterministic/recording/states.npz",
+    "bytes": 6886055,
+    "sha256": "4bcaf4332098eaf162f236c1668452a8b4c8c88a483d29bec204025cea60cb9f"
+  },
+  {
+    "episode": "combined/grasp_73002/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/deterministic/clearance/clearance.csv.gz",
+    "bytes": 7096605,
+    "sha256": "594ceb986bd7dd3c82bb44719cf13acf78c9bb23aa252affba2d4d9e553e00da"
+  },
+  {
+    "episode": "combined/grasp_73002/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "76dc77f84291066b4bbc5e20f5c34f6b1810296bb443fb2945ef87d7901cc823"
+  },
+  {
+    "episode": "combined/grasp_73002/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/frozen_gaussian/recording/states.npz",
+    "bytes": 6888692,
+    "sha256": "9b92116f5b67349703fbd09f10cd4193ecc3dc9a020364e2c2679ad6a3d8785a"
+  },
+  {
+    "episode": "combined/grasp_73002/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 7095654,
+    "sha256": "0a07a52be23abe3c1ae738e0bbc83326add8c26d7daf45c40905265d1c45dbbe"
+  },
+  {
+    "episode": "combined/grasp_73002/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "76dc77f84291066b4bbc5e20f5c34f6b1810296bb443fb2945ef87d7901cc823"
+  },
+  {
+    "episode": "combined/grasp_73002/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/joint/recording/states.npz",
+    "bytes": 6887478,
+    "sha256": "f05df3cefc483ef1708a532a21aefc13dc4d1849c9f6ae6724b1f44d73e43a12"
+  },
+  {
+    "episode": "combined/grasp_73002/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/combined/grasp_73002/joint/clearance/clearance.csv.gz",
+    "bytes": 7093583,
+    "sha256": "a7a00d6be1f256ba4c6bc5b067c9569e022f79403f5364e1e13f3eed3c284869"
+  },
+  {
+    "episode": "gate/combined/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/combined/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/deterministic/recording/states.npz",
+    "bytes": 470720,
+    "sha256": "7f1e9a57c27b6b1a12899f00edba8992048c0cce73a5c9bed02fd3d2a18347f2"
+  },
+  {
+    "episode": "gate/combined/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/deterministic/clearance/clearance.csv.gz",
+    "bytes": 456242,
+    "sha256": "d9906d7c27a39038c458e9803e114d06f344f5c7d26b5d2b2e8f87338ca49063"
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/frozen_gaussian/recording/states.npz",
+    "bytes": 470498,
+    "sha256": "ae6bef9331355e1c789e839d00fe005fd0d4be0197118c65283a89c67b302228"
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 456458,
+    "sha256": "241d1f70b9bf25d7b9f99365169d444036303c89de2225b0038068736084870b"
+  },
+  {
+    "episode": "gate/combined/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/combined/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/joint/recording/states.npz",
+    "bytes": 470448,
+    "sha256": "bc0f33b033609e86255942e4fa1bcd447d0007105e4f0fe8f212ab80064dc325"
+  },
+  {
+    "episode": "gate/combined/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/combined/joint/clearance/clearance.csv.gz",
+    "bytes": 456441,
+    "sha256": "e096502513b3c50b3e21c373075b72cc72f629819043470c3f4f081bcb5855d3"
+  },
+  {
+    "episode": "gate/nominal/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/nominal/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/deterministic/recording/states.npz",
+    "bytes": 469511,
+    "sha256": "d1ee7564a8843757301046ba394216ba94bee5abd13a301a3b250782460df960"
+  },
+  {
+    "episode": "gate/nominal/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/deterministic/clearance/clearance.csv.gz",
+    "bytes": 466472,
+    "sha256": "d657e2351d6dd6944ca2600bb3f79b9bfe8d3f9939d38797d1aec5f6ba3a36b5"
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/frozen_gaussian/recording/states.npz",
+    "bytes": 470032,
+    "sha256": "c17be1587b99e095380e0449ecf4c0f051f10274860953e84efc82d155fd8f55"
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 467006,
+    "sha256": "4b8ea3550770504decdef075b46f4b45b5e3ccdee70b7d658c19f039a5c5a78c"
+  },
+  {
+    "episode": "gate/nominal/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/nominal/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/joint/recording/states.npz",
+    "bytes": 469978,
+    "sha256": "b0160187242721ff51e0e3becd032a22ca88f916788f1434b13607f57a6091d1"
+  },
+  {
+    "episode": "gate/nominal/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/gate/nominal/joint/clearance/clearance.csv.gz",
+    "bytes": 466662,
+    "sha256": "8451287f90eb4484c9c2d07e333d3c14a812c36a88dec883a91ed84676e29666"
+  },
+  {
+    "episode": "nominal/grasp_73001/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "edfad6139bfbbc47d69c1741ee2bc09bb9bdd43521f259b6562391b671572fef"
+  },
+  {
+    "episode": "nominal/grasp_73001/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/deterministic/recording/states.npz",
+    "bytes": 6125455,
+    "sha256": "88397a5f6eb926d9372b4b296a0a2d514238210b195490707062264d8d50a8c1"
+  },
+  {
+    "episode": "nominal/grasp_73001/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/deterministic/clearance/clearance.csv.gz",
+    "bytes": 6307443,
+    "sha256": "f821f9a432d7760598653e28f60c13255daac11a1d352c255743a00ddcd6b100"
+  },
+  {
+    "episode": "nominal/grasp_73001/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "edfad6139bfbbc47d69c1741ee2bc09bb9bdd43521f259b6562391b671572fef"
+  },
+  {
+    "episode": "nominal/grasp_73001/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/frozen_gaussian/recording/states.npz",
+    "bytes": 6124666,
+    "sha256": "c4c26789f9f3934cc2cfe542c27a0d659080bad28af1347b0cb7fbb9007ac875"
+  },
+  {
+    "episode": "nominal/grasp_73001/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 6306888,
+    "sha256": "33697ad3b25bdae97eea8b0929e9912b34044af96217c7460f4f984b01b5ae04"
+  },
+  {
+    "episode": "nominal/grasp_73001/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "edfad6139bfbbc47d69c1741ee2bc09bb9bdd43521f259b6562391b671572fef"
+  },
+  {
+    "episode": "nominal/grasp_73001/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/joint/recording/states.npz",
+    "bytes": 6127713,
+    "sha256": "a2ae576c71dd8a70e8831dd92fb2794eac4990f52c329f95a298bbd356b36c0a"
+  },
+  {
+    "episode": "nominal/grasp_73001/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73001/joint/clearance/clearance.csv.gz",
+    "bytes": 6305067,
+    "sha256": "541b5cd99269a236d6c8e3d55f9b4329ddc992dc46e10a811acfe8faff6953ac"
+  },
+  {
+    "episode": "nominal/grasp_73002/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "76dc77f84291066b4bbc5e20f5c34f6b1810296bb443fb2945ef87d7901cc823"
+  },
+  {
+    "episode": "nominal/grasp_73002/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/deterministic/recording/states.npz",
+    "bytes": 6055988,
+    "sha256": "ef55b4c13bd430a2f872cb2a12da8ead183128c8680e1ddf9d6b996b3ab6cf74"
+  },
+  {
+    "episode": "nominal/grasp_73002/deterministic",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/deterministic/clearance/clearance.csv.gz",
+    "bytes": 6301980,
+    "sha256": "457c5cf691c1eeedbe9844648ca6cd4c1334586c646aaedaa84e2f4b677efdf9"
+  },
+  {
+    "episode": "nominal/grasp_73002/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "76dc77f84291066b4bbc5e20f5c34f6b1810296bb443fb2945ef87d7901cc823"
+  },
+  {
+    "episode": "nominal/grasp_73002/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/frozen_gaussian/recording/states.npz",
+    "bytes": 6057442,
+    "sha256": "0fc3bc399f6f49c43b1b858426c2521350dbb6654745c9de8ab5946859ffa332"
+  },
+  {
+    "episode": "nominal/grasp_73002/frozen_gaussian",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 6303578,
+    "sha256": "1179b4a71d3f1472eea3fc2edfb0f543382869ca6a884e9249d06afe96244c5e"
+  },
+  {
+    "episode": "nominal/grasp_73002/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "76dc77f84291066b4bbc5e20f5c34f6b1810296bb443fb2945ef87d7901cc823"
+  },
+  {
+    "episode": "nominal/grasp_73002/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/joint/recording/states.npz",
+    "bytes": 6055365,
+    "sha256": "b5ef953dbd2ff1da72bab1fcdf6758dca2cac520e55fa820b0b05435bee09d5a"
+  },
+  {
+    "episode": "nominal/grasp_73002/joint",
+    "path": "outputs/runs/common_model_fresh_pilot_v1/nominal/grasp_73002/joint/clearance/clearance.csv.gz",
+    "bytes": 6301798,
+    "sha256": "45b440a8906b5de0ec531c5f15c8305f873be76da71fba0176d50d6f83c228c8"
+  }
+]

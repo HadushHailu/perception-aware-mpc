@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "duplicate_paths_consolidated": 431,
+  "free_before_bytes": 20478906368,
+  "free_after_bytes": 34638307328,
+  "net_space_reclaimed_bytes": 14159400960,
+  "unique_data_deleted": false,
+  "all_original_paths_preserved": true,
+  "method": "Hard links between verified identical immutable completed-episode model files",
+  "scope": "outputs and results model.mjb files only; recordings, logs, configurations and paper unchanged"
+}

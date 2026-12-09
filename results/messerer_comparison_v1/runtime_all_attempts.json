@@ -1,0 +1,60 @@
+[
+  {
+    "method": "author_nominal",
+    "attempted_solves": 400,
+    "failed_solves": 0,
+    "mean_all_attempts_ms": 8.088865797471954,
+    "p95_all_attempts_ms": 10.42798300077265,
+    "maximum_all_attempts_ms": 13.827497998136096,
+    "deadline_misses_300ms": 0,
+    "failed_return_statuses": []
+  },
+  {
+    "method": "author_open_loop",
+    "attempted_solves": 400,
+    "failed_solves": 0,
+    "mean_all_attempts_ms": 17.31601937981395,
+    "p95_all_attempts_ms": 34.191681906304424,
+    "maximum_all_attempts_ms": 44.21795099915471,
+    "deadline_misses_300ms": 0,
+    "failed_return_statuses": []
+  },
+  {
+    "method": "author_output_feedback",
+    "attempted_solves": 389,
+    "failed_solves": 1,
+    "mean_all_attempts_ms": 852.1963610513931,
+    "p95_all_attempts_ms": 1107.8110294009093,
+    "maximum_all_attempts_ms": 26675.864935998106,
+    "deadline_misses_300ms": 388,
+    "failed_return_statuses": [
+      "Maximum_Iterations_Exceeded"
+    ]
+  },
+  {
+    "method": "of_project_spectral_xy",
+    "attempted_solves": 366,
+    "failed_solves": 3,
+    "mean_all_attempts_ms": 1305.0814657459748,
+    "p95_all_attempts_ms": 1470.2588827512955,
+    "maximum_all_attempts_ms": 28099.61801100144,
+    "deadline_misses_300ms": 366,
+    "failed_return_statuses": [
+      "Maximum_Iterations_Exceeded",
+      "Maximum_Iterations_Exceeded",
+      "Maximum_Iterations_Exceeded"
+    ]
+  },
+  {
+    "method": "of_project_directional",
+    "attempted_solves": 382,
+    "failed_solves": 1,
+    "mean_all_attempts_ms": 820.6377599868307,
+    "p95_all_attempts_ms": 1099.2606052488554,
+    "maximum_all_attempts_ms": 17997.820974997012,
+    "deadline_misses_300ms": 381,
+    "failed_return_statuses": [
+      "Infeasible_Problem_Detected"
+    ]
+  }
+]

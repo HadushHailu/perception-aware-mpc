@@ -1,0 +1,81 @@
+{
+  "study_id": "patil_directional_audit_v1",
+  "frozen_before_execution": true,
+  "base_configuration": "configs/patil_2014_reconstruction_v1.json",
+  "source_and_input_sha256": {
+    "configs/patil_2014_reconstruction_v1.json": "45476daf52ab91c8c0b28b7983d79ee319a4cc85ace8e2c7423f4418f6e9ce14",
+    "perception_mpc/analysis/audit_patil_directional.py": "a4868186c7bbb0939e6874af498c5cee28712a43c96dee64ba12999e2904da29",
+    "perception_mpc/analysis/audit_patil_nonsmooth.py": "bd001321af550f224d446b3d815c6ea593eaede11382d92967dea4e4bd2e06a1",
+    "perception_mpc/benchmarks/patil_belief.py": "1970cfb42da0b5b9ae105b3b3d3affe637fe45e655021cf03e6afd5ef553fa0b",
+    "perception_mpc/benchmarks/patil_geometry.py": "642eb1a9aee20809d003100cf3d507d87502d1a0bdcffb5f36900834099e5c94",
+    "perception_mpc/benchmarks/patil_mpc.py": "bc839d3eebaf5099827a1e8623c44b1eaeab8acf254c2c41978b29925abe8478",
+    "perception_mpc/benchmarks/patil_nonsmooth.py": "cd8a3c034b12e07af4f525c5e1571bf620d731c5489ba372a3d14eda746bbca8",
+    "perception_mpc/benchmarks/patil_qp_certificate.py": "74972b6516e5d43d4defe5eddb3b92213991a0d57ba9c2618940ba2371e16a2f",
+    "perception_mpc/experiments/validate_patil_reconstruction.py": "ef898a3e763eaca8fcbbb7b250aec234157a9b29f5cb5f3265dab133d7dabfa5",
+    "results/patil_closed_loop_validation_v3/fixed_camera/step_00.json": "5c258fd024e4b055c61088fa7e0d9e4e92cedc48725198e8ebee1b4b40227284",
+    "results/patil_closed_loop_validation_v3/rotating_camera/step_00.json": "fa82696310674470b453e95fcf14ffe169642c322691af587bccdbbbc3ec42ca"
+  },
+  "cases": [
+    {
+      "id": "fixed_camera",
+      "rotating_camera": false,
+      "saved_record": "results/patil_closed_loop_validation_v3/fixed_camera/step_00.json"
+    },
+    {
+      "id": "rotating_camera",
+      "rotating_camera": true,
+      "saved_record": "results/patil_closed_loop_validation_v3/rotating_camera/step_00.json"
+    }
+  ],
+  "saved_iteration_indices": [
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "probe_fractions": [
+    1.0,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625,
+    0.0078125,
+    0.00390625,
+    0.001953125,
+    0.0009765625,
+    0.00048828125,
+    0.000244140625,
+    0.0001220703125,
+    6.103515625e-05,
+    3.0517578125e-05,
+    1.52587890625e-05,
+    7.62939453125e-06,
+    3.814697265625e-06,
+    1.9073486328125e-06,
+    9.5367431640625e-07,
+    4.76837158203125e-07,
+    2.384185791015625e-07,
+    1.1920928955078125e-07,
+    5.960464477539063e-08,
+    -1.52587890625e-05,
+    -9.5367431640625e-07,
+    -5.960464477539063e-08
+  ],
+  "distance_sensitivity_difference_steps_m": [
+    1e-05,
+    1e-06,
+    1e-07
+  ],
+  "maximum_production_rollouts": 300,
+  "maximum_independent_information_rollouts": 300,
+  "maximum_distance_sensitivity_rollouts": 144,
+  "maximum_wall_s": 120.0,
+  "maximum_optimizer_calls": 0,
+  "maximum_new_robot_episodes": 0,
+  "maximum_robot_commands": 0,
+  "controller_or_parameter_changes": false,
+  "source_review": "primary_ICRA_paper_and_appendix_Algorithm_1_Eqs_3_4_5_checked_separately_no_author_code_claim"
+}

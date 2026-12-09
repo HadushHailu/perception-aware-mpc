@@ -1,0 +1,53 @@
+{
+  "cases": 480,
+  "group_sizes": {
+    "passage/nominal": 60,
+    "passage/noise_only": 60,
+    "passage/outage_only": 60,
+    "passage/combined": 60,
+    "precision/nominal": 60,
+    "precision/combined": 60,
+    "stack/nominal": 60,
+    "stack/combined": 60
+  },
+  "failed_cases_retained": 76,
+  "early_stops_retained": 8,
+  "maximum_fk_error_m": 3.3306690738754696e-16,
+  "plot_sampling": "Every tenth recorded sample plus phase boundaries and final state; full recorded arrays retained in trajectories.npz",
+  "new_simulations": 0,
+  "new_optimizer_runs": 0,
+  "full_view_bounds_mm": {
+    "x": [
+      235,
+      590
+    ],
+    "y": [
+      -235,
+      380
+    ]
+  },
+  "native_xy_bounds_mm": {
+    "payload": [
+      [
+        344.85969956,
+        -196.42155642
+      ],
+      [
+        417.68815911,
+        356.18693348
+      ]
+    ],
+    "grasp_site": [
+      [
+        312.22445266,
+        -211.00998868
+      ],
+      [
+        405.75821179,
+        260.67948463
+      ]
+    ]
+  },
+  "full_view_contains_all_native_positions": true,
+  "figures_visually_inspected": true
+}

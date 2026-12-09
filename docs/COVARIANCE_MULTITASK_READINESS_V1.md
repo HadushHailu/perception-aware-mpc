@@ -1,0 +1,7 @@
+# Fresh-seed nominal readiness screen v1
+
+Freeze before execution. Run three fresh paired seeds on passage, precision and stacking, using both fixed and adaptive covariance: exactly 18 nominal episodes. Grasp seeds 791000000–791000002; sensor seeds 791000100–791000102. These are development seeds and must never enter independent evaluation. Geometry, controller, thresholds and references are copied from the completed setup; do not tune them. Rotate method order by pair and task index. Retain every scientific failure and complete all declared cases; stop only on execution/integrity failure or insufficient storage. No seed replacement or retries.
+
+Each task-method cell must pass all three cases: completed placement, no optimizer rejection, no forbidden penetration under independent full-physics geometry audit, and for stacking supported stability at every sample of the final second. Require reconstruction and one-step physics replay to pass. This is a small engineering admission screen, not evidence of high nominal success probability. A single scientific failure closes the automated full-study launch gate but does not erase other cases or imply the method is generally invalid.
+
+The main experiment protocol and sample size are saved separately. Do not start it if this screen fails; report the observed failure modes and avoid silently weakening tolerances or removing tasks. Preserve raw recordings and provenance. No new fault conditions are run during this screen. Keep an 8 GB free-space reserve.

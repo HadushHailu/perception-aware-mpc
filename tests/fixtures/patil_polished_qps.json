@@ -1,0 +1,24 @@
+{
+  "kind": "captured_legacy_rejected_convex_QPs_with_full_polished_primal_dual_vectors",
+  "contains_hidden_truth": false,
+  "new_robot_episodes": 0,
+  "fixtures": [
+    {
+      "fixture": "tests/fixtures/patil_fixed_polished_qp.npz",
+      "sha256": "a28486b5b5628b8e96401271fdc1ccfae49bfe2d7ac463b923817d6008021182",
+      "capture_origin": "outputs/runs/patil_qp_capture_v1/fixed_camera/failed_qp.npz",
+      "original_slsqp_success": false,
+      "original_slsqp_status_code": 8,
+      "independent_audit": "outputs/runs/patil_qp_capture_v1/fixed_camera/independent_audit.json"
+    },
+    {
+      "fixture": "tests/fixtures/patil_rotating_polished_qp.npz",
+      "sha256": "9fd10a7eb3a9f780684cf2fd3ae37cc6c599ca51bbcbe1cb3aced77cce3cdff3",
+      "capture_origin": "outputs/runs/patil_qp_capture_v1/rotating_camera/failed_qp.npz",
+      "original_slsqp_success": false,
+      "original_slsqp_status_code": 8,
+      "independent_audit": "outputs/runs/patil_qp_capture_v1/rotating_camera/independent_audit.json"
+    }
+  ],
+  "bounds": "NPZ retains IEEE infinite absent bounds; nonnegative multipliers ordered linear/lower/upper"
+}

@@ -1,0 +1,16 @@
+{
+  "study_id": "covariance_multitask_readiness_v1",
+  "source_setup": "outputs/covariance_multitask_setup_v1",
+  "tasks": ["passage", "precision", "stack"],
+  "methods": ["G-F", "G-A"],
+  "seed_pairs": 3,
+  "grasp_seed_base": 791000000,
+  "sensor_seed_base": 791000100,
+  "maximum_robot_episodes": 18,
+  "required_successes_per_task_method": 3,
+  "minimum_free_reserve_bytes": 8000000000,
+  "estimated_bytes_per_case": 85000000,
+  "retry_or_replace_seed": false,
+  "stop_on_scientific_failure": false,
+  "stop_on_execution_or_integrity_failure": true
+}

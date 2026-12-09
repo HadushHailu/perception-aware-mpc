@@ -1,0 +1,18 @@
+{
+  "study_id": "covariance_multitask_setup_v1",
+  "base_frozen": "outputs/covariance_payload_evaluation_run_v1/frozen.json",
+  "tasks": ["passage", "precision", "stack"],
+  "nominal_case_order": [["precision", "G-F"], ["precision", "G-A"], ["stack", "G-F"], ["stack", "G-A"]],
+  "maximum_robot_episodes": 4,
+  "grasp_seed": 790000000,
+  "sensor_seed": 790000100,
+  "minimum_reference_clearance_m": 0.003,
+  "precision_target_size_xy_m": [0.152, 0.062],
+  "precision_tolerance_xy_m": 0.005,
+  "support_size_m": [0.18, 0.12, 0.06],
+  "support_mass_kg": 0.4,
+  "new_task_noise_interval_s": [6.0, 10.5],
+  "new_task_outage_interval_s": [7.2, 8.0],
+  "comparison_batch_enabled": false,
+  "retry_or_replace_seed": false
+}

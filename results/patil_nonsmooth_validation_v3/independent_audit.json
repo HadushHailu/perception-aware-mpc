@@ -1,0 +1,114 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "accepted_status": true,
+    "nonempty_verified_stage_certificates": true,
+    "every_optimized_stage_converged": true,
+    "independent_forecast_covariance": true,
+    "independent_objective": true,
+    "independent_constraints": true,
+    "independent_mean_dynamics": true,
+    "homotopy_binary_agreement": true,
+    "outer_iteration_limits": true,
+    "planning_wall_limit": true
+  },
+  "stage_certificates": [
+    {
+      "passed": true,
+      "checks": {
+        "convex_weights": true,
+        "normal_multipliers_nonnegative": true,
+        "physical_active_rows": true,
+        "stationarity_residual": true,
+        "residual_record_matches": true,
+        "feasible": true,
+        "final_sampling_radius": true,
+        "samples_within_recorded_neighborhood": true,
+        "small_model_step": true
+      },
+      "residual_inf": 3.837040448582442e-06,
+      "convex_weight_error": 5.551115123125783e-16,
+      "sample_distance_inf_rad": 1.0000000005838672e-07,
+      "alpha": 1.0
+    },
+    {
+      "passed": true,
+      "checks": {
+        "convex_weights": true,
+        "normal_multipliers_nonnegative": true,
+        "physical_active_rows": true,
+        "stationarity_residual": true,
+        "residual_record_matches": true,
+        "feasible": true,
+        "final_sampling_radius": true,
+        "samples_within_recorded_neighborhood": true,
+        "small_model_step": true
+      },
+      "residual_inf": 4.486922775952598e-06,
+      "convex_weight_error": 4.440892098500626e-16,
+      "sample_distance_inf_rad": 1.0000000028043132e-07,
+      "alpha": 3.0
+    },
+    {
+      "passed": true,
+      "checks": {
+        "convex_weights": true,
+        "normal_multipliers_nonnegative": true,
+        "physical_active_rows": true,
+        "stationarity_residual": true,
+        "residual_record_matches": true,
+        "feasible": true,
+        "final_sampling_radius": true,
+        "samples_within_recorded_neighborhood": true,
+        "small_model_step": true
+      },
+      "residual_inf": 6.312561200100784e-06,
+      "convex_weight_error": 0.0,
+      "sample_distance_inf_rad": 1.0000000005838672e-07,
+      "alpha": 9.0
+    },
+    {
+      "passed": true,
+      "checks": {
+        "convex_weights": true,
+        "normal_multipliers_nonnegative": true,
+        "physical_active_rows": true,
+        "stationarity_residual": true,
+        "residual_record_matches": true,
+        "feasible": true,
+        "final_sampling_radius": true,
+        "samples_within_recorded_neighborhood": true,
+        "small_model_step": true
+      },
+      "residual_inf": 7.967538467198998e-06,
+      "convex_weight_error": 2.220446049250313e-16,
+      "sample_distance_inf_rad": 1.0000000005838672e-07,
+      "alpha": 27.0
+    },
+    {
+      "passed": true,
+      "checks": {
+        "convex_weights": true,
+        "normal_multipliers_nonnegative": true,
+        "physical_active_rows": true,
+        "stationarity_residual": true,
+        "residual_record_matches": true,
+        "feasible": true,
+        "final_sampling_radius": true,
+        "samples_within_recorded_neighborhood": true,
+        "small_model_step": true
+      },
+      "residual_inf": 9.763094468196159e-06,
+      "convex_weight_error": 0.0,
+      "sample_distance_inf_rad": 4.440892098500626e-16,
+      "alpha": 81.0
+    }
+  ],
+  "covariance_max_error": 5.421010862427522e-20,
+  "objective_error": 5.551115123125783e-17,
+  "constraint_max_error": 8.881784197001252e-16,
+  "mean_dynamics_max_error": 4.440892098500626e-16,
+  "binary_agreement_max_error": 0.003537312477814218,
+  "new_optimizer_or_plant_calls": 0,
+  "scope": "finite_sampled_local_model_certificates_not_exact_Clarke_optimality"
+}

@@ -1,0 +1,17 @@
+{
+  "STATUS.json": "c62a585cf293f1e5f6021c7b69582786f410ed200aa249322eab9b5bb2a51025",
+  "archive_and_geometry_audit.py": "77d28a77a05d10b8520b688d39add0fac35086030885d19dfe7f39e9cbfca288",
+  "combined/minimum_trace.json": "66e28ea8c24898db4143d6611c8396959a7987071cede8b1c1bb39ff14affb9e",
+  "combined/summary.json": "89b592556bdb6f3fee08ac3193fc9b8549d32f4043b7f03e923ea56136f24d2d",
+  "final_focused_tests.txt": "f45d73dc68084ab129438b2168012faf4e239565f463bd5f23e99af1b1a621ef",
+  "full_suite_before_log_compression.txt": "39ad85c3d0139feacf179ed0d3776b237addfd947485d8993b7a6e3c4bd77238",
+  "geometry_audit.json": "dc755e23d6ccd6d2807b2749f7e6e13e6625d555c10580d6f68af5a8664bf042",
+  "nominal/minimum_trace.json": "ddaace0a7bfff78ebd5c4a554dfa90cdc471f4484edfaf7b3c8e44eaf667b936",
+  "nominal/summary.json": "55cb744c60659077da4081382488b02e1804859ba95cdeb579cc6d37a983140b",
+  "raw_artifacts.json": "d80f63ddabbf62d256b7e047b2929a19275b0db007bbd081c674a900bc66411e",
+  "source_snapshot/docs/WHOLE_ARM_CLEARANCE.md": "4d817fb2109a6ea5e78a0b04cd0e3a64798f9b6cf45f88ef5adf4acc08e2c770",
+  "source_snapshot/perception_mpc/analysis/episode_score.py": "7999448ea14258346c1f9212bf945f4ae5db41a203b69b23117b5bad1b5bb85d",
+  "source_snapshot/perception_mpc/analysis/whole_arm_clearance.py": "0e4ef6f8a4bf2625728b8829e5c357645980472bb3e8a38d66aebf12bb692d01",
+  "source_snapshot/perception_mpc/simulation/experiment.py": "6d2d216f49ceab66d9bd9feb2606c00d0309e3e7b4b6ee023394cf36d9983a9b",
+  "source_snapshot/tests/test_whole_arm_clearance.py": "f8806280cb48ddc5f5810646da176fe8ea8c7f048145ae0172e9fcb8a8045e98"
+}

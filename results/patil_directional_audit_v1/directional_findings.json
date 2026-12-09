@@ -1,0 +1,406 @@
+{
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "saved_iteration": 39,
+      "covariance_sensitivity_maximum_error": 7.105274701935116e-09,
+      "tiny_fraction": 1.52587890625e-05,
+      "tiny_objective_directional_quotient": -2.5494256988167763e-05,
+      "sampled_model_directional_slope": -2.5494467113451716e-05,
+      "tiny_directional_relative_error": 8.24199552860309e-06,
+      "first_unrepresented_feature_fraction_on_grid": 6.103515625e-05,
+      "first_unrepresented_future_pose_indices": [
+        5
+      ],
+      "crossing_actual_merit_reduction": -4.1142600437638066e-10,
+      "crossing_model_merit_reduction": 1.5560112966357658e-09,
+      "sampling_radius_rad": 1e-07,
+      "crossing_max_pose_displacement_rad": 4.923349490157096e-07,
+      "crossing_first_missing_pose_displacement_rad": 4.222377010995918e-07,
+      "accepted_fraction": 3.0517578125e-05,
+      "trust_radius_last_four_iterations": [
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125
+      ],
+      "feature_events": [
+        {
+          "fraction": 5.960464477539063e-08,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 1.1920928955078125e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 2.384185791015625e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 4.76837158203125e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 9.5367431640625e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 1.9073486328125e-06,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 3.814697265625e-06,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 7.62939453125e-06,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 1.52587890625e-05,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 3.0517578125e-05,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 6.103515625e-05,
+          "unrepresented_future_pose_indices": [
+            5
+          ]
+        },
+        {
+          "fraction": 0.0001220703125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.000244140625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.00048828125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.0009765625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.001953125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.00390625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.0078125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.015625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.03125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.0625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "unrepresented_future_pose_indices": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "ray_membership_mismatches": 0,
+      "ray_checked_trial_poses": 1680,
+      "base_covariance_sensitivity_holds_geometry_fixed": true
+    },
+    {
+      "case_id": "rotating_camera",
+      "saved_iteration": 39,
+      "covariance_sensitivity_maximum_error": 7.083431841081733e-09,
+      "tiny_fraction": 1.52587890625e-05,
+      "tiny_objective_directional_quotient": -2.549419878050685e-05,
+      "sampled_model_directional_slope": -2.549446630862848e-05,
+      "tiny_directional_relative_error": 1.0493576072255448e-05,
+      "first_unrepresented_feature_fraction_on_grid": 6.103515625e-05,
+      "first_unrepresented_future_pose_indices": [
+        5
+      ],
+      "crossing_actual_merit_reduction": -4.1479397694388354e-10,
+      "crossing_model_merit_reduction": 1.5560112475146753e-09,
+      "sampling_radius_rad": 1e-07,
+      "crossing_max_pose_displacement_rad": 4.923349468420076e-07,
+      "crossing_first_missing_pose_displacement_rad": 4.2223770689914923e-07,
+      "accepted_fraction": 3.0517578125e-05,
+      "trust_radius_last_four_iterations": [
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125
+      ],
+      "feature_events": [
+        {
+          "fraction": 5.960464477539063e-08,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 1.1920928955078125e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 2.384185791015625e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 4.76837158203125e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 9.5367431640625e-07,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 1.9073486328125e-06,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 3.814697265625e-06,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 7.62939453125e-06,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 1.52587890625e-05,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 3.0517578125e-05,
+          "unrepresented_future_pose_indices": []
+        },
+        {
+          "fraction": 6.103515625e-05,
+          "unrepresented_future_pose_indices": [
+            5
+          ]
+        },
+        {
+          "fraction": 0.0001220703125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.000244140625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.00048828125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.0009765625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.001953125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.00390625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.0078125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.015625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "fraction": 0.03125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.0625,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.125,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "unrepresented_future_pose_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "unrepresented_future_pose_indices": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "ray_membership_mismatches": 0,
+      "ray_checked_trial_poses": 1680,
+      "base_covariance_sensitivity_holds_geometry_fixed": true
+    }
+  ],
+  "checks": {
+    "independent_forecast_values_match": true,
+    "stored_line_search_reproduced": true,
+    "covariance_sensitivities_match": true,
+    "tiny_directional_slopes_match": true,
+    "first_sampled_missing_feature_crossing_is_model_uphill_disagreement": true,
+    "ray_membership_matches": true
+  },
+  "all_replay_and_mechanism_checks_passed": true,
+  "scope": "observed_saved_trace_mechanism_not_an_independent_optimizer_or_author_reproduction",
+  "new_optimizer_or_plant_calls": 0,
+  "inference": "The finite sampled model extrapolates across nearby unrepresented visibility features. Backtracking restores agreement only at tiny fractions; accepted fractions do not shrink the next trust radius under the current policy. These traces explain slow progress without establishing a globally sufficient repair or excluding other geometry defects."
+}

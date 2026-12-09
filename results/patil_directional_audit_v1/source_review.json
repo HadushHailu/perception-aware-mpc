@@ -1,0 +1,22 @@
+{
+  "reviewed_at": "2026-12-08T23:37:54.749498+00:00",
+  "primary_paper": "https://rll.berkeley.edu/~sachin/papers/Patil-ICRA2014.pdf",
+  "primary_locators": [
+    "Sections III-IV, equations 3-5",
+    "Section V, Algorithm 1"
+  ],
+  "appendix": "https://rll.berkeley.edu/beliefopt/ICRA2014_appendix.pdf",
+  "nearby_project": "https://rll.berkeley.edu/beliefopt/",
+  "nearby_repository": "https://github.com/gkahn13/bsp",
+  "artifact_access_limits": [
+    "planar directory unavailable",
+    "arm directory unavailable",
+    "recursive tree API unavailable"
+  ],
+  "exact_ICRA_code_revision_license_or_native_parameters_recovered": false,
+  "absence_of_relevant_code_in_repository_proven": false,
+  "author_contacted": false,
+  "source_documents_archived_or_hashed": false,
+  "independent_nonlinear_optimizer_solution_obtained": false,
+  "scope": "source_map_recheck_and_bounded_saved_direction_value_audit"
+}

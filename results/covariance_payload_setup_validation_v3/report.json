@@ -1,0 +1,195 @@
+{
+  "status": "numerical_or_nominal_gate_failed",
+  "robot_episodes_started": 1,
+  "robot_episodes_completed": 1,
+  "maximum_robot_episodes": 3,
+  "optimizer_probe_limit": 2,
+  "fresh_evaluation_allowed": false,
+  "runs": [
+    {
+      "condition": "S0",
+      "pipeline": "G-F",
+      "engineering_only": true,
+      "strict_physical_success": true,
+      "legacy_physical_success": true,
+      "completed": true,
+      "placed": true,
+      "valid_passage": true,
+      "placement_error_xy_mm": 4.569199920299718,
+      "duration_s": 14.000000000001345,
+      "minimum_forbidden_clearance_mm": 11.871162515209033,
+      "optimizer_calls": 140,
+      "optimizer_rejections": 0,
+      "optimizer_timing": {
+        "count": 140,
+        "mean_ms": 88.91955577803726,
+        "median_ms": 54.872321503353305,
+        "p95_ms": 220.40894334277252,
+        "p99_ms": 248.99597743584297,
+        "max_ms": 308.09596499602776
+      },
+      "update_timing": {
+        "count": 140,
+        "mean_ms": 89.24746863610511,
+        "median_ms": 55.186452002089936,
+        "p95_ms": 220.71515175921374,
+        "p99_ms": 249.29309294675465,
+        "max_ms": 308.3979939983692
+      },
+      "offline_compute_budget_success": false,
+      "observation_hold_updates": 0,
+      "failure_reasons": [],
+      "termination_reason": null,
+      "fault_exposure": {
+        "delivered_frames": 280,
+        "empty_delivery_updates": 0,
+        "maximum_delivered_age_s": 0.0,
+        "last_arrival_time_s": 13.9,
+        "noise": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        },
+        "dropout": {
+          "schedule_active": false,
+          "arrival_window_completed": null,
+          "frames_delivered_from_capture_window": null
+        }
+      },
+      "availability": {
+        "scheduled_missing_frames": 0,
+        "natural_fov_missing_frames": 0
+      },
+      "held_calibration": {
+        "baseline": {
+          "updates": 30,
+          "first_time_s": 1.0,
+          "last_time_s": 3.9000000000000004,
+          "coverage": {
+            "0.5": 0.9,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.0851583251613075,
+          "mean_nees": 0.9444239833290656,
+          "mean_95_volume_mm3": 129.768619513737
+        },
+        "noise": {
+          "updates": 30,
+          "first_time_s": 4.0,
+          "last_time_s": 6.9,
+          "coverage": {
+            "0.5": 0.9666666666666667,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.195506274394129,
+          "mean_nees": 1.1553429852442243,
+          "mean_95_volume_mm3": 125.95965381153655
+        },
+        "outage": {
+          "updates": 12,
+          "first_time_s": 5.0,
+          "last_time_s": 6.1000000000000005,
+          "coverage": {
+            "0.5": 0.9166666666666666,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.3636864579316892,
+          "mean_nees": 1.5019073061107557,
+          "mean_95_volume_mm3": 126.08964486466455
+        },
+        "recovery": {
+          "updates": 15,
+          "first_time_s": 7.0,
+          "last_time_s": 8.4,
+          "coverage": {
+            "0.5": 0.8,
+            "0.8": 1.0,
+            "0.9": 1.0,
+            "0.95": 1.0,
+            "0.99": 1.0
+          },
+          "rmse_mm": 1.4129202522160675,
+          "mean_nees": 1.6000904616192566,
+          "mean_95_volume_mm3": 127.60996383678234
+        }
+      },
+      "constraint_activity": {
+        "object_obstacle": {
+          "values": 840,
+          "minimum_m": 3.3528277992508904e-09,
+          "active_values": 6
+        },
+        "hand_obstacle": {
+          "values": 840,
+          "minimum_m": -6.40923078498723e-13,
+          "active_values": 24
+        },
+        "table": {
+          "values": 420,
+          "minimum_m": 1.8809996962798614e-12,
+          "active_values": 15
+        },
+        "ceiling": {
+          "values": 420,
+          "minimum_m": 0.01909953356833549,
+          "active_values": 0
+        }
+      },
+      "maximum_recorded_margin_mm": 8.526426939038393,
+      "audit": {
+        "passed": true,
+        "replay": {
+          "passed": true,
+          "samples": 7141,
+          "physics_transitions": 7000,
+          "maximum_body_position_error_m": 0.0,
+          "maximum_body_quaternion_error": 0.0,
+          "maximum_contact_distance_error_m": 0.0,
+          "maximum_integration_state_error": 0.0,
+          "maximum_command_boundary_physics_error": 0.0,
+          "scope": "State reconstruction and one-step physics replay, not a controller/perception rerun",
+          "source_recording_sha256": "a51b002e61ad5c978a277c5af14774bd8029fc3e3965a1629d925f3d9454def8"
+        },
+        "minimum_position_covariance_eigenvalue": 1.2110292520680275e-06,
+        "maximum_standard_noise_draw_error": 2.8976820942716586e-14,
+        "maximum_camera_extrinsic_error_m": 0.0,
+        "updates": 140,
+        "belief_records": 140,
+        "prediction_records": 90,
+        "optimizer_records": 140
+      },
+      "scope": "One retired seed; held world-position covariance includes encoder floor; descriptive coverage only",
+      "setup_diagnostics": {
+        "active_obstacle_planning_updates": 4,
+        "active_times_s": [
+          4.4,
+          4.5,
+          4.6000000000000005,
+          4.7
+        ],
+        "noisy_observation_updates_before_entry": 0,
+        "noisy_observation_updates_overlapping_passage": [],
+        "outage_onset": null,
+        "fault_overlap_passed": true
+      },
+      "nominal_gate_passed": false
+    }
+  ],
+  "finished_at_utc": "2026-12-09T04:22:01.316631+00:00",
+  "source_integrity_verified": true,
+  "prior_archive_integrity": {
+    "passed": true,
+    "files": 2537,
+    "inventory_sha256": "9de1934cd6910778cd1fcb8bdf3b9661bdc336ecb83b9c6ec500382243c6505d"
+  },
+  "additional_fresh_evaluation_episodes": 0
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "episode": "delay/grasp_74001/deterministic",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "44e4404985f9ad3a30cf9f1d03269eb0c9cc6dc954b76f4605f30410c035afe4"
+  },
+  {
+    "episode": "delay/grasp_74001/deterministic",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/deterministic/recording/states.npz",
+    "bytes": 6356665,
+    "sha256": "8c065632be85cb6a73f50f74b97207f48a9115e3ae06e93e160d17c13ae34c1a"
+  },
+  {
+    "episode": "delay/grasp_74001/deterministic",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/deterministic/clearance/clearance.csv.gz",
+    "bytes": 6539906,
+    "sha256": "faac8416b0fe9089426b0ae125c2221d2c5ec000c62266d09e509c94563f8536"
+  },
+  {
+    "episode": "delay/grasp_74001/frozen_gaussian",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "44e4404985f9ad3a30cf9f1d03269eb0c9cc6dc954b76f4605f30410c035afe4"
+  },
+  {
+    "episode": "delay/grasp_74001/frozen_gaussian",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/frozen_gaussian/recording/states.npz",
+    "bytes": 6354266,
+    "sha256": "2548fee000aaa2065e04d21c77fd05cb409d5d568a492ff76cc0b3ee9c9c9dd8"
+  },
+  {
+    "episode": "delay/grasp_74001/frozen_gaussian",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 6544292,
+    "sha256": "8cf2275838481c0b0d3a2389abc2d6f0f741c7428d8d2c02bec1817435fac28c"
+  },
+  {
+    "episode": "delay/grasp_74001/joint",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "44e4404985f9ad3a30cf9f1d03269eb0c9cc6dc954b76f4605f30410c035afe4"
+  },
+  {
+    "episode": "delay/grasp_74001/joint",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/joint/recording/states.npz",
+    "bytes": 1500358,
+    "sha256": "3bdaf5d06de246ee7cbd3bf0dee985d9fd01c4332124b78d687e3d128a107951"
+  },
+  {
+    "episode": "delay/grasp_74001/joint",
+    "path": "outputs/runs/information_choice_development_v2/delay/grasp_74001/joint/clearance/clearance.csv.gz",
+    "bytes": 1473793,
+    "sha256": "a96187fa21c0e2627bdb13b65d760680c7722f73256c2afc2d1fbd4ef97b7a75"
+  },
+  {
+    "episode": "gate/delay/deterministic",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/deterministic/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/delay/deterministic",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/deterministic/recording/states.npz",
+    "bytes": 471280,
+    "sha256": "c5dc251ead61b6fe26aa3a5d512f228fd543054af67c3952625504884a232860"
+  },
+  {
+    "episode": "gate/delay/deterministic",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/deterministic/clearance/clearance.csv.gz",
+    "bytes": 455619,
+    "sha256": "2cb3106e0b69b0beb6972aa6810da550dba4d220f027e6d039a0129f92368058"
+  },
+  {
+    "episode": "gate/delay/frozen_gaussian",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/frozen_gaussian/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/delay/frozen_gaussian",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/frozen_gaussian/recording/states.npz",
+    "bytes": 470128,
+    "sha256": "b20aebcc8ebf0ece9821adf00ff74469f85617816eed56953be3831b0c537ca0"
+  },
+  {
+    "episode": "gate/delay/frozen_gaussian",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/frozen_gaussian/clearance/clearance.csv.gz",
+    "bytes": 455591,
+    "sha256": "44d90defb980240a23a6e3b69f4755ac43f2399dc2566c663c7d35072eba6a06"
+  },
+  {
+    "episode": "gate/delay/joint",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/joint/recording/model.mjb",
+    "bytes": 32846780,
+    "sha256": "81a9eb967c8f5380572ec421ccc13a0789e84009e9aeb9810cb7e08453a9468a"
+  },
+  {
+    "episode": "gate/delay/joint",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/joint/recording/states.npz",
+    "bytes": 470216,
+    "sha256": "472ab52d94d6e129bb2da5b7b0226ebb61d5f0c473ed832f63aba27734d3b0d0"
+  },
+  {
+    "episode": "gate/delay/joint",
+    "path": "outputs/runs/information_choice_development_v2/gate/delay/joint/clearance/clearance.csv.gz",
+    "bytes": 455712,
+    "sha256": "2bb080f7e5eed7d4396a7a5280788cef187bfe0ff33f3aaa1941593a96b1e143"
+  }
+]

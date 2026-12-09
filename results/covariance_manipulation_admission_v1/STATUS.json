@@ -1,0 +1,19 @@
+{
+  "status": "admission_passed",
+  "maximum_robot_episodes": 12,
+  "fresh_evaluation_started": false,
+  "solver_or_geometry_changes": 0,
+  "estimator_parameter_searches": 0,
+  "finished_at_utc": "2026-12-09T02:12:14.700112+00:00",
+  "wall_s": 152.0815089069947,
+  "robot_episodes_started": 12,
+  "robot_episodes_completed": 12,
+  "cases_not_started": 0,
+  "prior_estimator_integrity": {
+    "passed": true,
+    "checked_artifacts": 489,
+    "frozen_sha256": "43e1ab074bc469c98f61def3fb8cfdd799cf3a675499d4d32ffb7dec52c8a326",
+    "artifact_inventory_sha256": "caf5198c2d7953e28340ff166ae6932868eaae455851e61109ec4bf0f1165b03"
+  },
+  "frozen_input_integrity_verified": true
+}

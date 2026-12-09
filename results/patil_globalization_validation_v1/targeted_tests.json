@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-08T23:48:40.379558+00:00",
+  "command": [
+    "/home/hadush/Desktop/Diagnosing_RL_Simulator_Faults/perception_mpc/.venv-franka-benchmark/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_patil_belief",
+    "tests.test_patil_reconstruction",
+    "tests.test_patil_closed_loop_audit",
+    "tests.test_patil_closed_loop_freeze",
+    "tests.test_patil_nondetection",
+    "tests.test_patil_solver_safeguards",
+    "tests.test_patil_nonsmooth",
+    "tests.test_patil_nonsmooth_audit",
+    "tests.test_patil_qp_certificate",
+    "tests.test_patil_globalization",
+    "-q"
+  ],
+  "returncode": 0,
+  "wall_s": 1.39676786599739,
+  "tests_run": 76,
+  "passed": true
+}

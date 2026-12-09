@@ -1,0 +1,15 @@
+{
+  "classification": "bounded_development_diagnostics_not_performance_or_exact_author_reproduction",
+  "new_robot_episodes": 0,
+  "new_robot_commands": 0,
+  "new_saved_problem_optimizer_replays": 1,
+  "new_scripted_sensor_conditions": 2,
+  "closed_loop_informative_nondetection_coverage_established": false,
+  "core_controller_and_base_settings_changed": false,
+  "comparator_admitted": false,
+  "diagnostic_report": "diagnostic_summary.json",
+  "trust_region_audit": "trust_region_audit.json",
+  "sensor_report": "sensor/sensor_mechanism.json",
+  "tests": "targeted_tests.json",
+  "plot": "diagnostic_and_sensing.png"
+}

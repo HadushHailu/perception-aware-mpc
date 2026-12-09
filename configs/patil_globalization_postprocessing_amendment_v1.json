@@ -1,0 +1,24 @@
+{
+  "study_id": "patil_globalization_postprocessing_amendment_v1",
+  "timestamp_utc": "2026-12-08T23:50:55.178903+00:00",
+  "original_protocol_sha256": "f2fbfcfe72bed56ebf46ab2ed4018efbc229f56149c74384982491b9fe583207",
+  "reason": "Audit expected numeric residual but the failed branch-simplex gate correctly supplied None; reporting crashed after preserving the first solver result.",
+  "completed_saved_stage_solves": 1,
+  "remaining_scheduled_saved_stage_solves": 1,
+  "completed_case_must_not_be_rerun": true,
+  "numerical_controller_settings_or_acceptance_policy_changed": false,
+  "changes": "Report absent residual as failed; read completed result and perform only the unattempted rotating-camera stage.",
+  "completed_stage_sha256": {
+    "fixed_camera/stage.json": "0085ba7ffe4c232e1928cd335a7eb0813a914b3d354c51ae0a7a4c71d7c0d0c7",
+    "fixed_camera/input.json": "9381e5f831ba7a1a7c22f7e14432eb98e10968c8f9f31cd71b443e205fc68124"
+  },
+  "postprocessing_source_sha256": {
+    "perception_mpc/analysis/audit_patil_nonsmooth.py": "4e18f4e7ec614fb3d3c7ba34fab66df85cfd33dc29246ebba6b756381c8fd99b",
+    "perception_mpc/experiments/validate_patil_globalization.py": "4f36ed606bbc65afbb2855ff46deb4c873c3053bb1bebdb9b197a0a6b2ed1f3f"
+  },
+  "additional_test_evidence_sha256": {
+    "tests/test_patil_globalization_reporting.py": "03b0aadf1a69925c017f93515b1629a75d76fe6ba03d55088377c33e30531863",
+    "outputs/checks/patil_globalization_v1/postprocessing_tests.log": "2dd710a170689fe546765da1fea5436fcca02ed9f7426c5334e58d306403d2a2",
+    "outputs/checks/patil_globalization_v1/postprocessing_tests.json": "7a10e95fcab745c643a10cbec5c790d81e22aed56eda3441f627a904b631e6e2"
+  }
+}

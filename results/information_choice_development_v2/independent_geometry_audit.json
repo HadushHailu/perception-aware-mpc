@@ -1,0 +1,122 @@
+[
+  {
+    "mode": "deterministic",
+    "minimum": {
+      "time_s": 3.4619999999998403,
+      "group": "gripper",
+      "body": "hand",
+      "environment": "obstacle",
+      "distance_m": -0.00020759806788017083,
+      "distance_censored": false,
+      "geom_id": 71,
+      "target_geom_id": 90,
+      "geom_name": "geom_71",
+      "target_geom_name": "wall_left_geom",
+      "nearest_points_m": [
+        0.31000000000000005,
+        0.009999999999999995,
+        1.16,
+        0.309996189477127,
+        0.010206742726692848,
+        1.1599815640931164
+      ]
+    },
+    "sat_axes": 2003,
+    "convex_mesh_box_intersection": true,
+    "minimum_projection_overlap_m": 0.00020759806788019086,
+    "native_recorded_model_pair_contacts": [
+      {
+        "geom1": 90,
+        "geom2": 71,
+        "distance_m": -0.00020759806788017137
+      }
+    ],
+    "recorded_model_enableflags": 0,
+    "geom_contype": [
+      1,
+      1
+    ],
+    "geom_conaffinity": [
+      1,
+      1
+    ]
+  },
+  {
+    "mode": "frozen_gaussian",
+    "minimum": {
+      "time_s": 3.4619999999998403,
+      "group": "gripper",
+      "body": "hand",
+      "environment": "obstacle",
+      "distance_m": -0.0002104981004630676,
+      "distance_censored": false,
+      "geom_id": 71,
+      "target_geom_id": 90,
+      "geom_name": "geom_71",
+      "target_geom_name": "wall_left_geom",
+      "nearest_points_m": [
+        0.31000000000000005,
+        0.009999999999999997,
+        1.1600000000000001,
+        0.3099961382246122,
+        0.010209630066062358,
+        1.1599812977971324
+      ]
+    },
+    "sat_axes": 2003,
+    "convex_mesh_box_intersection": true,
+    "minimum_projection_overlap_m": 0.00021049810046307182,
+    "native_recorded_model_pair_contacts": [
+      {
+        "geom1": 90,
+        "geom2": 71,
+        "distance_m": -0.00021049810046306762
+      }
+    ],
+    "recorded_model_enableflags": 0,
+    "geom_contype": [
+      1,
+      1
+    ],
+    "geom_conaffinity": [
+      1,
+      1
+    ]
+  },
+  {
+    "mode": "joint",
+    "minimum": {
+      "time_s": 3.0059999999998905,
+      "group": "gripper",
+      "body": "hand",
+      "environment": "obstacle",
+      "distance_m": 0.054166053127963784,
+      "distance_censored": false,
+      "geom_id": 71,
+      "target_geom_id": 90,
+      "geom_name": "geom_71",
+      "target_geom_name": "wall_left_geom",
+      "nearest_points_m": [
+        0.26999999999999996,
+        0.009999999999999995,
+        1.1231111418171351,
+        0.22078502525192134,
+        -0.01262404853264286,
+        1.1231111418171351
+      ]
+    },
+    "sat_axes": 2003,
+    "convex_mesh_box_intersection": false,
+    "minimum_projection_overlap_m": -0.05415367465403337,
+    "native_recorded_model_pair_contacts": [],
+    "recorded_model_enableflags": 0,
+    "geom_contype": [
+      1,
+      1
+    ],
+    "geom_conaffinity": [
+      1,
+      1
+    ]
+  }
+]

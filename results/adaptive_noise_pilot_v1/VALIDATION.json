@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "tests": 150,
+  "recordings_audited": 18,
+  "full_task_trials": 12,
+  "execution": "offline only",
+  "scope": "New exploratory seed pairs; shared-estimator comparison, not safety or SOTA certification"
+}

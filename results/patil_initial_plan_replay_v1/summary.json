@@ -1,0 +1,29 @@
+{
+  "kind": "optimizer_repair_replay",
+  "cases": [
+    {
+      "case_id": "fixed_camera",
+      "kind": "saved_initial_belief_optimizer_replay",
+      "new_simulation_episodes": 0,
+      "commands_applied": 0,
+      "status": "accepted",
+      "accepted": true,
+      "wall_s": 5.454322536003019,
+      "homotopy_stages": 5
+    },
+    {
+      "case_id": "rotating_camera",
+      "kind": "saved_initial_belief_optimizer_replay",
+      "new_simulation_episodes": 0,
+      "commands_applied": 0,
+      "status": "accepted",
+      "accepted": true,
+      "wall_s": 8.216782547999173,
+      "homotopy_stages": 5
+    }
+  ],
+  "new_simulation_episodes": 0,
+  "actuation_commands": 0,
+  "closed_loop_validation_after_repair": false,
+  "published_comparator_admitted": false
+}

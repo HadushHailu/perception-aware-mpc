@@ -1,0 +1,92 @@
+[
+  {
+    "episode": "combined/grasp_73001/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "combined/grasp_73001/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "combined/grasp_73001/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  },
+  {
+    "episode": "combined/grasp_73002/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "combined/grasp_73002/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "combined/grasp_73002/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  },
+  {
+    "episode": "gate/combined/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/combined/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/combined/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  },
+  {
+    "episode": "gate/nominal/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/nominal/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "gate/nominal/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  },
+  {
+    "episode": "nominal/grasp_73001/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "nominal/grasp_73001/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "nominal/grasp_73001/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  },
+  {
+    "episode": "nominal/grasp_73002/deterministic",
+    "mode": "deterministic",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "nominal/grasp_73002/frozen_gaussian",
+    "mode": "frozen_gaussian",
+    "fixed_feedback_verified": true
+  },
+  {
+    "episode": "nominal/grasp_73002/joint",
+    "mode": "joint",
+    "fixed_feedback_verified": null
+  }
+]

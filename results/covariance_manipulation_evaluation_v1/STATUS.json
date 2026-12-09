@@ -1,0 +1,10 @@
+{
+  "status": "evaluation_collected_analysis_pending",
+  "completed_cases": 240,
+  "maximum_robot_episodes": 240,
+  "wall_s": 2549.4641964470065,
+  "robot_episodes_started": 240,
+  "finished_at_utc": "2026-12-09T03:38:44.549339+00:00",
+  "fresh_seed_pairs": 20,
+  "source_integrity_verified": true
+}

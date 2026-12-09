@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-12-09T01:54:48.848480+00:00",
+  "counts": {
+    "seed_blocks": 300,
+    "streams": 900,
+    "filter_evaluations": 3600,
+    "posterior_updates": 432000,
+    "robot_episodes": 0,
+    "MPC_calls": 0
+  },
+  "all_scheduled_cases_completed": true,
+  "independent_audit_passed": true,
+  "source_inputs_changed": false,
+  "additional_evaluation_batches": 0,
+  "parameter_searches": 0,
+  "collection_receipt": "STATUS.json",
+  "analysis_receipt": "analysis.json",
+  "final_completion_receipt": "COMPLETION.json",
+  "frozen_sha256": "43e1ab074bc469c98f61def3fb8cfdd799cf3a675499d4d32ffb7dec52c8a326",
+  "analysis_sha256": "716a19bde6c346b3a3904b7dcba7f700abf32058701bdbb6c32cc6c6e3d70c2a",
+  "audit_sha256": "1c3d4a94029c0b328206db01352a2a7e695c24368cea8d5fdc646676ec4be449"
+}

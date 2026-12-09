@@ -1,0 +1,50 @@
+{
+  "study": "information_choice_repair_remaining_v3",
+  "scope": "Retired-seed full-transfer geometry and numerical development; no performance ranking or held-out claims",
+  "grasp_seeds": [
+    74001
+  ],
+  "sensor_seeds": [
+    84001
+  ],
+  "scenarios": [
+    "delay"
+  ],
+  "modes": [
+    "frozen_gaussian",
+    "joint"
+  ],
+  "width_m": 0.18,
+  "horizon_steps": 6,
+  "gate_duration_s": 18.0,
+  "gate_minimum_optimizer_calls": 3,
+  "max_cpu_time_s": 5.0,
+  "max_iterations": 400,
+  "passage_config": "configs/passage_study_config.json",
+  "measurement_noise_adaptation": {
+    "enabled": true,
+    "rate": 0.2,
+    "variance_scale_bounds": [
+      1.0,
+      100.0
+    ]
+  },
+  "spatial_quality_lane": {
+    "axis": 0,
+    "center_m": 0.43,
+    "width_m": 0.025,
+    "poor_variance_multiplier": 25.0
+  },
+  "joint_overrides": {
+    "gripper_geometry": "convex_envelope",
+    "hessian_approximation": "limited-memory",
+    "jit_flags": [
+      "-O1"
+    ],
+    "limited_memory_max_history": 50,
+    "gain_variable_scale": 1.0
+  },
+  "gate_require_task_success": true,
+  "gate_minimum_clearance_m": 0.001,
+  "gate_continue_on_failure": true
+}

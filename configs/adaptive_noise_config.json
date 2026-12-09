@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "rate": 0.2,
+  "variance_scale_bounds": [1.0, 100.0]
+}
